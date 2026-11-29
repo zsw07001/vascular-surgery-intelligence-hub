@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T02:41:40.714Z",
+  "generatedAt": "2026-11-29T01:15:21.838Z",
   "records": {
     "41475890": {
       "pmid": "41475890",
@@ -275,34 +275,6 @@
         {
           "heading": "结论与局限",
           "text": "这是材料微管与体外评价，不是已完成的血管支架动物或人体试验。拉伸指标和模拟体液腐蚀不能替代径向支撑、疲劳、血液相容、血栓、内皮化及体内降解评价；“更快降解”是否适合特定血管需与支撑窗口匹配。"
-        }
-      ],
-      "preparedAt": "2026-11-15",
-      "preparation": "AI辅助整理，未经医学审校",
-      "isVerbatimTranslation": false
-    },
-    "42951329": {
-      "pmid": "42951329",
-      "sourceTitle": "Development of a machine learning model to predict venous thromboembolism risk in women using combined oral contraceptives.",
-      "sourceAbstract": "OBJECTIVE: Venous thromboembolism (VTE) is a major cause of morbidity and mortality, with combined oral contraceptives (COCPs) being a modifiable risk factor. Existing clinical tools have limited ability to capture complex predictor interactions. This study aimed to develop and evaluate machine learning (ML) models to predict VTE risk among COCP users.\n\nMETHODS: This study was conducted using data from the Saudi Real-World Evidence Network (2016–2023). The primary outcome was the first VTE event within 2 years of COCP initiation. Following data partitioning, feature selection was performed on the training set. Elastic-net logistic regression, random forest (RF), extreme gradient boosting (XGBoost), one-class support vector machine and Isolation-Forest were trained on original and resampled datasets. Performance was evaluated using the area under the receiver operating characteristic curve (AUROC) and F1 score.\n\nRESULTS: The cohort included 24 518 treatment episodes (n=17 512, VTE events=52). After handling class imbalance, RF and XGBoost were the best-performing models (F1: 84.3% and 81.6%; AUROC: 59.6% and 69.2%, respectively), compared with other models (F1: 2.6%–55.3%, AUROC: 54.2%–68.4%). Key predictors included age, glucocorticoid use and rheumatic, renal and thyroid diseases.\n\nDISCUSSION: ML shows potential for VTE risk detection despite low event rate and class imbalance. However, findings suggest synthetic sample overfitting, and external validation is warranted before clinical deployment. Identified predictors reinforce the role of metabolic and inflammatory factors in VTE susceptibility among COCP users.\n\nCONCLUSION: ML models, particularly XGBoost and RF, demonstrated moderate predictive ability for VTE among COCP users, supporting their use in individualised risk assessments, though external validation is warranted.",
-      "sourceHash": "247eb92bab2456ae4966cae860ddb4cbe90fa24ed5ca5cfc4f8c6851ee14f734",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42951329/",
-      "sections": [
-        {
-          "heading": "研究目的",
-          "text": "开发并评估机器学习模型，预测使用复方口服避孕药女性在开始用药后2年内首次发生VTE的风险。"
-        },
-        {
-          "heading": "研究方法",
-          "text": "使用沙特真实世界证据网络2016—2023年数据，共24518次治疗记录、17512名患者和52例VTE事件。比较弹性网络回归、随机森林、XGBoost、单类支持向量机及孤立森林，在原始和重采样数据上训练，评估AUROC与F1分数。"
-        },
-        {
-          "heading": "主要结果",
-          "text": "处理类别不平衡后，随机森林和XGBoost的F1分数分别为84.3%和81.6%，但AUROC分别仅为59.6%和69.2%。重要预测因素包括年龄、糖皮质激素使用以及风湿、肾脏和甲状腺疾病。结果表明，较高F1分数并不意味着模型的总体区分能力已达到很高水平。"
-        },
-        {
-          "heading": "结论与局限",
-          "text": "VTE事件较少且类别高度不平衡，摘要提示合成样本过拟合风险。模型尚需外部验证，不能仅据内部性能指标直接用于临床风险决策；需要特别检查数据重采样、验证划分和校准情况。"
         }
       ],
       "preparedAt": "2026-11-15",
@@ -731,9 +703,9 @@
     }
   },
   "counts": {
-    "available": 26,
-    "selected": 32,
-    "readySelected": 10,
+    "available": 25,
+    "selected": 31,
+    "readySelected": 9,
     "pendingSelected": 22
   },
   "pending": [
@@ -849,7 +821,6 @@
     }
   ],
   "staleNotes": [
-    "42901252",
     "42962862"
   ],
   "note": "中文详读根据PubMed摘要整理为目的、方法、结果与局限，不是逐句全文翻译，未经医学审校。原文变化即停用旧稿。新增文献未整理中文稿时显示完整英文摘要；不自动调用翻译或付费AI服务。"
