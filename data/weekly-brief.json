@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2026-11-29T01:15:21.914Z",
+  "generatedAt": "2026-11-30T01:56:21.849Z",
   "period": {
-    "start": "2026-11-23",
-    "end": "2026-11-29"
+    "start": "2026-11-24",
+    "end": "2026-11-30"
   },
-  "dataUpdatedAt": "2026-11-29T01:15:21.914Z",
+  "dataUpdatedAt": "2026-11-30T01:56:21.849Z",
   "sourceUpdates": [
     {
       "name": "PubMed",
       "status": "success",
-      "count": 1523,
-      "updatedAt": "2026-11-29T01:15:21.914Z"
+      "count": 1130,
+      "updatedAt": "2026-11-30T01:56:21.849Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
       "count": 777,
-      "updatedAt": "2026-11-29T01:15:21.914Z"
+      "updatedAt": "2026-11-30T01:56:21.849Z"
     },
     {
       "name": "Guidelines",
       "status": "success",
       "count": 30,
-      "updatedAt": "2026-11-29T01:15:21.914Z"
+      "updatedAt": "2026-11-30T01:56:21.849Z"
     },
     {
       "name": "Devices / Regulatory",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-11-29T01:15:21.914Z"
+      "updatedAt": "2026-11-30T01:56:21.849Z"
     },
     {
       "name": "Safety",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-11-29T01:15:21.914Z"
+      "updatedAt": "2026-11-30T01:56:21.849Z"
     },
     {
       "name": "Weekly Brief",
       "status": "success",
-      "count": 29,
-      "updatedAt": "2026-11-29T01:15:21.914Z"
+      "count": 28,
+      "updatedAt": "2026-11-30T01:56:21.849Z"
     }
   ],
   "counts": {
-    "latestResearch": 1523,
-    "highImpact": 603,
-    "chinaResearch": 172,
+    "latestResearch": 1130,
+    "highImpact": 471,
+    "chinaResearch": 164,
     "clinicalTrials": 777,
     "guidelines": 30,
     "devices": 40,
     "safety": 40,
     "manualReview": 10,
-    "totalBriefItems": 29
+    "totalBriefItems": 28
   },
-  "overviewZh": "本周自动汇总 1523 篇 PubMed 文献、777 项进行中/招募中临床试验，并筛出 29 条重点简报条目。",
+  "overviewZh": "本周自动汇总 1130 篇 PubMed 文献、777 项进行中/招募中临床试验，并筛出 28 条重点简报条目。",
   "topicTrends": [
     {
       "tag": "Endovascular",
-      "count": 496
+      "count": 397
     },
     {
       "tag": "Imaging / Diagnosis",
-      "count": 480
+      "count": 385
     },
     {
       "tag": "Venous Disease",
-      "count": 344
+      "count": 238
     },
     {
       "tag": "Aortic Disease",
-      "count": 252
+      "count": 201
     },
     {
       "tag": "Vascular Graft / Stent / Device",
-      "count": 234
-    },
-    {
-      "tag": "PAD / CLTI",
-      "count": 217
+      "count": 199
     },
     {
       "tag": "China Research",
-      "count": 172
+      "count": 164
+    },
+    {
+      "tag": "PAD / CLTI",
+      "count": 154
     },
     {
       "tag": "Antithrombotic Therapy",
-      "count": 122
+      "count": 91
     }
   ],
   "priorityReading": [
@@ -421,64 +421,6 @@
       "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗。",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085635/",
       "doi": "10.1016/j.jvs.2026.10.068"
-    },
-    {
-      "pmid": "43072712",
-      "title": "Predicting Morbidity, Mortality, Revision, and Ambulation in Patients Undergoing Major Lower Limb Amputation for Peripheral Arterial Disease or Diabetes Mellitus: The Case for Regional Level Clinical Prediction Models.",
-      "abstract": "OBJECTIVE: Several outcome prediction tools exist to support decision making for patients undergoing major lower limb amputation (MLLA). However, most predict a single outcome, are derived from registry level data, and lack external validation. The present study aimed to develop clinically focussed, multi-outcome prediction tools using granular regional data with immediate external validation on an international database.\n\nMETHODS: This study involved development, and internal and external validation of multivariable binomial and multinomial regression prediction models. All patients undergoing MLLA for ischaemic or diabetic indications between 1 January 2013 and 1 July 2023 at a single regional vascular hub were used for model development. Clinically focussed logistic multivariable binomial and multinomial regression models were developed predicting 30 day and 1 year mortality and revision, 30 day major morbidity or mortality, and best mobility achieved (binary and 3 category). Model complexity, crossvalidated receiver operating curve (ROC) discrimination and calibration were assessed and optimised, with the best performing models undergoing external validation on PERCEIVE study data. External validity was assessed using discrimination and calibration statistics, with one revision attempt permitted.\n\nRESULTS: The development dataset included 609 patients (75.2% men, median age 69 years). Internal crossvalidated ROC values were 0.774 for 30 day mortality, 0.752 for 1 year mortality, 0.679 for 30 day revision, 0.707 for 1 year revision, 0.699 for 30 day major morbidity or mortality, 0.876 for binary best ambulation, and 0.752 for 3 category best ambulation predictions. All models were well calibrated. On external validation the ROC values were 0.616, 0.722, 0.617, 0.488, 0.697, 0.643, and 0.602, respectively.\n\nCONCLUSION: The prediction models performed well for internal \"regional\" patient outcomes, especially for mortality and ambulation. On external validation, like other models externally validated on the PERCEIVE data, they failed to generalise to the wider population undergoing MLLA, except for 1 year mortality. Predicting patient outcomes from pre-operative variables remains challenging; however, regional level modelling may provide better performance over more general prediction tools.",
-      "journalIssns": [
-        "1532-2165",
-        "1078-5884"
-      ],
-      "source": "PubMed",
-      "date": "2026-11-23",
-      "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
-      "journalMetrics": {
-        "journalId": "ejves",
-        "impactFactor": {
-          "value": 8.5,
-          "year": 2025,
-          "releaseYear": 2026,
-          "sourceId": "jcr-release-2026",
-          "page": 31,
-          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-        },
-        "jcr": {
-          "quartile": "Q1",
-          "year": 2025,
-          "releaseYear": 2026,
-          "sourceId": "jcr-release-2026",
-          "page": 31,
-          "verified": true,
-          "scope": "source-listed",
-          "categories": [],
-          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-        },
-        "cas": {
-          "zone": 1,
-          "year": 2025,
-          "scope": "major",
-          "verified": true,
-          "sourceId": "pvd-2025",
-          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-        }
-      },
-      "topicTags": [
-        "PAD / CLTI",
-        "Endovascular"
-      ],
-      "studyTypeTags": [
-        "Registry"
-      ],
-      "relevance": "high",
-      "score": 6,
-      "reason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
-      "summaryZh": "这篇文献聚焦下肢外周动脉疾病与血管疾病及其治疗。主要内容涉及风险预测模型或评分、截肢风险与保肢结局、死亡风险或生存结局。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43072712/",
-      "doi": "10.1016/j.ejvs.2026.11.038"
     }
   ],
   "priorityArticles": [
@@ -813,64 +755,6 @@
       "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗。",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085635/",
       "doi": "10.1016/j.jvs.2026.10.068"
-    },
-    {
-      "pmid": "43072712",
-      "title": "Predicting Morbidity, Mortality, Revision, and Ambulation in Patients Undergoing Major Lower Limb Amputation for Peripheral Arterial Disease or Diabetes Mellitus: The Case for Regional Level Clinical Prediction Models.",
-      "abstract": "OBJECTIVE: Several outcome prediction tools exist to support decision making for patients undergoing major lower limb amputation (MLLA). However, most predict a single outcome, are derived from registry level data, and lack external validation. The present study aimed to develop clinically focussed, multi-outcome prediction tools using granular regional data with immediate external validation on an international database.\n\nMETHODS: This study involved development, and internal and external validation of multivariable binomial and multinomial regression prediction models. All patients undergoing MLLA for ischaemic or diabetic indications between 1 January 2013 and 1 July 2023 at a single regional vascular hub were used for model development. Clinically focussed logistic multivariable binomial and multinomial regression models were developed predicting 30 day and 1 year mortality and revision, 30 day major morbidity or mortality, and best mobility achieved (binary and 3 category). Model complexity, crossvalidated receiver operating curve (ROC) discrimination and calibration were assessed and optimised, with the best performing models undergoing external validation on PERCEIVE study data. External validity was assessed using discrimination and calibration statistics, with one revision attempt permitted.\n\nRESULTS: The development dataset included 609 patients (75.2% men, median age 69 years). Internal crossvalidated ROC values were 0.774 for 30 day mortality, 0.752 for 1 year mortality, 0.679 for 30 day revision, 0.707 for 1 year revision, 0.699 for 30 day major morbidity or mortality, 0.876 for binary best ambulation, and 0.752 for 3 category best ambulation predictions. All models were well calibrated. On external validation the ROC values were 0.616, 0.722, 0.617, 0.488, 0.697, 0.643, and 0.602, respectively.\n\nCONCLUSION: The prediction models performed well for internal \"regional\" patient outcomes, especially for mortality and ambulation. On external validation, like other models externally validated on the PERCEIVE data, they failed to generalise to the wider population undergoing MLLA, except for 1 year mortality. Predicting patient outcomes from pre-operative variables remains challenging; however, regional level modelling may provide better performance over more general prediction tools.",
-      "journalIssns": [
-        "1532-2165",
-        "1078-5884"
-      ],
-      "source": "PubMed",
-      "date": "2026-11-23",
-      "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
-      "journalMetrics": {
-        "journalId": "ejves",
-        "impactFactor": {
-          "value": 8.5,
-          "year": 2025,
-          "releaseYear": 2026,
-          "sourceId": "jcr-release-2026",
-          "page": 31,
-          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-        },
-        "jcr": {
-          "quartile": "Q1",
-          "year": 2025,
-          "releaseYear": 2026,
-          "sourceId": "jcr-release-2026",
-          "page": 31,
-          "verified": true,
-          "scope": "source-listed",
-          "categories": [],
-          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-        },
-        "cas": {
-          "zone": 1,
-          "year": 2025,
-          "scope": "major",
-          "verified": true,
-          "sourceId": "pvd-2025",
-          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-        }
-      },
-      "topicTags": [
-        "PAD / CLTI",
-        "Endovascular"
-      ],
-      "studyTypeTags": [
-        "Registry"
-      ],
-      "relevance": "high",
-      "score": 6,
-      "reason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
-      "summaryZh": "这篇文献聚焦下肢外周动脉疾病与血管疾病及其治疗。主要内容涉及风险预测模型或评分、截肢风险与保肢结局、死亡风险或生存结局。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43072712/",
-      "doi": "10.1016/j.ejvs.2026.11.038"
     }
   ],
   "chinaHighlights": [
@@ -1453,18 +1337,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43076674/"
     },
     {
-      "title": "Symptomatic and asymptomatic peripheral artery disease and the risk of abdominal aortic aneurysm: The Atherosclerosis Risk in Communities (ARIC) study.",
+      "title": "Wider social determinants of the presentation and outcomes of patients enrolled in small abdominal aortic aneurysm surveillance.",
       "source": "Guidelines",
-      "date": "2021-08-14",
+      "date": "2026-11-25",
       "topicTags": [
-        "PAD / CLTI",
         "Aortic Disease",
         "Endovascular",
         "Imaging / Diagnosis",
         "Guideline / Consensus"
       ],
-      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；PAD / CLTI / Aortic Disease / Endovascular",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/34419824/"
+      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Aortic Disease / Endovascular",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085449/"
     },
     {
       "title": "Outcomes for Open, Endovascular, and Hybrid Treatment for Non-A Non-B Aortic Dissections: A Systematic Review and Meta-Analysis.",
@@ -1586,18 +1469,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43076674/"
     },
     {
-      "title": "Symptomatic and asymptomatic peripheral artery disease and the risk of abdominal aortic aneurysm: The Atherosclerosis Risk in Communities (ARIC) study.",
+      "title": "Wider social determinants of the presentation and outcomes of patients enrolled in small abdominal aortic aneurysm surveillance.",
       "source": "Guidelines",
-      "date": "2021-08-14",
+      "date": "2026-11-25",
       "topicTags": [
-        "PAD / CLTI",
         "Aortic Disease",
         "Endovascular",
         "Imaging / Diagnosis",
         "Guideline / Consensus"
       ],
-      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；PAD / CLTI / Aortic Disease / Endovascular",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/34419824/"
+      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Aortic Disease / Endovascular",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085449/"
     },
     {
       "title": "Outcomes for Open, Endovascular, and Hybrid Treatment for Non-A Non-B Aortic Dissections: A Systematic Review and Meta-Analysis.",

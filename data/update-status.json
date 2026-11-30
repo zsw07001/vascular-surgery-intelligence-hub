@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-11-29T01:15:22.146Z",
+  "lastUpdated": "2026-11-30T01:56:22.018Z",
   "mode": "pubmed",
   "note": "PubMed 已接入真实 ESearch/EFetch；ClinicalTrials.gov 已接入 API v2。",
   "sources": [
     {
       "name": "PubMed ESearch/EFetch",
       "status": "success",
-      "count": 1523,
-      "message": "PubMed 近 7 天命中 1523 篇，完整入库 1523 篇。",
-      "startedAt": "2026-11-29T01:14:16.807Z",
-      "finishedAt": "2026-11-29T01:14:41.447Z",
-      "lastSuccessfulUpdate": "2026-11-29T01:14:41.447Z"
+      "count": 1130,
+      "message": "PubMed 近 7 天命中 1130 篇，完整入库 1130 篇。",
+      "startedAt": "2026-11-30T01:55:22.851Z",
+      "finishedAt": "2026-11-30T01:55:40.364Z",
+      "lastSuccessfulUpdate": "2026-11-30T01:55:40.364Z"
     },
     {
       "name": "ClinicalTrials.gov",
@@ -40,51 +40,51 @@
     {
       "name": "Weekly Brief",
       "status": "success",
-      "count": 29,
+      "count": 28,
       "message": "Weekly brief generated from current PubMed and ClinicalTrials.gov JSON.",
-      "finishedAt": "2026-11-29T01:15:22.146Z"
+      "finishedAt": "2026-11-30T01:56:22.018Z"
     },
     {
       "name": "Reading Digest / JCR Q1 速览",
       "status": "success",
       "count": 31,
       "message": "按发表日期与已核实JCR Q1生成精选；首页可自由切换精选/全部文献。",
-      "finishedAt": "2026-11-29T01:15:13.145Z"
+      "finishedAt": "2026-11-30T01:56:13.544Z"
     },
     {
       "name": "中文详读整理稿",
       "status": "success",
-      "count": 25,
-      "message": "可用 25 篇；当前精选待整理 22 篇。AI辅助整理，未经医学审校；新增或原文变化时显示完整英文摘要，不自动翻译。",
-      "finishedAt": "2026-11-29T01:15:21.838Z"
+      "count": 23,
+      "message": "可用 23 篇；当前精选待整理 23 篇。AI辅助整理，未经医学审校；新增或原文变化时显示完整英文摘要，不自动翻译。",
+      "finishedAt": "2026-11-30T01:56:21.804Z"
     },
     {
       "name": "课题组专题 · 氢气治疗与脑缺血再灌注",
       "status": "success",
-      "count": 1312,
-      "finishedAt": "2026-11-29T01:15:03.700Z",
-      "message": "近 30 天完整收录 1312 篇，不使用血管外科排除规则。"
+      "count": 1298,
+      "finishedAt": "2026-11-30T01:56:03.880Z",
+      "message": "近 30 天完整收录 1298 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 血流震颤与血管功能检测",
       "status": "success",
-      "count": 147,
-      "finishedAt": "2026-11-29T01:15:06.434Z",
-      "message": "近 30 天完整收录 147 篇，不使用血管外科排除规则。"
+      "count": 145,
+      "finishedAt": "2026-11-30T01:56:06.609Z",
+      "message": "近 30 天完整收录 145 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 可降解支架",
       "status": "success",
-      "count": 244,
-      "finishedAt": "2026-11-29T01:15:10.302Z",
-      "message": "近 30 天完整收录 244 篇，不使用血管外科排除规则。"
+      "count": 243,
+      "finishedAt": "2026-11-30T01:56:10.740Z",
+      "message": "近 30 天完整收录 243 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 神经与血管电信号互调",
       "status": "success",
-      "count": 115,
-      "finishedAt": "2026-11-29T01:15:13.144Z",
-      "message": "近 30 天完整收录 115 篇，不使用血管外科排除规则。"
+      "count": 113,
+      "finishedAt": "2026-11-30T01:56:13.543Z",
+      "message": "近 30 天完整收录 113 篇，不使用血管外科排除规则。"
     }
   ],
   "pubmed": {
@@ -94,41 +94,41 @@
     "fetchBatchSize": 100,
     "query": "(\"vascular surgery\"[Title/Abstract]\nOR \"Vascular Surgical Procedures\"[MeSH Terms]\nOR \"peripheral arterial disease\"[Title/Abstract]\nOR \"peripheral artery disease\"[Title/Abstract]\nOR \"critical limb ischemia\"[Title/Abstract]\nOR \"chronic limb-threatening ischemia\"[Title/Abstract]\nOR \"CLTI\"[Title/Abstract]\nOR \"abdominal aortic aneurysm\"[Title/Abstract]\nOR \"AAA\"[Title/Abstract]\nOR \"EVAR\"[Title/Abstract]\nOR \"TEVAR\"[Title/Abstract]\nOR \"aortic aneurysm\"[Title/Abstract]\nOR \"aortic dissection\"[Title/Abstract]\nOR \"carotid stenosis\"[Title/Abstract]\nOR \"carotid endarterectomy\"[Title/Abstract]\nOR \"carotid artery stenting\"[Title/Abstract]\nOR \"deep vein thrombosis\"[Title/Abstract]\nOR \"venous thromboembolism\"[Title/Abstract]\nOR \"varicose veins\"[Title/Abstract]\nOR \"hemodialysis access\"[Title/Abstract]\nOR \"arteriovenous fistula\"[Title/Abstract]\nOR \"endovascular\"[Title/Abstract])\nNOT (\"coronary\"[Title/Abstract]\nOR \"intracranial\"[Title/Abstract]\nOR \"cerebral aneurysm\"[Title/Abstract]\nOR \"animal model\"[Title/Abstract]\nOR \"mouse\"[Title/Abstract]\nOR \"mice\"[Title/Abstract]\nOR \"rat\"[Title/Abstract])",
     "counts": {
-      "total": 1523,
-      "high": 539,
-      "medium": 476,
-      "low": 298,
-      "review": 210,
-      "china": 172,
-      "highImpact": 603
+      "total": 1130,
+      "high": 424,
+      "medium": 356,
+      "low": 207,
+      "review": 143,
+      "china": 164,
+      "highImpact": 471
     },
     "retrieval": {
       "contentParserVersion": 3,
-      "matchedCount": 1523,
-      "fetchedCount": 1523,
+      "matchedCount": 1130,
+      "fetchedCount": 1130,
       "complete": true,
-      "searchPages": 4,
-      "fetchBatches": 16
+      "searchPages": 3,
+      "fetchBatches": 12
     },
     "changes": {
       "comparable": true,
-      "comparedWith": "2026-11-28T02:40:47.899Z",
-      "added": 56,
-      "updated": 1,
-      "removedFromWindow": 226,
-      "unchanged": 1466,
+      "comparedWith": "2026-11-29T01:14:41.447Z",
+      "added": 43,
+      "updated": 0,
+      "removedFromWindow": 436,
+      "unchanged": 1087,
       "note": "与上次完整同步比较；新入库指新增到本站的 PMID，内容变更指同一 PMID 的原始文献字段变化。移出窗口不代表论文被撤回。"
     },
-    "lastSuccessfulUpdate": "2026-11-29T01:14:41.447Z",
-    "highImpactCount": 603,
-    "chinaResearchCount": 172
+    "lastSuccessfulUpdate": "2026-11-30T01:55:40.364Z",
+    "highImpactCount": 471,
+    "chinaResearchCount": 164
   },
   "errors": [],
   "manualReview": [
-    "有 210 篇文献被标记为 review，建议人工确认是否纳入。",
-    "有 298 篇文献为低相关，建议抽样检查排除规则是否需要收紧。",
-    "有 172 篇文献命中中国机构 affiliation，建议抽样核对机构字段。",
-    "中文详读未经医学审校；当前精选 22 篇待整理，1 篇旧稿因原文变化已停用。请核对效应量、否定句及动物/临床证据边界。"
+    "有 143 篇文献被标记为 review，建议人工确认是否纳入。",
+    "有 207 篇文献为低相关，建议抽样检查排除规则是否需要收紧。",
+    "有 164 篇文献命中中国机构 affiliation，建议抽样核对机构字段。",
+    "中文详读未经医学审校；当前精选 23 篇待整理，1 篇旧稿因原文变化已停用。请核对效应量、否定句及动物/临床证据边界。"
   ],
   "configPreview": {
     "pubmedQuery": "(\"vascular surgery\"[Title/Abstract]\nOR \"Vascular Surgical Procedures\"[MeSH Terms]\nOR \"peripheral arterial disease\"[Title/Abstract]\nOR \"peripheral artery disease\"[Title/Abstract]\nOR \"critical limb ischemia\"[Title/Abstract]\nOR \"chronic limb-threatening ischemia\"[Title/Abstract]\nOR \"CLTI\"[Title/Abstract]\nOR \"abdominal aortic aneurysm\"[Title/Abstract]\nOR \"AAA\"[Title/Abstract]\nOR \"EVAR\"[Title/Abstract]\nOR \"TEVAR\"[Title/Abstract]\nOR \"aortic aneurysm\"[Title/Abstract]\nOR \"aortic dissection\"[Title/Abstract]\nOR \"carotid stenosis\"[Title/Abstract]\nOR \"carotid endarterectomy\"[Title/Abstract]\nOR \"carotid artery stenting\"[Title/Abstract]\nOR \"deep vein thrombosis\"[Title/Abstract]\nOR \"venous thromboembolism\"[Title/Abstract]\nOR \"varicose veins\"[Title/Abstract]\nOR \"hemodialysis access\"[Title/Abstract]\nOR \"arteriovenous fistula\"[Title/Abstract]\nOR \"endovascular\"[Title/Abstract])\nNOT (\"coronary\"[Title/Abstract]\nOR \"intracranial\"[Title/Abstract]\nOR \"cerebral aneurysm\"[Title/Abstract]\nOR \"animal model\"[Title/Abstract]\nOR \"mouse\"[Title/Abstract]\nOR \"mice\"[Title/Abstract]\nOR \"rat\"[Title/Abstract])",
