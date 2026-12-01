@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:56:13.544Z",
+  "generatedAt": "2026-12-01T09:23:45.831Z",
   "defaultWindow": 30,
   "rankingSystem": "JCR",
   "jcrYear": 2025,
@@ -22,17 +22,17 @@
       "id": "vascular",
       "title": "血管外科",
       "fileName": "latest-research.json",
-      "libraryCount": 1130,
+      "libraryCount": 863,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-11-30T01:56:13.544Z",
+      "lastSuccessfulUpdate": "2026-12-01T09:23:45.831Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 131,
-            "directHighRelevance": 31,
-            "metricsPending": 12,
-            "eligible": 6
+            "recentPublications": 148,
+            "directHighRelevance": 32,
+            "metricsPending": 10,
+            "eligible": 7
           },
           "articles": [
             {
@@ -303,6 +303,92 @@
               "digestGroup": "vascular",
               "digestKind": "Cohort（标题/方法线索）",
               "digestRank": 33,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43110323",
+              "title": "Sex Related Outcomes after Endovascular Repair of Complex and Thoraco-abdominal Aortic Aneurysms: The SERENA Study.",
+              "abstract": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR).\n\nMETHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023. The primary endpoint was five year aortic related events; the secondary endpoint was five year mortality.\n\nRESULTS: A total of 403 patients (300 men, 103 women; mean age 73.5 ± 7.3 years) were included. Women had more TAAAs (52.4% vs. 21.6%; p < .001) and more urgent repairs (21.4% vs. 9.7%; p < .001). Thirty day aortic related events occurred in 23 of 103 (22.3%) women compared with 34 of 300 (11.3%) men (p = .006). Sex remained an independent predictor of short term aortic related events in multivariable analysis (odds ratio 1.96, 95% confidence interval [CI] 1.00 - 3.82). Mean follow up was 83.0 ± 3.4 months. Five year freedom from aortic related events was 50.9% in women vs. 68.1% in men (log rank p = .015), and overall survival was 55.1% vs. 65.4% (log rank p = .020). Female sex had the strongest independent association with adverse aortic related events (hazard ratio [HR] 2.72, 95% CI 1.60 - 4.63; p < .001), followed by renal insufficiency (HR 2.24, 95% CI 1.27 - 3.97; p = .005) and aneurysm diameter (HR per mm increase 1.03, 95% CI 1.01-1.05; p = .010). Women also had an independently increased risk of death during follow up (HR 1.63, 95% CI 1.10 - 2.44; p = .016). However, this difference was no longer evident beyond the first year in the landmark analysis (HR 1.28, 95% CI 0.80 - 2.05).\n\nCONCLUSION: In this cohort, women had an increased risk of peri-operative death and both early and late aortic related events. The survival disadvantage appears predominantly concentrated within the first year after repair.",
+              "englishSummary": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR). METHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023.",
+              "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+              "journalIssns": [
+                "1532-2165",
+                "1078-5884"
+              ],
+              "publicationDate": "2026-11-30",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "D'Amico R",
+                "Wanhainen A",
+                "Mani K",
+                "Prendes CF"
+              ],
+              "affiliations": [
+                "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden; Department of Vascular Surgery, Basel University Hospital, Basel, Switzerland. Electronic address: rosalinda.damico@gmail.com.",
+                "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden; Department of Imaging and Intervention, Vascular Surgery, Ume&#xe5; University, Ume&#xe5;, Sweden.",
+                "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden."
+              ],
+              "doi": "10.1016/j.ejvs.2026.11.048",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43110323/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [
+                "Cohort"
+              ],
+              "relevance": "high",
+              "score": 7,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: endovascular",
+                "+2 clinical evidence design: cohort",
+                "+2 human study: patients"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及血管腔内修复。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "ejves",
+                "impactFactor": {
+                  "value": 8.5,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 31,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 31,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 1,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Cohort（标题/方法线索）",
+              "digestRank": 32,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
@@ -753,10 +839,10 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 402,
-            "directHighRelevance": 76,
-            "metricsPending": 27,
-            "eligible": 20
+            "recentPublications": 409,
+            "directHighRelevance": 75,
+            "metricsPending": 24,
+            "eligible": 21
           },
           "articles": [
             {
@@ -1668,6 +1754,92 @@
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
             {
+              "pmid": "43110323",
+              "title": "Sex Related Outcomes after Endovascular Repair of Complex and Thoraco-abdominal Aortic Aneurysms: The SERENA Study.",
+              "abstract": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR).\n\nMETHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023. The primary endpoint was five year aortic related events; the secondary endpoint was five year mortality.\n\nRESULTS: A total of 403 patients (300 men, 103 women; mean age 73.5 ± 7.3 years) were included. Women had more TAAAs (52.4% vs. 21.6%; p < .001) and more urgent repairs (21.4% vs. 9.7%; p < .001). Thirty day aortic related events occurred in 23 of 103 (22.3%) women compared with 34 of 300 (11.3%) men (p = .006). Sex remained an independent predictor of short term aortic related events in multivariable analysis (odds ratio 1.96, 95% confidence interval [CI] 1.00 - 3.82). Mean follow up was 83.0 ± 3.4 months. Five year freedom from aortic related events was 50.9% in women vs. 68.1% in men (log rank p = .015), and overall survival was 55.1% vs. 65.4% (log rank p = .020). Female sex had the strongest independent association with adverse aortic related events (hazard ratio [HR] 2.72, 95% CI 1.60 - 4.63; p < .001), followed by renal insufficiency (HR 2.24, 95% CI 1.27 - 3.97; p = .005) and aneurysm diameter (HR per mm increase 1.03, 95% CI 1.01-1.05; p = .010). Women also had an independently increased risk of death during follow up (HR 1.63, 95% CI 1.10 - 2.44; p = .016). However, this difference was no longer evident beyond the first year in the landmark analysis (HR 1.28, 95% CI 0.80 - 2.05).\n\nCONCLUSION: In this cohort, women had an increased risk of peri-operative death and both early and late aortic related events. The survival disadvantage appears predominantly concentrated within the first year after repair.",
+              "englishSummary": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR). METHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023.",
+              "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+              "journalIssns": [
+                "1532-2165",
+                "1078-5884"
+              ],
+              "publicationDate": "2026-11-30",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "D'Amico R",
+                "Wanhainen A",
+                "Mani K",
+                "Prendes CF"
+              ],
+              "affiliations": [
+                "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden; Department of Vascular Surgery, Basel University Hospital, Basel, Switzerland. Electronic address: rosalinda.damico@gmail.com.",
+                "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden; Department of Imaging and Intervention, Vascular Surgery, Ume&#xe5; University, Ume&#xe5;, Sweden.",
+                "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden."
+              ],
+              "doi": "10.1016/j.ejvs.2026.11.048",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43110323/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [
+                "Cohort"
+              ],
+              "relevance": "high",
+              "score": 7,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: endovascular",
+                "+2 clinical evidence design: cohort",
+                "+2 human study: patients"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及血管腔内修复。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "ejves",
+                "impactFactor": {
+                  "value": 8.5,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 31,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 31,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 1,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Cohort（标题/方法线索）",
+              "digestRank": 32,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
               "pmid": "40279372",
               "title": "Global, regional, and national perspectives on aortic aneurysm burden from 1992 to 2021: temporal patterns and age-period-cohort analyses.",
               "abstract": "AIMS: To assess the global, regional, and country-specific trends in the burden of Aortic aneurysm (AA) from 1992 to 2021, with a focus on mortality rates, disability-adjusted life-years (DALYs), and socio-demographic inequalities.\n\nMETHODS AND RESULTS: The Global Burden of Disease (GBD) 2021 study data were utilized to calculate the age-standardized mortality rates (ASMR) and disability-adjusted life-year rates (ASDR) for AA in 204 countries. Temporal patterns were assessed using Joinpoint regression and age-period-cohort modelling. Cross-country inequalities were evaluated using the slope index of inequality (SII) and concentration index. Globally, the disease burden of AA showed a downward trend. The ASMR for AA decreased from 2.57 per 100 000 (95% uncertainty interval (UI): 2.37, 2.72) in 1992 to 1.86 per 100 000 (95% UI: 1.67, 2.00) in 2021 (EAPC: -1.36%). The age effect indicated that the age-specific mortality rate sharply escalates with age, but opposite trends exist in period and cohort effects. The gender-specific analysis confirmed a consistently higher burden in males, with more pronounced reductions in high socio-demographic index (SDI) regions. Cross-country analyses highlighted widening absolute inequalities (SII: 74.4 to 84.1) but reduced relative inequalities (concentration index: 0.48 to 0.28) over time.\n\nCONCLUSION: There is a downward trend in the global burden of AA from 1992 to 2021, with significant disparities observed across genders, age groups, and SDI regions. These findings emphasize the need for prevention through base healthcare services, risk factor management, and equitable access to interventions to effectively address the disproportionate AA burden.",
@@ -1976,7 +2148,8 @@
               "doi": "10.3390/ijms272210086",
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43091716/",
               "publicationTypes": [
-                "Journal Article"
+                "Journal Article",
+                "Observational Study"
               ],
               "topicTags": [
                 "Aortic Disease",
@@ -2541,99 +2714,6 @@
               "digestRank": 29,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43072712",
-              "title": "Predicting Morbidity, Mortality, Revision, and Ambulation in Patients Undergoing Major Lower Limb Amputation for Peripheral Arterial Disease or Diabetes Mellitus: The Case for Regional Level Clinical Prediction Models.",
-              "abstract": "OBJECTIVE: Several outcome prediction tools exist to support decision making for patients undergoing major lower limb amputation (MLLA). However, most predict a single outcome, are derived from registry level data, and lack external validation. The present study aimed to develop clinically focussed, multi-outcome prediction tools using granular regional data with immediate external validation on an international database.\n\nMETHODS: This study involved development, and internal and external validation of multivariable binomial and multinomial regression prediction models. All patients undergoing MLLA for ischaemic or diabetic indications between 1 January 2013 and 1 July 2023 at a single regional vascular hub were used for model development. Clinically focussed logistic multivariable binomial and multinomial regression models were developed predicting 30 day and 1 year mortality and revision, 30 day major morbidity or mortality, and best mobility achieved (binary and 3 category). Model complexity, crossvalidated receiver operating curve (ROC) discrimination and calibration were assessed and optimised, with the best performing models undergoing external validation on PERCEIVE study data. External validity was assessed using discrimination and calibration statistics, with one revision attempt permitted.\n\nRESULTS: The development dataset included 609 patients (75.2% men, median age 69 years). Internal crossvalidated ROC values were 0.774 for 30 day mortality, 0.752 for 1 year mortality, 0.679 for 30 day revision, 0.707 for 1 year revision, 0.699 for 30 day major morbidity or mortality, 0.876 for binary best ambulation, and 0.752 for 3 category best ambulation predictions. All models were well calibrated. On external validation the ROC values were 0.616, 0.722, 0.617, 0.488, 0.697, 0.643, and 0.602, respectively.\n\nCONCLUSION: The prediction models performed well for internal \"regional\" patient outcomes, especially for mortality and ambulation. On external validation, like other models externally validated on the PERCEIVE data, they failed to generalise to the wider population undergoing MLLA, except for 1 year mortality. Predicting patient outcomes from pre-operative variables remains challenging; however, regional level modelling may provide better performance over more general prediction tools.",
-              "englishSummary": "OBJECTIVE: Several outcome prediction tools exist to support decision making for patients undergoing major lower limb amputation (MLLA). However, most predict a single outcome, are derived from registry level data, and lack external validation. The present study aimed to develop clinically focussed, multi-outcome prediction tools using granular regional data with immediate external validation on an international database.",
-              "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
-              "journalIssns": [
-                "1532-2165",
-                "1078-5884"
-              ],
-              "publicationDate": "2026-11-23",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Leatherby RJ",
-                "Gwilym BL",
-                "Azhar B",
-                "Wafi A",
-                "Pallmann P",
-                "Waldron CA",
-                "Thomas-Jones E",
-                "Holt P",
-                "Bosanquet D",
-                "Roy IN",
-                "VERN",
-                "PERCEIVE collaborators"
-              ],
-              "affiliations": [
-                "School of Health & Medical Sciences, City St George's University of London, London, UK; St George's Vascular Institute, St George's University Hospital NHS Foundation Trust, London, UK. Electronic address: robert.leatherby@uhs.nhs.uk.",
-                "Centre for Trials Research, Cardiff University School of Medicine, Cardiff, UK.",
-                "School of Health & Medical Sciences, City St George's University of London, London, UK; St George's Vascular Institute, St George's University Hospital NHS Foundation Trust, London, UK."
-              ],
-              "doi": "10.1016/j.ejvs.2026.11.038",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43072712/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "PAD / CLTI",
-                "Endovascular"
-              ],
-              "studyTypeTags": [
-                "Registry"
-              ],
-              "relevance": "high",
-              "score": 6,
-              "scoreReasons": [
-                "+2 clinical evidence design: registry",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: outcome"
-              ],
-              "isChinaResearch": false,
-              "summaryZh": "这篇文献聚焦下肢外周动脉疾病与血管疾病及其治疗。主要内容涉及风险预测模型或评分、截肢风险与保肢结局、死亡风险或生存结局。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "ejves",
-                "impactFactor": {
-                  "value": 8.5,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 31,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 31,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": {
-                  "zone": 1,
-                  "year": 2025,
-                  "scope": "major",
-                  "verified": true,
-                  "sourceId": "pvd-2025",
-                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-                }
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 29,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             }
           ],
           "chinaArticles": [
@@ -2828,7 +2908,8 @@
               "doi": "10.3390/ijms272210086",
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43091716/",
               "publicationTypes": [
-                "Journal Article"
+                "Journal Article",
+                "Observational Study"
               ],
               "topicTags": [
                 "Aortic Disease",
@@ -2963,245 +3044,27 @@
       "id": "hydrogen-brain-iri",
       "title": "氢气治疗与脑缺血再灌注",
       "fileName": "topic-hydrogen-brain-iri.json",
-      "libraryCount": 1298,
+      "libraryCount": 1218,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-11-30T01:56:13.544Z",
+      "lastSuccessfulUpdate": "2026-12-01T09:23:45.831Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
             "recentPublications": 19,
             "directHighRelevance": 11,
-            "metricsPending": 8,
-            "eligible": 1
+            "metricsPending": 9,
+            "eligible": 0
           },
-          "articles": [
-            {
-              "pmid": "43097958",
-              "title": "Transcriptional activation of PFKL by NUCKS1 promotes neuronal glycolysis and injury after cerebral ischemia-reperfusion.",
-              "abstract": "Cerebral ischemia-reperfusion (I/R) injury is a major determinant of poor outcomes in ischemic stroke, and its pathogenesis is closely linked to neuronal glycolytic activation. Here, we identified nuclear casein kinase and cyclin-dependent kinase substrate 1 (NUCKS1) as a transcription factor that is markedly upregulated in neurons after cerebral I/R. Neuron-specific NUCKS1 deletion in mice suppressed apoptosis, reduced infarct volume, and improved neurological function. Mechanistically, NUCKS1 transcriptionally activated the glycolytic enzyme phosphofructokinase liver-type (PFKL), enhancing neuronal glycolytic flux and leading to lactate accumulation and excessive reactive oxygen species production. This metabolic shift activated the B-cell lymphoma 2/BAX/caspase-3 apoptotic pathway. Targeted modulation of the NUCKS1-PFKL axis using an engineered adeno-associated viral vector (AAV-PHP.eB-hSyn) significantly mitigated cerebral I/R injury, and this axis was recapitulated in human induced pluripotent stem cell-derived cortical neurons. These findings establish the NUCKS1-PFKL axis as a key regulator of neuronal glycolysis and highlight it as a potential preventive intervention target for ischemic stroke.",
-              "englishSummary": "Cerebral ischemia-reperfusion (I/R) injury is a major determinant of poor outcomes in ischemic stroke, and its pathogenesis is closely linked to neuronal glycolytic activation. Here, we identified nuclear casein kinase and cyclin-dependent kinase substrate 1 (NUCKS1) as a transcription factor that is markedly upregulated in neurons after cerebral I/R. Neuron-specific NUCKS1 deletion in mice suppressed apoptosis, reduced infarct volume, and improved neurological function.",
-              "journal": "Redox biology",
-              "journalIssns": [
-                "2213-2317"
-              ],
-              "publicationDate": "2026-11-24",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Xu H",
-                "Zhang X",
-                "Ma H",
-                "Zhang Y",
-                "Hua W",
-                "Li H",
-                "Gao T",
-                "Liu G",
-                "Wang L",
-                "Zeng Y",
-                "Ma F",
-                "Song M",
-                "Chen R",
-                "Gao Y",
-                "Bai J",
-                "Wang Z",
-                "Zhang H",
-                "Chen S",
-                "Zhang Y",
-                "Cao L",
-                "Liu J",
-                "Zhou Y",
-                "Zhang L",
-                "Wang Y",
-                "Yang P"
-              ],
-              "affiliations": [
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; No. 904 Hospital of the PLA Joint Logistics Support Force, Wuxi, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Changhai Clinical Research Unit, Naval Medical University, Shanghai, China; Institute of Science and Technology for Brain-Inspired Intelligence, Fudan University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Department of Neurosurgery, The First Affiliated Hospital of Ningbo University, Ningbo, China.",
-                "Department of Neurology, Xijing Hospital, Air Force Medical University, Xi'an, China.",
-                "Bioinformatics Center of AMMS, Beijing, China.",
-                "No. 904 Hospital of the PLA Joint Logistics Support Force, Wuxi, China.",
-                "Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Changhai Clinical Research Unit, Naval Medical University, Shanghai, China; Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China. Electronic address: yzhou_2011@126.com.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China. Electronic address: zhangleichns@163.com.",
-                "Stem Cell and Regeneration Medicine Institute, Research Center of Translational Medicine, Naval Medical University, Shanghai, 200433, China. Electronic address: wangyuesmmu@163.com.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Changhai Clinical Research Unit, Naval Medical University, Shanghai, China; Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China; State Key Laboratory of Neurology and Oncology Drug Development, Nanjing, China. Electronic address: chyangpf@163.com."
-              ],
-              "doi": "10.1016/j.redox.2026.104493",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43097958/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Brain Ischemia / Reperfusion",
-                "China Research"
-              ],
-              "studyTypeTags": [
-                "Basic Research"
-              ],
-              "relevance": "high",
-              "score": 5,
-              "scoreReasons": [
-                "+2 专题匹配: Brain Ischemia / Reperfusion",
-                "+3 标题命中专题词"
-              ],
-              "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦脑缺血再灌注损伤。",
-              "source": "PubMed",
-              "researchDirection": "hydrogen-brain-iri",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jcr-2213-2317",
-                "impactFactor": {
-                  "value": 16.2,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 10,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 10,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": null
-              },
-              "digestGroup": "hydrogen-brain-iri",
-              "digestKind": "研究论文",
-              "digestRank": 28,
-              "digestIsReview": false,
-              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            }
-          ],
-          "chinaArticles": [
-            {
-              "pmid": "43097958",
-              "title": "Transcriptional activation of PFKL by NUCKS1 promotes neuronal glycolysis and injury after cerebral ischemia-reperfusion.",
-              "abstract": "Cerebral ischemia-reperfusion (I/R) injury is a major determinant of poor outcomes in ischemic stroke, and its pathogenesis is closely linked to neuronal glycolytic activation. Here, we identified nuclear casein kinase and cyclin-dependent kinase substrate 1 (NUCKS1) as a transcription factor that is markedly upregulated in neurons after cerebral I/R. Neuron-specific NUCKS1 deletion in mice suppressed apoptosis, reduced infarct volume, and improved neurological function. Mechanistically, NUCKS1 transcriptionally activated the glycolytic enzyme phosphofructokinase liver-type (PFKL), enhancing neuronal glycolytic flux and leading to lactate accumulation and excessive reactive oxygen species production. This metabolic shift activated the B-cell lymphoma 2/BAX/caspase-3 apoptotic pathway. Targeted modulation of the NUCKS1-PFKL axis using an engineered adeno-associated viral vector (AAV-PHP.eB-hSyn) significantly mitigated cerebral I/R injury, and this axis was recapitulated in human induced pluripotent stem cell-derived cortical neurons. These findings establish the NUCKS1-PFKL axis as a key regulator of neuronal glycolysis and highlight it as a potential preventive intervention target for ischemic stroke.",
-              "englishSummary": "Cerebral ischemia-reperfusion (I/R) injury is a major determinant of poor outcomes in ischemic stroke, and its pathogenesis is closely linked to neuronal glycolytic activation. Here, we identified nuclear casein kinase and cyclin-dependent kinase substrate 1 (NUCKS1) as a transcription factor that is markedly upregulated in neurons after cerebral I/R. Neuron-specific NUCKS1 deletion in mice suppressed apoptosis, reduced infarct volume, and improved neurological function.",
-              "journal": "Redox biology",
-              "journalIssns": [
-                "2213-2317"
-              ],
-              "publicationDate": "2026-11-24",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Xu H",
-                "Zhang X",
-                "Ma H",
-                "Zhang Y",
-                "Hua W",
-                "Li H",
-                "Gao T",
-                "Liu G",
-                "Wang L",
-                "Zeng Y",
-                "Ma F",
-                "Song M",
-                "Chen R",
-                "Gao Y",
-                "Bai J",
-                "Wang Z",
-                "Zhang H",
-                "Chen S",
-                "Zhang Y",
-                "Cao L",
-                "Liu J",
-                "Zhou Y",
-                "Zhang L",
-                "Wang Y",
-                "Yang P"
-              ],
-              "affiliations": [
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; No. 904 Hospital of the PLA Joint Logistics Support Force, Wuxi, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Changhai Clinical Research Unit, Naval Medical University, Shanghai, China; Institute of Science and Technology for Brain-Inspired Intelligence, Fudan University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Department of Neurosurgery, The First Affiliated Hospital of Ningbo University, Ningbo, China.",
-                "Department of Neurology, Xijing Hospital, Air Force Medical University, Xi'an, China.",
-                "Bioinformatics Center of AMMS, Beijing, China.",
-                "No. 904 Hospital of the PLA Joint Logistics Support Force, Wuxi, China.",
-                "Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Changhai Clinical Research Unit, Naval Medical University, Shanghai, China; Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China. Electronic address: yzhou_2011@126.com.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China. Electronic address: zhangleichns@163.com.",
-                "Stem Cell and Regeneration Medicine Institute, Research Center of Translational Medicine, Naval Medical University, Shanghai, 200433, China. Electronic address: wangyuesmmu@163.com.",
-                "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Changhai Clinical Research Unit, Naval Medical University, Shanghai, China; Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China; State Key Laboratory of Neurology and Oncology Drug Development, Nanjing, China. Electronic address: chyangpf@163.com."
-              ],
-              "doi": "10.1016/j.redox.2026.104493",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43097958/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Brain Ischemia / Reperfusion",
-                "China Research"
-              ],
-              "studyTypeTags": [
-                "Basic Research"
-              ],
-              "relevance": "high",
-              "score": 5,
-              "scoreReasons": [
-                "+2 专题匹配: Brain Ischemia / Reperfusion",
-                "+3 标题命中专题词"
-              ],
-              "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦脑缺血再灌注损伤。",
-              "source": "PubMed",
-              "researchDirection": "hydrogen-brain-iri",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jcr-2213-2317",
-                "impactFactor": {
-                  "value": 16.2,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 10,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 10,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": null
-              },
-              "digestGroup": "hydrogen-brain-iri",
-              "digestKind": "研究论文",
-              "digestRank": 28,
-              "digestIsReview": false,
-              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            }
-          ]
+          "articles": [],
+          "chinaArticles": []
         },
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 125,
+            "recentPublications": 126,
             "directHighRelevance": 65,
-            "metricsPending": 32,
+            "metricsPending": 33,
             "eligible": 11
           },
           "articles": [
@@ -4981,9 +4844,9 @@
       "id": "vascular-flow-vibration",
       "title": "血流震颤与血管功能检测",
       "fileName": "topic-vascular-flow-vibration.json",
-      "libraryCount": 145,
+      "libraryCount": 138,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-11-30T01:56:13.544Z",
+      "lastSuccessfulUpdate": "2026-12-01T09:23:45.831Z",
       "periods": {
         "7": {
           "days": 7,
@@ -5013,9 +4876,9 @@
       "id": "biodegradable-stents",
       "title": "可降解支架",
       "fileName": "topic-biodegradable-stents.json",
-      "libraryCount": 243,
+      "libraryCount": 236,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-11-30T01:56:13.544Z",
+      "lastSuccessfulUpdate": "2026-12-01T09:23:45.831Z",
       "periods": {
         "7": {
           "days": 7,
@@ -5031,8 +4894,8 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 14,
-            "directHighRelevance": 8,
+            "recentPublications": 13,
+            "directHighRelevance": 7,
             "metricsPending": 6,
             "eligible": 0
           },
@@ -5045,14 +4908,14 @@
       "id": "neurovascular-bioelectric",
       "title": "神经与血管电信号互调",
       "fileName": "topic-neurovascular-bioelectric.json",
-      "libraryCount": 113,
+      "libraryCount": 117,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-11-30T01:56:13.544Z",
+      "lastSuccessfulUpdate": "2026-12-01T09:23:45.831Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 2,
+            "recentPublications": 3,
             "directHighRelevance": 0,
             "metricsPending": 0,
             "eligible": 0
@@ -5063,7 +4926,7 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 9,
+            "recentPublications": 11,
             "directHighRelevance": 0,
             "metricsPending": 0,
             "eligible": 0
@@ -5349,6 +5212,92 @@
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
+          "pmid": "43110323",
+          "title": "Sex Related Outcomes after Endovascular Repair of Complex and Thoraco-abdominal Aortic Aneurysms: The SERENA Study.",
+          "abstract": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR).\n\nMETHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023. The primary endpoint was five year aortic related events; the secondary endpoint was five year mortality.\n\nRESULTS: A total of 403 patients (300 men, 103 women; mean age 73.5 ± 7.3 years) were included. Women had more TAAAs (52.4% vs. 21.6%; p < .001) and more urgent repairs (21.4% vs. 9.7%; p < .001). Thirty day aortic related events occurred in 23 of 103 (22.3%) women compared with 34 of 300 (11.3%) men (p = .006). Sex remained an independent predictor of short term aortic related events in multivariable analysis (odds ratio 1.96, 95% confidence interval [CI] 1.00 - 3.82). Mean follow up was 83.0 ± 3.4 months. Five year freedom from aortic related events was 50.9% in women vs. 68.1% in men (log rank p = .015), and overall survival was 55.1% vs. 65.4% (log rank p = .020). Female sex had the strongest independent association with adverse aortic related events (hazard ratio [HR] 2.72, 95% CI 1.60 - 4.63; p < .001), followed by renal insufficiency (HR 2.24, 95% CI 1.27 - 3.97; p = .005) and aneurysm diameter (HR per mm increase 1.03, 95% CI 1.01-1.05; p = .010). Women also had an independently increased risk of death during follow up (HR 1.63, 95% CI 1.10 - 2.44; p = .016). However, this difference was no longer evident beyond the first year in the landmark analysis (HR 1.28, 95% CI 0.80 - 2.05).\n\nCONCLUSION: In this cohort, women had an increased risk of peri-operative death and both early and late aortic related events. The survival disadvantage appears predominantly concentrated within the first year after repair.",
+          "englishSummary": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR). METHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023.",
+          "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+          "journalIssns": [
+            "1532-2165",
+            "1078-5884"
+          ],
+          "publicationDate": "2026-11-30",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "D'Amico R",
+            "Wanhainen A",
+            "Mani K",
+            "Prendes CF"
+          ],
+          "affiliations": [
+            "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden; Department of Vascular Surgery, Basel University Hospital, Basel, Switzerland. Electronic address: rosalinda.damico@gmail.com.",
+            "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden; Department of Imaging and Intervention, Vascular Surgery, Ume&#xe5; University, Ume&#xe5;, Sweden.",
+            "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden."
+          ],
+          "doi": "10.1016/j.ejvs.2026.11.048",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43110323/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Aortic Disease",
+            "Endovascular",
+            "Imaging / Diagnosis"
+          ],
+          "studyTypeTags": [
+            "Cohort"
+          ],
+          "relevance": "high",
+          "score": 7,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: endovascular",
+            "+2 clinical evidence design: cohort",
+            "+2 human study: patients"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及血管腔内修复。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "ejves",
+            "impactFactor": {
+              "value": 8.5,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 31,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 31,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 1,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "Cohort（标题/方法线索）",
+          "digestRank": 32,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
           "pmid": "40279372",
           "title": "Global, regional, and national perspectives on aortic aneurysm burden from 1992 to 2021: temporal patterns and age-period-cohort analyses.",
           "abstract": "AIMS: To assess the global, regional, and country-specific trends in the burden of Aortic aneurysm (AA) from 1992 to 2021, with a focus on mortality rates, disability-adjusted life-years (DALYs), and socio-demographic inequalities.\n\nMETHODS AND RESULTS: The Global Burden of Disease (GBD) 2021 study data were utilized to calculate the age-standardized mortality rates (ASMR) and disability-adjusted life-year rates (ASDR) for AA in 204 countries. Temporal patterns were assessed using Joinpoint regression and age-period-cohort modelling. Cross-country inequalities were evaluated using the slope index of inequality (SII) and concentration index. Globally, the disease burden of AA showed a downward trend. The ASMR for AA decreased from 2.57 per 100 000 (95% uncertainty interval (UI): 2.37, 2.72) in 1992 to 1.86 per 100 000 (95% UI: 1.67, 2.00) in 2021 (EAPC: -1.36%). The age effect indicated that the age-specific mortality rate sharply escalates with age, but opposite trends exist in period and cohort effects. The gender-specific analysis confirmed a consistently higher burden in males, with more pronounced reductions in high socio-demographic index (SDI) regions. Cross-country analyses highlighted widening absolute inequalities (SII: 74.4 to 84.1) but reduced relative inequalities (concentration index: 0.48 to 0.28) over time.\n\nCONCLUSION: There is a downward trend in the global burden of AA from 1992 to 2021, with significant disparities observed across genders, age groups, and SDI regions. These findings emphasize the need for prevention through base healthcare services, risk factor management, and equitable access to interventions to effectively address the disproportionate AA burden.",
@@ -5623,114 +5572,6 @@
           "digestRank": 29,
           "digestIsReview": false,
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-        },
-        {
-          "pmid": "43097958",
-          "title": "Transcriptional activation of PFKL by NUCKS1 promotes neuronal glycolysis and injury after cerebral ischemia-reperfusion.",
-          "abstract": "Cerebral ischemia-reperfusion (I/R) injury is a major determinant of poor outcomes in ischemic stroke, and its pathogenesis is closely linked to neuronal glycolytic activation. Here, we identified nuclear casein kinase and cyclin-dependent kinase substrate 1 (NUCKS1) as a transcription factor that is markedly upregulated in neurons after cerebral I/R. Neuron-specific NUCKS1 deletion in mice suppressed apoptosis, reduced infarct volume, and improved neurological function. Mechanistically, NUCKS1 transcriptionally activated the glycolytic enzyme phosphofructokinase liver-type (PFKL), enhancing neuronal glycolytic flux and leading to lactate accumulation and excessive reactive oxygen species production. This metabolic shift activated the B-cell lymphoma 2/BAX/caspase-3 apoptotic pathway. Targeted modulation of the NUCKS1-PFKL axis using an engineered adeno-associated viral vector (AAV-PHP.eB-hSyn) significantly mitigated cerebral I/R injury, and this axis was recapitulated in human induced pluripotent stem cell-derived cortical neurons. These findings establish the NUCKS1-PFKL axis as a key regulator of neuronal glycolysis and highlight it as a potential preventive intervention target for ischemic stroke.",
-          "englishSummary": "Cerebral ischemia-reperfusion (I/R) injury is a major determinant of poor outcomes in ischemic stroke, and its pathogenesis is closely linked to neuronal glycolytic activation. Here, we identified nuclear casein kinase and cyclin-dependent kinase substrate 1 (NUCKS1) as a transcription factor that is markedly upregulated in neurons after cerebral I/R. Neuron-specific NUCKS1 deletion in mice suppressed apoptosis, reduced infarct volume, and improved neurological function.",
-          "journal": "Redox biology",
-          "journalIssns": [
-            "2213-2317"
-          ],
-          "publicationDate": "2026-11-24",
-          "publicationDatePrecision": "day",
-          "authors": [
-            "Xu H",
-            "Zhang X",
-            "Ma H",
-            "Zhang Y",
-            "Hua W",
-            "Li H",
-            "Gao T",
-            "Liu G",
-            "Wang L",
-            "Zeng Y",
-            "Ma F",
-            "Song M",
-            "Chen R",
-            "Gao Y",
-            "Bai J",
-            "Wang Z",
-            "Zhang H",
-            "Chen S",
-            "Zhang Y",
-            "Cao L",
-            "Liu J",
-            "Zhou Y",
-            "Zhang L",
-            "Wang Y",
-            "Yang P"
-          ],
-          "affiliations": [
-            "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; No. 904 Hospital of the PLA Joint Logistics Support Force, Wuxi, China.",
-            "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Changhai Clinical Research Unit, Naval Medical University, Shanghai, China; Institute of Science and Technology for Brain-Inspired Intelligence, Fudan University, Shanghai, China.",
-            "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China.",
-            "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China.",
-            "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Department of Neurosurgery, The First Affiliated Hospital of Ningbo University, Ningbo, China.",
-            "Department of Neurology, Xijing Hospital, Air Force Medical University, Xi'an, China.",
-            "Bioinformatics Center of AMMS, Beijing, China.",
-            "No. 904 Hospital of the PLA Joint Logistics Support Force, Wuxi, China.",
-            "Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China.",
-            "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Changhai Clinical Research Unit, Naval Medical University, Shanghai, China; Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China.",
-            "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China. Electronic address: yzhou_2011@126.com.",
-            "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China. Electronic address: zhangleichns@163.com.",
-            "Stem Cell and Regeneration Medicine Institute, Research Center of Translational Medicine, Naval Medical University, Shanghai, 200433, China. Electronic address: wangyuesmmu@163.com.",
-            "Neurovascular Center, Changhai Hospital, Naval Medical University, Shanghai, China; Changhai Clinical Research Unit, Naval Medical University, Shanghai, China; Key Laboratory of Molecular Neurobiology of Ministry of Education, Naval Medical University, Shanghai, China; State Key Laboratory of Neurology and Oncology Drug Development, Nanjing, China. Electronic address: chyangpf@163.com."
-          ],
-          "doi": "10.1016/j.redox.2026.104493",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43097958/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "topicTags": [
-            "Brain Ischemia / Reperfusion",
-            "China Research"
-          ],
-          "studyTypeTags": [
-            "Basic Research"
-          ],
-          "relevance": "high",
-          "score": 5,
-          "scoreReasons": [
-            "+2 专题匹配: Brain Ischemia / Reperfusion",
-            "+3 标题命中专题词"
-          ],
-          "isChinaResearch": true,
-          "summaryZh": "这篇文献聚焦脑缺血再灌注损伤。",
-          "source": "PubMed",
-          "researchDirection": "hydrogen-brain-iri",
-          "summaryBasis": "title-and-objective-rules",
-          "journalMetrics": {
-            "journalId": "jcr-2213-2317",
-            "impactFactor": {
-              "value": 16.2,
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 10,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "jcr": {
-              "quartile": "Q1",
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 10,
-              "verified": true,
-              "scope": "source-listed",
-              "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "cas": null
-          },
-          "digestGroup": "hydrogen-brain-iri",
-          "digestKind": "研究论文",
-          "digestRank": 28,
-          "digestIsReview": false,
-          "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
         }
       ]
     },
@@ -6645,42 +6486,37 @@
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
-          "pmid": "40279372",
-          "title": "Global, regional, and national perspectives on aortic aneurysm burden from 1992 to 2021: temporal patterns and age-period-cohort analyses.",
-          "abstract": "AIMS: To assess the global, regional, and country-specific trends in the burden of Aortic aneurysm (AA) from 1992 to 2021, with a focus on mortality rates, disability-adjusted life-years (DALYs), and socio-demographic inequalities.\n\nMETHODS AND RESULTS: The Global Burden of Disease (GBD) 2021 study data were utilized to calculate the age-standardized mortality rates (ASMR) and disability-adjusted life-year rates (ASDR) for AA in 204 countries. Temporal patterns were assessed using Joinpoint regression and age-period-cohort modelling. Cross-country inequalities were evaluated using the slope index of inequality (SII) and concentration index. Globally, the disease burden of AA showed a downward trend. The ASMR for AA decreased from 2.57 per 100 000 (95% uncertainty interval (UI): 2.37, 2.72) in 1992 to 1.86 per 100 000 (95% UI: 1.67, 2.00) in 2021 (EAPC: -1.36%). The age effect indicated that the age-specific mortality rate sharply escalates with age, but opposite trends exist in period and cohort effects. The gender-specific analysis confirmed a consistently higher burden in males, with more pronounced reductions in high socio-demographic index (SDI) regions. Cross-country analyses highlighted widening absolute inequalities (SII: 74.4 to 84.1) but reduced relative inequalities (concentration index: 0.48 to 0.28) over time.\n\nCONCLUSION: There is a downward trend in the global burden of AA from 1992 to 2021, with significant disparities observed across genders, age groups, and SDI regions. These findings emphasize the need for prevention through base healthcare services, risk factor management, and equitable access to interventions to effectively address the disproportionate AA burden.",
-          "englishSummary": "AIMS: To assess the global, regional, and country-specific trends in the burden of Aortic aneurysm (AA) from 1992 to 2021, with a focus on mortality rates, disability-adjusted life-years (DALYs), and socio-demographic inequalities. METHODS AND RESULTS: The Global Burden of Disease (GBD) 2021 study data were utilized to calculate the age-standardized mortality rates (ASMR) and disability-adjusted life-year rates (ASDR) for AA in 204 countries. Temporal patterns were assessed using Joinpoint regression and age-period-cohort modelling.",
-          "journal": "European journal of preventive cardiology",
+          "pmid": "43110323",
+          "title": "Sex Related Outcomes after Endovascular Repair of Complex and Thoraco-abdominal Aortic Aneurysms: The SERENA Study.",
+          "abstract": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR).\n\nMETHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023. The primary endpoint was five year aortic related events; the secondary endpoint was five year mortality.\n\nRESULTS: A total of 403 patients (300 men, 103 women; mean age 73.5 ± 7.3 years) were included. Women had more TAAAs (52.4% vs. 21.6%; p < .001) and more urgent repairs (21.4% vs. 9.7%; p < .001). Thirty day aortic related events occurred in 23 of 103 (22.3%) women compared with 34 of 300 (11.3%) men (p = .006). Sex remained an independent predictor of short term aortic related events in multivariable analysis (odds ratio 1.96, 95% confidence interval [CI] 1.00 - 3.82). Mean follow up was 83.0 ± 3.4 months. Five year freedom from aortic related events was 50.9% in women vs. 68.1% in men (log rank p = .015), and overall survival was 55.1% vs. 65.4% (log rank p = .020). Female sex had the strongest independent association with adverse aortic related events (hazard ratio [HR] 2.72, 95% CI 1.60 - 4.63; p < .001), followed by renal insufficiency (HR 2.24, 95% CI 1.27 - 3.97; p = .005) and aneurysm diameter (HR per mm increase 1.03, 95% CI 1.01-1.05; p = .010). Women also had an independently increased risk of death during follow up (HR 1.63, 95% CI 1.10 - 2.44; p = .016). However, this difference was no longer evident beyond the first year in the landmark analysis (HR 1.28, 95% CI 0.80 - 2.05).\n\nCONCLUSION: In this cohort, women had an increased risk of peri-operative death and both early and late aortic related events. The survival disadvantage appears predominantly concentrated within the first year after repair.",
+          "englishSummary": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR). METHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023.",
+          "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
           "journalIssns": [
-            "2047-4881",
-            "2047-4873"
+            "1532-2165",
+            "1078-5884"
           ],
-          "publicationDate": "2026-11-25",
+          "publicationDate": "2026-11-30",
           "publicationDatePrecision": "day",
           "authors": [
-            "Tang J",
-            "Cheng XE",
-            "He YS",
-            "Ge M",
-            "Shi QQ",
-            "Li XX",
-            "Wei HF",
-            "Zhu YY",
-            "Pan HF",
-            "Wang P"
+            "D'Amico R",
+            "Wanhainen A",
+            "Mani K",
+            "Prendes CF"
           ],
           "affiliations": [
-            "Department of Epidemiology and Biostatistics, School of Public Health, Anhui Medical University, Hefei, Anhui 230032, China.",
-            "Center for Big Data and Population Health of IHM, Anhui Medical University, Hefei, Anhui 230032, China.",
-            "Department of Health Promotion and Behavioral Sciences, School of Public Health, Anhui Medical University, 81 Meishan Road, Hefei, Anhui 230032, China."
+            "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden; Department of Vascular Surgery, Basel University Hospital, Basel, Switzerland. Electronic address: rosalinda.damico@gmail.com.",
+            "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden; Department of Imaging and Intervention, Vascular Surgery, Ume&#xe5; University, Ume&#xe5;, Sweden.",
+            "Department of Surgical Sciences, Vascular Surgery, Uppsala University Hospital, Uppsala, Sweden."
           ],
-          "doi": "10.1093/eurjpc/zwaf266",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40279372/",
+          "doi": "10.1016/j.ejvs.2026.11.048",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43110323/",
           "publicationTypes": [
             "Journal Article"
           ],
           "topicTags": [
             "Aortic Disease",
-            "China Research"
+            "Endovascular",
+            "Imaging / Diagnosis"
           ],
           "studyTypeTags": [
             "Cohort"
@@ -6688,23 +6524,23 @@
           "relevance": "high",
           "score": 7,
           "scoreReasons": [
-            "+3 title vascular surgery topic: aortic aneurysm",
+            "+3 title vascular surgery topic: endovascular",
             "+2 clinical evidence design: cohort",
-            "+2 China affiliation: China"
+            "+2 human study: patients"
           ],
-          "isChinaResearch": true,
-          "summaryZh": "这项队列研究聚焦主动脉瘤及主动脉修复。主要内容涉及死亡风险或生存结局。",
+          "isChinaResearch": false,
+          "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及血管腔内修复。",
           "source": "PubMed",
           "summaryBasis": "title-and-objective-rules",
           "journalMetrics": {
-            "journalId": "jcr-2047-4881",
+            "journalId": "ejves",
             "impactFactor": {
-              "value": 10,
+              "value": 8.5,
               "year": 2025,
               "releaseYear": 2026,
               "sourceId": "jcr-release-2026",
-              "page": 23,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=23",
+              "page": 31,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
               "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
             },
             "jcr": {
@@ -6712,14 +6548,22 @@
               "year": 2025,
               "releaseYear": 2026,
               "sourceId": "jcr-release-2026",
-              "page": 23,
+              "page": 31,
               "verified": true,
               "scope": "source-listed",
               "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=23",
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
               "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
             },
-            "cas": null
+            "cas": {
+              "zone": 1,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
           },
           "digestGroup": "vascular",
           "digestKind": "Cohort（标题/方法线索）",
