@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:06:17.965Z",
+  "generatedAt": "2026-12-03T20:32:58.740Z",
   "defaultWindow": 30,
   "rankingSystem": "JCR",
   "jcrYear": 2025,
@@ -22,16 +22,16 @@
       "id": "vascular",
       "title": "血管外科",
       "fileName": "latest-research.json",
-      "libraryCount": 1032,
+      "libraryCount": 1097,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-02T16:06:17.965Z",
+      "lastSuccessfulUpdate": "2026-12-03T20:32:58.740Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 130,
-            "directHighRelevance": 17,
-            "metricsPending": 7,
+            "recentPublications": 144,
+            "directHighRelevance": 15,
+            "metricsPending": 6,
             "eligible": 1
           },
           "articles": [
@@ -127,10 +127,10 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 424,
-            "directHighRelevance": 78,
-            "metricsPending": 24,
-            "eligible": 21
+            "recentPublications": 444,
+            "directHighRelevance": 75,
+            "metricsPending": 21,
+            "eligible": 20
           },
           "articles": [
             {
@@ -1488,83 +1488,6 @@
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             },
             {
-              "pmid": "43047539",
-              "title": "Machine-learning-derived laboratory signatures associated with postoperative day-3 ultrasound-detected lower-extremity deep vein thrombosis after fractures around the knee.",
-              "abstract": "OBJECTIVE: This study aimed to construct risk-discrimination models for postoperative-day-3 ultrasound-detected lower-extremity deep vein thrombosis (DVT) status in patients with fractures around the knee (FAK) using five machine-learning algorithms and compare model performance across five machine-learning algorithms.\n\nMETHODS: Electronic medical records of 1,071 patients who underwent surgical treatment for FAK at Suining Central Hospital from January 2023 to August 2026 were retrospectively reviewed. Patients were randomly divided into a training set (n = 749) and a test set (n = 322) at a 7:3 ratio. Feature selection occurred exclusively within the training dataset. Predictive variables were screened using least absolute shrinkage and selection operator (LASSO) regression, the Boruta algorithm, and recursive feature elimination-extreme gradient boosting (RFE-XGBoost). Five predictive models were developed, including logistic regression, k-nearest neighbor (KNN), random forest (RF), light gradient-boosting machine (LightGBM), and extreme gradient boosting (XGBoost). Model performance was evaluated comprehensively via the area under the receiver-operating-characteristic curve (AUC), accuracy, sensitivity, specificity, precision, and F1-score. Receiver-operating-characteristic (ROC) curves, calibration curves, and decision-curve analysis (DCA) were utilized to identify the selected model. Finally, Shapley additive explanations (SHAP) were employed to interpret the global and local prediction outputs of the selected model.\n\nRESULTS: Seventeen overlapping features were identified via feature-selection procedures for final modelling, among which postoperative-day-1 and postoperative-day-3 laboratory biomarkers contributed most substantially to model output. XGBoost was chosen for subsequent SHAP interpretability analyses based on balanced performance observed in cross-validated out-of-fold outputs from the training set. Several non-linear models yielded comparably high discrimination, with overlapping 95% confidence intervals for AUROC.The cross-validated AUC for the XGBoost model in the training set was 0.9932, with a classification threshold of 0.57 derived from the Youden index. In the test set, the AUROC was 0.998 (95% CI: 0.993-1.000), AUPRC was 0.996 (95% CI: 0.988-1.000), accuracy was 0.991 (95% CI: 0.978-1.000), sensitivity was 0.969 (95% CI: 0.930-1.000), specificity was 1.000 (95% CI: 1.000-1.000), precision was 1.000 (95% CI: 1.000-1.000), and F1-score was 0.984 (95% CI: 0.964-1.000). The Brier score for the test set was 0.013. Calibration curves and decision-curve analysis demonstrated favourable probability calibration and higher estimated net benefit across a range of threshold probabilities. SHAP-value analysis highlighted that postoperative-day-1 CRP, postoperative-day-3 FIB, postoperative-day-3 APTT, postoperative-day-3 CRP, postoperative-day-3 FDP, postoperative-day-3 PT, postoperative-day-1 UREA, and postoperative-day-1 CREA were major contributing features.\n\nCONCLUSION: The XGBoost model demonstrated excellent discrimination and favorable calibration in the internal test set for identifying postoperative-day-3 ultrasound-detected DVT among patients with FAK. However, several predictors in the final model were measured on postoperative day 3, temporally proximate to the time-point of DVT ascertainment; these biomarkers may reflect biochemical changes secondary to already-formed thrombus rather than pre-thrombotic prospective risk signals. Therefore, the near-perfect discrimination observed in this retrospective cohort should be interpreted cautiously and should not be regarded as definitive evidence of prospective early-prediction performance. Temporal and multicenter external validation using a prespecified prediction time point, ideally restricted to variables available prior to DVT assessment, is required to determine the model's generalizability and prospective clinical applicability.",
-              "englishSummary": "OBJECTIVE: This study aimed to construct risk-discrimination models for postoperative-day-3 ultrasound-detected lower-extremity deep vein thrombosis (DVT) status in patients with fractures around the knee (FAK) using five machine-learning algorithms and compare model performance across five machine-learning algorithms. METHODS: Electronic medical records of 1,071 patients who underwent surgical treatment for FAK at Suining Central Hospital from January 2023 to August 2026 were retrospectively reviewed. Patients were randomly divided into a training set (n = 749) and a test set (n = 322) at a 7:3 ratio.",
-              "journal": "Frontiers in medicine",
-              "journalIssns": [
-                "2296-858X"
-              ],
-              "publicationDate": "2026-11-03",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Deng X",
-                "Liao J",
-                "Lan J",
-                "Wen Y",
-                "Li L"
-              ],
-              "affiliations": [
-                "Department of Lower Extremity Trauma & Orthopedics, Suining Central Hospital, Suining, Sichuan, China."
-              ],
-              "doi": "10.3389/fmed.2026.1992360",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43047539/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Venous Disease",
-                "Imaging / Diagnosis",
-                "China Research"
-              ],
-              "studyTypeTags": [
-                "Cohort"
-              ],
-              "relevance": "high",
-              "score": 8,
-              "scoreReasons": [
-                "+2 clinical evidence design: cohort",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: treatment",
-                "+2 China affiliation: China"
-              ],
-              "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦深静脉血栓。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jcr-2296-858x",
-                "impactFactor": {
-                  "value": 3.6,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 148,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=148",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 148,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=148",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": null
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 31,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
               "pmid": "43091127",
               "title": "Sex-Related Differences in Presentation and Outcomes After Surgery for Acute Type A Aortic Dissection.",
               "abstract": "Background/Objectives: Sex-specific differences are recognized in cardiovascular medicine but remain poorly defined in acute aortic syndromes. We examined the association of sex with early and late outcomes after surgery for acute type A aortic dissection, considering presentation, dissection morphology and operative management. Methods: We retrospectively analyzed 357 consecutive patients (34.2% female) treated between January 2017 and December 2025. Characteristics, dissection morphology, operative strategies and outcomes were compared by sex. Multivariable logistic regression, inverse probability weighting and Cox regression were used. Results: Women were older (median 66 vs. 60 years, p < 0.001) and more often had pericardial tamponade (40.2% vs. 24.3%, p = 0.002) and catecholamine support (45.1% vs. 31.1%, p = 0.009). Thirty-day mortality was 16.4% in women and 14.0% in men (adjusted odds ratio [aOR] 0.85; 95% confidence interval [CI] 0.43-1.63). Results were similar after inverse probability weighting (odds ratio 0.85; 95% CI 0.44-1.63). Five-year survival was 78.6% vs. 81.0% (hazard ratio 0.87; 95% CI 0.53-1.45). New permanent neurologic deficits occurred in 10.7% vs. 7.2% (aOR 1.55; 95% CI 0.68-3.49). Conclusions: Women presented older and more often hemodynamically unstable. After risk adjustment, early mortality, late survival and new permanent neurologic deficits did not differ significantly between sexes. Early mortality was associated with age, malperfusion and hemodynamic instability, but not with female sex.",
@@ -1665,7 +1588,8 @@
               "doi": "10.1161/JAHA.125.045275",
               "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43048814/",
               "publicationTypes": [
-                "Journal Article"
+                "Journal Article",
+                "Multicenter Study"
               ],
               "topicTags": [
                 "Aortic Disease",
@@ -2002,6 +1926,99 @@
               "digestRank": 29,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43072712",
+              "title": "Predicting Morbidity, Mortality, Revision, and Ambulation in Patients Undergoing Major Lower Limb Amputation for Peripheral Arterial Disease or Diabetes Mellitus: The Case for Regional Level Clinical Prediction Models.",
+              "abstract": "OBJECTIVE: Several outcome prediction tools exist to support decision making for patients undergoing major lower limb amputation (MLLA). However, most predict a single outcome, are derived from registry level data, and lack external validation. The present study aimed to develop clinically focussed, multi-outcome prediction tools using granular regional data with immediate external validation on an international database.\n\nMETHODS: This study involved development, and internal and external validation of multivariable binomial and multinomial regression prediction models. All patients undergoing MLLA for ischaemic or diabetic indications between 1 January 2013 and 1 July 2023 at a single regional vascular hub were used for model development. Clinically focussed logistic multivariable binomial and multinomial regression models were developed predicting 30 day and 1 year mortality and revision, 30 day major morbidity or mortality, and best mobility achieved (binary and 3 category). Model complexity, crossvalidated receiver operating curve (ROC) discrimination and calibration were assessed and optimised, with the best performing models undergoing external validation on PERCEIVE study data. External validity was assessed using discrimination and calibration statistics, with one revision attempt permitted.\n\nRESULTS: The development dataset included 609 patients (75.2% men, median age 69 years). Internal crossvalidated ROC values were 0.774 for 30 day mortality, 0.752 for 1 year mortality, 0.679 for 30 day revision, 0.707 for 1 year revision, 0.699 for 30 day major morbidity or mortality, 0.876 for binary best ambulation, and 0.752 for 3 category best ambulation predictions. All models were well calibrated. On external validation the ROC values were 0.616, 0.722, 0.617, 0.488, 0.697, 0.643, and 0.602, respectively.\n\nCONCLUSION: The prediction models performed well for internal \"regional\" patient outcomes, especially for mortality and ambulation. On external validation, like other models externally validated on the PERCEIVE data, they failed to generalise to the wider population undergoing MLLA, except for 1 year mortality. Predicting patient outcomes from pre-operative variables remains challenging; however, regional level modelling may provide better performance over more general prediction tools.",
+              "englishSummary": "OBJECTIVE: Several outcome prediction tools exist to support decision making for patients undergoing major lower limb amputation (MLLA). However, most predict a single outcome, are derived from registry level data, and lack external validation. The present study aimed to develop clinically focussed, multi-outcome prediction tools using granular regional data with immediate external validation on an international database.",
+              "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
+              "journalIssns": [
+                "1532-2165",
+                "1078-5884"
+              ],
+              "publicationDate": "2026-11-23",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Leatherby RJ",
+                "Gwilym BL",
+                "Azhar B",
+                "Wafi A",
+                "Pallmann P",
+                "Waldron CA",
+                "Thomas-Jones E",
+                "Holt P",
+                "Bosanquet D",
+                "Roy IN",
+                "VERN",
+                "PERCEIVE collaborators"
+              ],
+              "affiliations": [
+                "School of Health & Medical Sciences, City St George's University of London, London, UK; St George's Vascular Institute, St George's University Hospital NHS Foundation Trust, London, UK. Electronic address: robert.leatherby@uhs.nhs.uk.",
+                "Centre for Trials Research, Cardiff University School of Medicine, Cardiff, UK.",
+                "School of Health & Medical Sciences, City St George's University of London, London, UK; St George's Vascular Institute, St George's University Hospital NHS Foundation Trust, London, UK."
+              ],
+              "doi": "10.1016/j.ejvs.2026.11.038",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43072712/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "PAD / CLTI",
+                "Endovascular"
+              ],
+              "studyTypeTags": [
+                "Registry"
+              ],
+              "relevance": "high",
+              "score": 6,
+              "scoreReasons": [
+                "+2 clinical evidence design: registry",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: outcome"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦下肢外周动脉疾病与血管疾病及其治疗。主要内容涉及风险预测模型或评分、截肢风险与保肢结局、死亡风险或生存结局。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "ejves",
+                "impactFactor": {
+                  "value": 8.5,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 31,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 31,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 1,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "研究论文",
+              "digestRank": 29,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             }
           ],
           "chinaArticles": [
@@ -2246,83 +2263,6 @@
               "digestRank": 32,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43047539",
-              "title": "Machine-learning-derived laboratory signatures associated with postoperative day-3 ultrasound-detected lower-extremity deep vein thrombosis after fractures around the knee.",
-              "abstract": "OBJECTIVE: This study aimed to construct risk-discrimination models for postoperative-day-3 ultrasound-detected lower-extremity deep vein thrombosis (DVT) status in patients with fractures around the knee (FAK) using five machine-learning algorithms and compare model performance across five machine-learning algorithms.\n\nMETHODS: Electronic medical records of 1,071 patients who underwent surgical treatment for FAK at Suining Central Hospital from January 2023 to August 2026 were retrospectively reviewed. Patients were randomly divided into a training set (n = 749) and a test set (n = 322) at a 7:3 ratio. Feature selection occurred exclusively within the training dataset. Predictive variables were screened using least absolute shrinkage and selection operator (LASSO) regression, the Boruta algorithm, and recursive feature elimination-extreme gradient boosting (RFE-XGBoost). Five predictive models were developed, including logistic regression, k-nearest neighbor (KNN), random forest (RF), light gradient-boosting machine (LightGBM), and extreme gradient boosting (XGBoost). Model performance was evaluated comprehensively via the area under the receiver-operating-characteristic curve (AUC), accuracy, sensitivity, specificity, precision, and F1-score. Receiver-operating-characteristic (ROC) curves, calibration curves, and decision-curve analysis (DCA) were utilized to identify the selected model. Finally, Shapley additive explanations (SHAP) were employed to interpret the global and local prediction outputs of the selected model.\n\nRESULTS: Seventeen overlapping features were identified via feature-selection procedures for final modelling, among which postoperative-day-1 and postoperative-day-3 laboratory biomarkers contributed most substantially to model output. XGBoost was chosen for subsequent SHAP interpretability analyses based on balanced performance observed in cross-validated out-of-fold outputs from the training set. Several non-linear models yielded comparably high discrimination, with overlapping 95% confidence intervals for AUROC.The cross-validated AUC for the XGBoost model in the training set was 0.9932, with a classification threshold of 0.57 derived from the Youden index. In the test set, the AUROC was 0.998 (95% CI: 0.993-1.000), AUPRC was 0.996 (95% CI: 0.988-1.000), accuracy was 0.991 (95% CI: 0.978-1.000), sensitivity was 0.969 (95% CI: 0.930-1.000), specificity was 1.000 (95% CI: 1.000-1.000), precision was 1.000 (95% CI: 1.000-1.000), and F1-score was 0.984 (95% CI: 0.964-1.000). The Brier score for the test set was 0.013. Calibration curves and decision-curve analysis demonstrated favourable probability calibration and higher estimated net benefit across a range of threshold probabilities. SHAP-value analysis highlighted that postoperative-day-1 CRP, postoperative-day-3 FIB, postoperative-day-3 APTT, postoperative-day-3 CRP, postoperative-day-3 FDP, postoperative-day-3 PT, postoperative-day-1 UREA, and postoperative-day-1 CREA were major contributing features.\n\nCONCLUSION: The XGBoost model demonstrated excellent discrimination and favorable calibration in the internal test set for identifying postoperative-day-3 ultrasound-detected DVT among patients with FAK. However, several predictors in the final model were measured on postoperative day 3, temporally proximate to the time-point of DVT ascertainment; these biomarkers may reflect biochemical changes secondary to already-formed thrombus rather than pre-thrombotic prospective risk signals. Therefore, the near-perfect discrimination observed in this retrospective cohort should be interpreted cautiously and should not be regarded as definitive evidence of prospective early-prediction performance. Temporal and multicenter external validation using a prespecified prediction time point, ideally restricted to variables available prior to DVT assessment, is required to determine the model's generalizability and prospective clinical applicability.",
-              "englishSummary": "OBJECTIVE: This study aimed to construct risk-discrimination models for postoperative-day-3 ultrasound-detected lower-extremity deep vein thrombosis (DVT) status in patients with fractures around the knee (FAK) using five machine-learning algorithms and compare model performance across five machine-learning algorithms. METHODS: Electronic medical records of 1,071 patients who underwent surgical treatment for FAK at Suining Central Hospital from January 2023 to August 2026 were retrospectively reviewed. Patients were randomly divided into a training set (n = 749) and a test set (n = 322) at a 7:3 ratio.",
-              "journal": "Frontiers in medicine",
-              "journalIssns": [
-                "2296-858X"
-              ],
-              "publicationDate": "2026-11-03",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Deng X",
-                "Liao J",
-                "Lan J",
-                "Wen Y",
-                "Li L"
-              ],
-              "affiliations": [
-                "Department of Lower Extremity Trauma & Orthopedics, Suining Central Hospital, Suining, Sichuan, China."
-              ],
-              "doi": "10.3389/fmed.2026.1992360",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43047539/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Venous Disease",
-                "Imaging / Diagnosis",
-                "China Research"
-              ],
-              "studyTypeTags": [
-                "Cohort"
-              ],
-              "relevance": "high",
-              "score": 8,
-              "scoreReasons": [
-                "+2 clinical evidence design: cohort",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: treatment",
-                "+2 China affiliation: China"
-              ],
-              "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦深静脉血栓。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jcr-2296-858x",
-                "impactFactor": {
-                  "value": 3.6,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 148,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=148",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 148,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=148",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": null
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 31,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             }
           ]
         }
@@ -2332,16 +2272,16 @@
       "id": "hydrogen-brain-iri",
       "title": "氢气治疗与脑缺血再灌注",
       "fileName": "topic-hydrogen-brain-iri.json",
-      "libraryCount": 1174,
+      "libraryCount": 1142,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-02T16:06:17.965Z",
+      "lastSuccessfulUpdate": "2026-12-03T20:32:58.740Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 20,
-            "directHighRelevance": 11,
-            "metricsPending": 9,
+            "recentPublications": 21,
+            "directHighRelevance": 10,
+            "metricsPending": 7,
             "eligible": 0
           },
           "articles": [],
@@ -2350,9 +2290,9 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 138,
+            "recentPublications": 137,
             "directHighRelevance": 71,
-            "metricsPending": 37,
+            "metricsPending": 38,
             "eligible": 10
           },
           "articles": [
@@ -4044,14 +3984,14 @@
       "id": "vascular-flow-vibration",
       "title": "血流震颤与血管功能检测",
       "fileName": "topic-vascular-flow-vibration.json",
-      "libraryCount": 138,
+      "libraryCount": 135,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-02T16:06:17.965Z",
+      "lastSuccessfulUpdate": "2026-12-03T20:32:58.740Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 0,
+            "recentPublications": 1,
             "directHighRelevance": 0,
             "metricsPending": 0,
             "eligible": 0
@@ -4062,7 +4002,7 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 8,
+            "recentPublications": 10,
             "directHighRelevance": 2,
             "metricsPending": 2,
             "eligible": 0
@@ -4076,15 +4016,15 @@
       "id": "biodegradable-stents",
       "title": "可降解支架",
       "fileName": "topic-biodegradable-stents.json",
-      "libraryCount": 231,
+      "libraryCount": 228,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-02T16:06:17.965Z",
+      "lastSuccessfulUpdate": "2026-12-03T20:32:58.740Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 0,
-            "directHighRelevance": 0,
+            "recentPublications": 1,
+            "directHighRelevance": 1,
             "metricsPending": 0,
             "eligible": 0
           },
@@ -4094,8 +4034,8 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 12,
-            "directHighRelevance": 7,
+            "recentPublications": 13,
+            "directHighRelevance": 8,
             "metricsPending": 6,
             "eligible": 0
           },
@@ -4108,14 +4048,14 @@
       "id": "neurovascular-bioelectric",
       "title": "神经与血管电信号互调",
       "fileName": "topic-neurovascular-bioelectric.json",
-      "libraryCount": 120,
+      "libraryCount": 118,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-02T16:06:17.965Z",
+      "lastSuccessfulUpdate": "2026-12-03T20:32:58.740Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 4,
+            "recentPublications": 3,
             "directHighRelevance": 0,
             "metricsPending": 0,
             "eligible": 0
