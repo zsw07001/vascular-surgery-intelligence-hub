@@ -54,55 +54,6 @@
     "researchDirection": "vascular-flow-vibration"
   },
   {
-    "pmid": "39760966",
-    "title": "Machine learning models based on FEM simulation of hoop mode vibrations to enable ultrasonic cuffless measurement of blood pressure.",
-    "abstract": "Blood pressure (BP) is one of the vital physiological parameters, and its measurement is done routinely for almost all patients who visit hospitals. Cuffless BP measurement has been of great research interest over the last few years. In this paper, we aim to establish a method for cuffless measurement of BP using ultrasound. In this method, the arterial wall is pushed with an acoustic radiation force impulse (ARFI). After the completion of the ARFI pulse, the artery undergoes impulsive unloading which stimulates a hoop mode vibration. We designed two machine learning (ML) models which make it possible to estimate the internal pressure of the artery using ultrasonically measurable parameters. To generate the training data for the ML models, we did extensive finite element method (FEM) eigen frequency simulations for different tubes under pressure by sweeping through a range of values for inner lumen diameter (ILD), tube density (TD), elastic modulus, internal pressure (IP), tube length, and Poisson's ratio. Through image processing applied on images of different eigen modes supported for each simulated case, we identified its hoop mode frequency (HMF). Two different ML models were designed based on the simulated data. One is a four-parameter model (FPM) that takes tube thickness (TT), TD, ILD, and HMF as the inputs and gives out IP as output. Second is a three-parameter model (TPM) that takes TT, ILD, and HMF as inputs and IP as output. The accuracy of these models was assessed using simulated data, and their performance was confirmed through experimental verification on two arterial phantoms across a range of pressure values. The first prediction model (FPM) exhibited a mean absolute percentage error (MAPE) of 5.63% for the simulated data and 3.68% for the experimental data. The second prediction model (TPM) demonstrated a MAPE of 6.5% for simulated data and 8.73% for experimental data. We were able to create machine learning models that can measure pressure within an elastic tube through ultrasonically measurable parameters and verified their performance to be adequate for BP measurement applications. This work establishes a pathway for cuffless, continuous, real-time, and non-invasive measurement of BP using ultrasound.",
-    "englishSummary": "Blood pressure (BP) is one of the vital physiological parameters, and its measurement is done routinely for almost all patients who visit hospitals. Cuffless BP measurement has been of great research interest over the last few years. In this paper, we aim to establish a method for cuffless measurement of BP using ultrasound.",
-    "journal": "Medical & biological engineering & computing",
-    "journalIssns": [
-      "1741-0444",
-      "0140-0118"
-    ],
-    "publicationDate": "2025-01-06",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Kumar R",
-      "Kumar V",
-      "Rich C",
-      "Lemmerhirt D",
-      "Balendra",
-      "Fowlkes JB",
-      "Sahani AK"
-    ],
-    "affiliations": [
-      "Department of Bioengineering, University of Pittsburgh, Swanson School of Engineering, 302 Benedum Hall 3700 O'Hara Street, Pittsburgh, PA, 15260, USA. ravinderkumar702@gmail.com.",
-      "Department of Biomedical Engineering, Indian Institute of Technology, Ropar, Punjab, India.",
-      "Sonetics Ultrasound Inc, Ann Arbor, MI, USA.",
-      "Basic Radiological Science Division, University of Michigan, Ann Arbor, MI, USA."
-    ],
-    "doi": "10.1007/s11517-024-03268-9",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39760966/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Flow Vibration / Thrill",
-      "Vascular Function / Sensing"
-    ],
-    "studyTypeTags": [],
-    "relevance": "high",
-    "score": 7,
-    "scoreReasons": [
-      "+2 专题匹配: Flow Vibration / Thrill",
-      "+2 专题匹配: Vascular Function / Sensing",
-      "+3 标题命中专题词"
-    ],
-    "isChinaResearch": false,
-    "summaryZh": "主要内容涉及风险预测模型或评分、振动、声学或血流信号检测。",
-    "source": "PubMed",
-    "researchDirection": "vascular-flow-vibration"
-  },
-  {
     "pmid": "39565925",
     "title": "Force-induced tissue compression alters circulating hormone levels and biomarkers of peripheral vascular and sensorineural dysfunction in an animal model of hand-arm vibration syndrome.",
     "abstract": "Workers regularly using vibrating hand tools may develop a disorder referred to as hand-arm vibration syndrome (HAVS). HAVS is characterized by cold-induced vasospasms in the hands and fingers that result in blanching of the skin, loss of sensory function, pain, and reductions in manual dexterity. Exposure to vibration induces some of these symptoms. However, the soft tissues of the hands and fingers of workers are compressed as a result of the force generated when a worker grips a tool. The compression of these soft tissues might also contribute to the development of HAVS. The goal of this study was to use an established rat tail model to determine the mechanisms by which compression of the tail tissues affects (1) the ventral tail artery (VTA) and ventral tail nerves (VTN), (2) nerves and sensory receptors in the skin, (3) dorsal root ganglia (DRG), and (4) spinal cord. Tissue compression resulted in the following changes (1) circulating pituitary and steroid hormone concentrations, (2) expression of factors that modulate vascular function in the skin and tail artery, and (3) factors associated with nerve damage, DRG, and spinal cord. Some of these observed effects differed from those previously noted with vibration exposure. Based upon these findings, the effects of applied force and vibration are different. Studies examining the combination of these factors might provide data that may potentially be used to improve risk assessment and support revision of standards.",
@@ -629,51 +580,6 @@
     ],
     "isChinaResearch": false,
     "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
-    "source": "PubMed",
-    "researchDirection": "vascular-flow-vibration"
-  },
-  {
-    "pmid": "41787200",
-    "title": "Ultrasound-targeted delivery of miR-513a-5p inhibits ferroptosis and restores vascular function in preeclampsia.",
-    "abstract": "Preeclampsia (PE) is a hypertensive pregnancy disorder with limited therapeutic options. This study explores the role of miR-513a-5p in modulating ferroptosis via TXNIP and evaluates its therapeutic delivery using ultrasound-targeted microbubble destruction (UTMD). miR-513a-5p was identified as significantly downregulated in PE through GEO analysis (GSE84260). To assess its function, miR-513a-5p was overexpressed in HTR-8/SVneo and TEV-1 trophoblast cells, and its effects on proliferation, apoptosis, migration, and ferroptosis were evaluated. TXNIP was investigated as a mechanistic target using dual-luciferase and RNA pulldown assays, and its functional relevance was tested via rescue experiments. To assess translational applicability, miR-513a-5p was delivered using UTMD both in vitro and via tail vein injection in a rat model of PE. On gestational day (GD) 19, blood pressure, urinary protein, and fetal survival were assessed. On GD22, oxidative stress markers such as reactive oxygen species (ROS), malondialdehyde (MDA), Fe2+, glutathione (GSH), superoxide dismutase (SOD), ferroptosis regulators (GPX4, SLC7A11), and angiogenic factors (sFlt-1, PlGF, VEGF) were measured. Bioinformatics analysis revealed miR-513a-5p as one of the significantly downregulated miRNAs in PE which was validated in placental tissues. miR-513a-5p overexpression promoted trophoblast proliferation, migration, and EMT, and reduced apoptosis and ferroptosis in trophoblast cells. TXNIP was validated as a direct target of miR-513a-5p, and its reintroduction reversed the protective effects of miR-513a-5p. UTMD enhanced miR-513a-5p delivery in vitro compared to lipofection and improved trophoblast viability and function. In vivo, administration of UTMD-mediated miR-513a-5p delivery reduced blood pressure, proteinuria, and oxidative stress, and improved fetal survival, antioxidant levels, and vascular markers. UTMD enhanced miR-513a-5p delivery in vitro and promoted trophoblast function.",
-    "englishSummary": "Preeclampsia (PE) is a hypertensive pregnancy disorder with limited therapeutic options. This study explores the role of miR-513a-5p in modulating ferroptosis via TXNIP and evaluates its therapeutic delivery using ultrasound-targeted microbubble destruction (UTMD). miR-513a-5p was identified as significantly downregulated in PE through GEO analysis (GSE84260).",
-    "journal": "Journal of molecular histology",
-    "journalIssns": [
-      "1567-2387",
-      "1567-2379"
-    ],
-    "publicationDate": "2026-03-06",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Zhang Y",
-      "Li H",
-      "Yang X"
-    ],
-    "affiliations": [
-      "Department of Obstetrics, The First Hospital of Shanxi Medical University, Taiyuan, 030000, Shanxi, China. qianqianfighting5@163.com.",
-      "Department of Vascular Surgery, The Second Hospital of Shanxi Medical University, Taiyuan, 030000, Shanxi, China.",
-      "Department of Obstetrics, The First Hospital of Shanxi Medical University, Taiyuan, 030000, Shanxi, China."
-    ],
-    "doi": "10.1007/s10735-026-10723-4",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41787200/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Vascular Function / Sensing",
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "Basic Research"
-    ],
-    "relevance": "high",
-    "score": 5,
-    "scoreReasons": [
-      "+2 专题匹配: Vascular Function / Sensing",
-      "+3 标题命中专题词"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "这篇文献聚焦血管功能及血管壁力学特征。",
     "source": "PubMed",
     "researchDirection": "vascular-flow-vibration"
   },
@@ -2164,6 +2070,95 @@
     "researchDirection": "vascular-flow-vibration"
   },
   {
+    "pmid": "43137464",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "abstract": "BACKGROUND: Cerebrovascular dysfunction and impaired myogenic autoregulation are early drivers of cognitive decline in Alzheimer's disease (AD) and Alzheimer's disease-related dementias (ADRD). The adaptor protein p66Shc, a key regulator of oxidative stress and vascular function, is upregulated in cerebral vessels during pathological aging and has been linked to hypertension- and diabetes-related ADRD. This study evaluates whether pharmacologic modulation of p66Shc with SHetA2 can restore cerebrovascular myogenic function across multiple dementia-related vascular pathologies.\n\nMETHODS: Middle cerebral arteries (MCAs) were isolated from TgF344-AD (AD; 24 weeks), salt-sensitive hypertension-related ADRD (SS p66Shc+/+; 12 weeks with 3 weeks of 4% high-salt diet), diabetes-related ADRD (T2DN; 24 weeks) rats, and age-matched WT controls. MCAs were treated ex vivo with either vehicle (0.1% DMSO) or SHetA2 (5 µM in 0.1% DMSO). Pressure-diameter relationships of the MCA were recorded, with transmural pressure increased from 40 to 160 mmHg in 20 mmHg increments. In parallel, p66Shc expression in AD brain tissue was quantified by Western blotting, and cellular localization within cerebral vessels was determined by immunohistochemistry. Oxidative stress in MCAs and primary cerebral vascular smooth muscle cells (VSMCs) was assessed by immunohistochemistry and immunocytochemistry.\n\nRESULTS: p66Shc localized strongly to VSMCs in both rat and human cerebral vessels, and AD rats exhibited markedly elevated p66Shc expression in brain tissue. Across all three disease models (AD, hypertension, and diabetes-related ADRD), the myogenic response of the MCA was significantly impaired. SHetA2 selectively restored the impaired myogenic response in diseased vessels, with no measurable effect in corresponding WT controls. In parallel, cerebral VSMCs from AD and ADRD rats showed significantly increased reactive oxygen species levels, as demonstrated by enhanced DHE and MitoSOX staining in both isolated VSMCs and freshly isolated MCAs. This elevation in cytosolic and mitochondrial superoxide is consistent with p66Shc-dependent oxidative stress signaling.\n\nCONCLUSION: SHetA2 effectively restores impaired myogenic function across AD and ADRD models by targeting p66Shc-dependent cerebrovascular dysfunction. These findings support p66Shc modulation as a promising therapeutic strategy to improve vascular autoregulation and mitigate dementia-related decline.",
+    "englishSummary": "BACKGROUND: Cerebrovascular dysfunction and impaired myogenic autoregulation are early drivers of cognitive decline in Alzheimer's disease (AD) and Alzheimer's disease-related dementias (ADRD). The adaptor protein p66Shc, a key regulator of oxidative stress and vascular function, is upregulated in cerebral vessels during pathological aging and has been linked to hypertension- and diabetes-related ADRD. This study evaluates whether pharmacologic modulation of p66Shc with SHetA2 can restore cerebrovascular myogenic function across multiple dementia-related vascular pathologies.",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "journalIssns": [
+      "1552-5279",
+      "1552-5260"
+    ],
+    "publicationDate": "2026-12-01",
+    "publicationDatePrecision": "month",
+    "authors": [
+      "Morgan GC",
+      "Miller B",
+      "Gregory A",
+      "Tang C",
+      "Staruschenko A",
+      "Sorokin A",
+      "Fan F"
+    ],
+    "affiliations": [
+      "Medical College of Georgia Augusta University, Physiology, Augusta, GA, USA.",
+      "Medical College of Wisconsin, Milwaukee, WI, USA.",
+      "Medical College of Georgia-Augusta University, Physiology, Augusta, GA, USA.",
+      "University of South Florida, Tampa, FL, USA.",
+      "Medical College of Wisconsin, Wilwaukee, WI, USA."
+    ],
+    "doi": "10.1002/alz71965_001541",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43137464/",
+    "publicationTypes": [
+      "Journal Article"
+    ],
+    "topicTags": [
+      "Vascular Function / Sensing"
+    ],
+    "studyTypeTags": [
+      "Basic Research"
+    ],
+    "relevance": "medium",
+    "score": 2,
+    "scoreReasons": [
+      "+2 专题匹配: Vascular Function / Sensing"
+    ],
+    "isChinaResearch": false,
+    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
+    "source": "PubMed",
+    "researchDirection": "vascular-flow-vibration"
+  },
+  {
+    "pmid": "43136393",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "abstract": "BACKGROUND: Alzheimer's disease (AD) is a progressive neurodegenerative disorder defined by the accumulation and pathological interplay of β-amyloid and tau. Beyond proteinopathy, evidence supports a system-level disruption of bioenergetic and redox homeostasis that impairs neuronal, immune, and vascular function, accelerating disease progression. Soluble tau oligomers are highly neurotoxic intermediates that promote tau misfolding, facilitate β-amyloid propagation, and compromise mitochondrial integrity. Neuroinflammation, particularly microglial activation, is central to AD and an important therapeutic target; however, how amyloid/tau pathology intersects with microglial metabolic regulation remains incompletely understood. In our prior in vitro work, mouse neuroblastoma (N2a) cells expressing mutant human tau (P301L) showed reduced oxidative phosphorylation compared with non-mutant tau controls, and BV2 microglial metabolism could be modulated using optogenetic tools to enhance energy production by reducing glycolysis. Building on these findings, we used a BV2 microglia-N2a co-culture model (tau-expressing and control) to investigate microglia-neuron metabolic crosstalk in the context of tau-associated stress.\n\nMETHODS: Mouse BV2 microglia were co-cultured with tau-expressing or control N2a cells. BV2 cells were activated with lipopolysaccharide (LPS) or oligomeric Aβ (oAβ), and downstream effects on both BV2 and N2a cells were assessed. Mitochondrial bioenergetic proteins were quantified by Western blotting, and metabolic function was measured using the Seahorse XF Cell Mito Stress Test and Glycolysis Stress Test. BV2 mitochondrial changes were imaged and quantified by confocal microscopy.\n\nRESULTS: In co-culture, LPS-primed BV2 microglia showed marked microglial mitochondrial fragmentation, reduced respiratory capacity, and dysregulation of key metabolic enzymes, regardless of whether paired N2a cells expressed tau. Conditioned media from LPS-primed BV2 cells reduced tau accumulation in mutant tau-expressing N2a cells; however, this reduction was insufficient to restore neuronal bioenergetic function. oAβ priming increased BV2 glycolysis in monoculture, but this response was attenuated in co-culture, and BV2 co-culture (±oAβ priming) blunted N2a glycolysis and glycolytic capacity, consistent with reduced glycolytic reserve and metabolic flexibility.\n\nCONCLUSION: Together, these findings support bidirectional microglia-neuron crosstalk in which inflammatory microglial metabolism modulates tau burden yet promotes persistent mitochondrial dysfunction. Targeting microglial metabolic state may therefore represent a tractable strategy to shift neuroinflammatory responses toward more protective outcomes in tauopathy-relevant contexts.",
+    "englishSummary": "BACKGROUND: Alzheimer's disease (AD) is a progressive neurodegenerative disorder defined by the accumulation and pathological interplay of β-amyloid and tau. Beyond proteinopathy, evidence supports a system-level disruption of bioenergetic and redox homeostasis that impairs neuronal, immune, and vascular function, accelerating disease progression. Soluble tau oligomers are highly neurotoxic intermediates that promote tau misfolding, facilitate β-amyloid propagation, and compromise mitochondrial integrity.",
+    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "journalIssns": [
+      "1552-5279",
+      "1552-5260"
+    ],
+    "publicationDate": "2026-12-01",
+    "publicationDatePrecision": "month",
+    "authors": [
+      "Wong JH",
+      "Barron A"
+    ],
+    "affiliations": [
+      "Nanyang Technological University, LKCMedicine, Singapore, Singapore."
+    ],
+    "doi": "10.1002/alz71965_002196",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43136393/",
+    "publicationTypes": [
+      "Journal Article"
+    ],
+    "topicTags": [
+      "Vascular Function / Sensing"
+    ],
+    "studyTypeTags": [
+      "Basic Research"
+    ],
+    "relevance": "medium",
+    "score": 2,
+    "scoreReasons": [
+      "+2 专题匹配: Vascular Function / Sensing"
+    ],
+    "isChinaResearch": false,
+    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
+    "source": "PubMed",
+    "researchDirection": "vascular-flow-vibration"
+  },
+  {
     "pmid": "43064861",
     "title": "Placental abnormalities in congenital diaphragmatic hernia: A systematic review of experimental and clinical studies.",
     "abstract": "The placenta is essential for fetal organ development, and its dysfunction is implicated in several congenital anomalies. However, little is known about the status and role of the placenta in congenital diaphragmatic hernia (CDH). Herein, we aimed to define the incidence of placental abnormalities in CDH and characterize gross morphology, histology, molecular pathways, and vascular function. Using a predefined search strategy, we performed a systematic review following PRISMA guidelines. Human and animal studies reporting on placental and/or umbilical cord abnormalities in CDH were analyzed. Of 2,820 records identified, 14 articles were included. Human studies reported no consistent macroscopic placental phenotype. Cord abnormalities included hypercoiling, abnormal insertion, and single umbilical artery. Fetal vascular malperfusion, thrombotic lesions, and chronic inflammation were reported at histology. Ex-vivo CDH fetoplacental arteries showed impaired function with excessive constriction and inadequate relaxation. Animal studies reported reduced placental weight, trophoblast injury and apoptosis, and altered retinoid metabolism. Despite extensive literature on CDH, the status of the placenta remains understudied. Available evidence indicates that CDH is associated with abnormalities involving fetal placental vascular pathology. Studies using standardized assessment are needed to define the role of the placenta in CDH and correlate its status with disease severity and neonatal outcomes.",
@@ -2759,6 +2754,55 @@
     "researchDirection": "vascular-flow-vibration"
   },
   {
+    "pmid": "42784862",
+    "title": "The senescence ecosystem in genomic and epigenomic evolution during inflammation-associated carcinogenesis.",
+    "abstract": "Chronic inflammation promotes cancer through repeated tissue injury, incomplete repair, and selection of adapted cell clones, but the mechanisms that convert a reversible inflammatory response into a tumor-permissive state remain incompletely defined. Cellular senescence provides a plausible, context-dependent component of this process. Although senescence initially limits expansion of damaged cells, persistent senescent cells and their niches can alter DNA-damage exposure, epigenomic state, immune surveillance, stromal mechanics, vascular function, and the fitness landscape encountered by neighboring clones. This Review links DNA damage, replication stress, telomere dysfunction, chromosomal instability, senescence escape, DNA methylation, chromatin remodeling, and inflammatory memory with spatially and temporally structured clonal selection. We compare organ-specific trajectories in inflammatory bowel disease, chronic liver disease, chronic pancreatitis, Helicobacter pylori gastritis, and chronic obstructive pulmonary disease, and appraise evidence from longitudinal human studies, cross-sectional observations, animal perturbations, and in vitro experiments. We also evaluate biomarkers and senotherapies according to their current evidence level. Finally, we present the Senescence Ecosystem Framework as a set of testable propositions concerning where senescent cells reside, how their functions change over time, and whether their niches alter the expansion of genetically or epigenetically altered clones. This framework extends the senescence-associated secretory phenotype (SASP) and tumor-microenvironment models without treating senescence as a proven independent cause of malignant evolution.",
+    "englishSummary": "Chronic inflammation promotes cancer through repeated tissue injury, incomplete repair, and selection of adapted cell clones, but the mechanisms that convert a reversible inflammatory response into a tumor-permissive state remain incompletely defined. Cellular senescence provides a plausible, context-dependent component of this process. Although senescence initially limits expansion of damaged cells, persistent senescent cells and their niches can alter DNA-damage exposure, epigenomic state, immune surveillance, stromal mechanics, vascular function, and the fitness landscape encountered by neighboring clones.",
+    "journal": "Cancer genetics",
+    "journalIssns": [
+      "2210-7762"
+    ],
+    "publicationDate": "2026-09-19",
+    "publicationDatePrecision": "day",
+    "authors": [
+      "Cao Y",
+      "Guo K",
+      "Wang D",
+      "Wang Z",
+      "Ren S"
+    ],
+    "affiliations": [
+      "Department of Radiology, Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, China. Electronic address: 983630231@qq.com.",
+      "Department of Radiology, Shandong Key Laboratory of Multimodal Imaging Artificial Intelligence and Genetics, Shandong Provincial Hospital Affiliated to Shandong First Medical University, Jinan, China. Electronic address: kguo@sdfmu.edu.cn.",
+      "Department of Pathology, The School of Medicine, Nankai University, Tianjin, China. Electronic address: wangdekun@nankai.edu.cn.",
+      "Department of Radiology, Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, China. Electronic address: zhongqiuwang@njucm.edu.cn.",
+      "Department of Radiology, Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, China. Electronic address: shuairen@njucm.edu.cn."
+    ],
+    "doi": "10.1016/j.cancergen.2026.09.005",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42784862/",
+    "publicationTypes": [
+      "Journal Article",
+      "Review"
+    ],
+    "topicTags": [
+      "Vascular Function / Sensing",
+      "China Research"
+    ],
+    "studyTypeTags": [
+      "Basic Research",
+      "Review"
+    ],
+    "relevance": "medium",
+    "score": 2,
+    "scoreReasons": [
+      "+2 专题匹配: Vascular Function / Sensing"
+    ],
+    "isChinaResearch": true,
+    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
+    "source": "PubMed",
+    "researchDirection": "vascular-flow-vibration"
+  },
+  {
     "pmid": "42702804",
     "title": "Increased Disarray of Extracellular Matrix Collagen-I Fiber Network and Compromised Biomechanics in Aortae From Marfan-Syndrome Mice Assessed Through Combined Opto-Biomechatronics.",
     "abstract": "Fibrillin‑1 (FBN1) mutations lead to extracellular matrix (ECM) defects with progressive aortic dilation in Marfan's syndrome (MFS). MFS thoracic aortas have increased stiffness, but how visco-elastic and microstructural abnormalities affect in vivo hemodynamics remains inconclusive. We applied ex vivo uniaxial visco-elasticity stress-relaxation testing and simultaneous 3D collagen Second Harmonic Generation (SHG) imaging to MFS and wt littermate linearized aortic strips with in vivo vascular function. MFS mouse (Fbn1mgR/mgR) aortas were stiffer and more viscous. SHG imaging revealed MFS ECM disorganization at rest and stronger collagen-alignment strain response than wt strips, indicating greater fibrillar straightening capacity. in vivo, MFS mice developed early, progressive aortic dilation. Pulse wave velocity was elevated in young MFS mice pre-dilation but declined as aneurysms formed. Female MFS aortic peak pressure and velocity were normal, but reduced in MFS-males vs. wt. Ex vivo perfused wt carotid arteries were highly compliant. Female MFS carotids were stiffer, had reduced radial strain, a right‑shifted pressure-strain curve and minimal wall‑thickness changes. MFS carotids did not recover baseline diameter after perfusion, indicating impaired visco-elastic recoil. We demonstrate early visco-elastic MFS aortic dysfunction and ECM disorder. Mechanistically, the larger collagen-straightening capacity in MFS cannot compensate for the increased visco-elasticity during a beat-to-beat cycle.",
@@ -3244,56 +3288,6 @@
     "researchDirection": "vascular-flow-vibration"
   },
   {
-    "pmid": "41514046",
-    "title": "Brown adipose tissue-derived exosomes ameliorate obesity-related hypertension via HuR-mediated restoration of endothelial function.",
-    "abstract": "BACKGROUND: Obesity-related hypertension (OH) is driven by endothelial dysfunction, chronic inflammation, and oxidative stress, yet effective targeted therapies are lacking. This study aims to investigate the mechanisms by which brown adipose tissue-derived exosomes (BAT-Exos) improve vascular endothelial function in OH via HuR protein delivery.\n\nMETHODS: Rat models with OH and palmitic acid-treated endothelial cell injury models were established. BAT-Exos were compared with white adipose tissue-derived exosomes (WAT-Exos) for therapeutic efficacy. In vitro, primary endothelial cells isolated from rat aortas were treated with palmitic acid to induce injury, followed by pre-treatment with BAT-Exos or WAT-Exos. Inflammatory cytokines, adhesion molecules, oxidative stress markers, eNOS activity, and nitric oxide (NO) levels were measured.\n\nRESULTS: BAT-Exos exert superior therapeutic effects compared to WAT-Exos in both in vivo and in vitro models of OH. In rat model of high-fat-diet-induced OH, BAT-Exos improved metabolic profiles, lowered blood pressure, and alleviated vascular remodeling, while reducing inflammation and restoring eNOS activity. In vitro, BAT-Exos significantly mitigated palmitic acid-induced endothelial dysfunction by suppressing pro-inflammatory cytokines, adhesion molecules, and oxidative stress markers, while enhancing nitric oxide production.\n\nCONCLUSION: These findings confirm HuR as a key therapeutic cargo. The BAT-Exo-HuR axis represents a novel intercellular signaling pathway that improves vascular function and may serve as a promising strategy for treating OH and related cardiovascular disorders.",
-    "englishSummary": "BACKGROUND: Obesity-related hypertension (OH) is driven by endothelial dysfunction, chronic inflammation, and oxidative stress, yet effective targeted therapies are lacking. This study aims to investigate the mechanisms by which brown adipose tissue-derived exosomes (BAT-Exos) improve vascular endothelial function in OH via HuR protein delivery. METHODS: Rat models with OH and palmitic acid-treated endothelial cell injury models were established.",
-    "journal": "International journal of obesity (2005)",
-    "journalIssns": [
-      "1476-5497",
-      "0307-0565"
-    ],
-    "publicationDate": "2026-01-09",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Hu X",
-      "Li H",
-      "Dou Y",
-      "Lv Z",
-      "Zhang Y",
-      "Zou T",
-      "Tang R",
-      "Wang H",
-      "Abudula A",
-      "Malasadi N"
-    ],
-    "affiliations": [
-      "Department of Hypertension, The Fifth Affiliated Hospital of Xinjiang Medical University, Xinjiang, China.",
-      "Department of Hypertension, The Fifth Affiliated Hospital of Xinjiang Medical University, Xinjiang, China. lhjdoctor_109@126.com."
-    ],
-    "doi": "10.1038/s41366-025-02015-w",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41514046/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Vascular Function / Sensing",
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "Basic Research"
-    ],
-    "relevance": "medium",
-    "score": 2,
-    "scoreReasons": [
-      "+2 专题匹配: Vascular Function / Sensing"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "主要内容涉及外泌体干预。",
-    "source": "PubMed",
-    "researchDirection": "vascular-flow-vibration"
-  },
-  {
     "pmid": "41406161",
     "title": "Far-infrared irradiation attenuates vessel contraction by activating SERCA2 through disruption of SERCA2 and PLN interaction.",
     "abstract": "Vascular smooth muscle cells (VSMCs) plays an important role in maintaining vascular function by responding to various vasoactive stimuli within blood vessels. Far-infrared (FIR) rays has been shown to possess a variety of physiological effects including vasodilation, while the underlying molecular mechanism remains elusive. Here, we explored the molecular mechanism by which FIR irradiation suppresses vascular contraction using rat VSMCs and aortas. FIR irradiation enhanced the transport of intracellular Ca2+ from the cytosol to the sarcoendoplasmic reticulum (SER) via activation of sarcoendoplasmic reticulum Ca2+-ATPase (SERCA), which accompanied a decrease in intracellular ATP levels. Pretreatment with thapsigargin (TG), a specific SERCA inhibitor, or knockdown of SERCA2 gene expression reversed FIR irradiation-induced translocation of Ca2+ into the SER. Notably, FIR irradiation promoted the dissociation of SERCA2 and phospholamban (PLN), an endogenous SERCA inhibitor, without altering their total protein expression levels. The array of effects elicited by FIR irradiation was not observed under hyperthermic conditions (39°C). Moreover, FIR irradiation, but not hyperthermal condition, decreased the phosphorylation of myosin light chain (MLC) at Ser19, which was restored by pretreatment with TG or the knockdown of SERCA2 gene expression. FIR irradiation attenuated phenylephrine-induced vessel contraction in endothelium-deprived rat aortas. Consistent with the in vitro results, the reduction in MLC phosphorylation caused by FIR irradiation was reversed following pretreatment with TG in isolated aortas. Additionally, FIR irradiation increased blood flow in the carotid arteries of mice. Collectively, these results suggest that FIR irradiation activates SERCA2 by promoting its dissociation from PLN, independent of hyperthermic effects. This activation lowers cytosolic Ca²⁺ and ATP levels, reducing MLC phosphorylation and vascular smooth muscle contraction. These findings provide scientific evidence for the therapeutic potential of FIR therapy in the treatment and prevention of arterial narrowing conditions such as pathological vasospasm, and peripheral artery disease.",
@@ -3399,123 +3393,6 @@
     ],
     "isChinaResearch": false,
     "summaryZh": "这篇文献聚焦下肢外周动脉疾病与血管疾病及其治疗。主要内容涉及离子通道、膜电位或细胞间电信号。",
-    "source": "PubMed",
-    "researchDirection": "vascular-flow-vibration"
-  },
-  {
-    "pmid": "40580398",
-    "title": "Renoprotective and antihypertensive mechanism of action of Clinacanthus nutans bioactive polysaccharides by suppression of reactive oxygen species/ nuclear factor/ matrix metalloproteinase (ROS/NF-ΚB/MMP-9) and upregulation of endothelial nitric oxide synthase/nitric oxide (eNOS/NO) pathways.",
-    "abstract": "Clinacanthus nutans (C. nutans) Lindau, is classified as a top herb which are investigated for different biological activities like antioxidant, anti-inflammatory and vasodilatory effects. Hitherto, no dedicated study has been investigated on the role of C. nutans in L-NAME [N(ω)-nitro-L-arginine methyl ester] in-vivo rat model to explore its antihypertensive and renoprotective mechanism by modulating the ROS/NF-κB/MMP-9 pathways both globally in the plasma as well as locally in the kidney by using in-vitro expression study. Present study hypothesized that bioactive polysaccharides leaves of the alcoholic extract of C. nutans (CNBP) could improve the functions of the kidney by its antioxidant, anti-inflammatory, antihypertensive actions by suppression of ROS/NF-κB/MMP-9 and upregulation of eNOS/NO pathways in the plasma and kidney. Thirty male Sprague-Dawley (SD) rats (n = 6) were randomised into five groups namely: Control (C), L-NAME (L) administered in drinking water, L-NAME + 500 mg/kg of C. nutans bioactive polysaccharides (CNBP) (LCN500), L-NAME + 1000 mg/kg of CNBP (LCN1000) and L-NAME + 2000 mg/kg of CNBP (LCN2000) respectively. All treatments were continued for the period of 14 days and physiological data like water intake, urine output, body weight was collected on days 0, 7 and 14. Acute in-vivo study was performed after cannulation of the femoral and carotid arteries where renal cortical blood perfusion (RCBP) was measured along with pulse wave velocity (PWV). Plasma and renal malondialdehyde (MDA), tumour necrosis factor-α(TNF-α), interleukin-6 (IL-6), matrix metalloproteinase-9 (MMP-9), intercellular adhesion molecule-1 (ICAM-1), nitric oxide synthase-1 (NOS1) and superoxide dismutase (SOD) were measured. Histopathological studies were done on the kidney tissue at the termination of experiment. Administrations of L-NAME to L group for 14 days resulted in significantly reduced levels of SOD and NOS while significantly elevated levels of MDA, TNF-α, IL-6 and MMP-9 in both plasma and kidney tissue when compared to control group (C). Conversely, treatment of 500, 1000 and 2000 mg/kg of CNBP has significantly reversed the values when same was compared to normal control ( C) group. Administration of L-NAME to L group for 14 days caused significantly increased systolic blood pressure (SBP) and arterial stiffness by increasing the pulse wave velocity (PWV) along with reduced creatinine clearance and renal cortical blood perfusion (RCBP) when compared to C group. Nevertheless, treatment of 500, 1000 and 2000 mg/kg CNBP has significantly reduced the SBP and PWV and raised the creatine clearance and RCBP functions when compared to (L) group. This study devised with the novel findings of 14 days CNBP treatment has suppressed ROS/TNF-α/MMP-9 pathway in the plasma and kidney which is pathological pathway for the kidney injury and hypertension while upregulated eNOS/NO pathways in plasma and kidney which is renoprotective and antihypertensive pathway in L-NAME rat model of hypertension and kidney injury.",
-    "englishSummary": "Clinacanthus nutans (C. nutans) Lindau, is classified as a top herb which are investigated for different biological activities like antioxidant, anti-inflammatory and vasodilatory effects. Hitherto, no dedicated study has been investigated on the role of C.",
-    "journal": "Journal of molecular histology",
-    "journalIssns": [
-      "1567-2387",
-      "1567-2379"
-    ],
-    "publicationDate": "2025-06-28",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Chia TY",
-      "Gan CY",
-      "Cheah PS",
-      "Murugaiyah V",
-      "Fatima T",
-      "Haji EM",
-      "Almutairy AF",
-      "Alnasser SM",
-      "Alswailmi FK",
-      "Ahmad A"
-    ],
-    "affiliations": [
-      "Department of Clinical Medicine, Advanced Medical and Dental Institute, Universiti Sains Malaysia, Bertam, 13200, Kepala Batas, Penang, Malaysia.",
-      "Analytical Biochemistry Research Centre (ABrC), Universiti Sains Malaysia, Universiti Innovation Incubator Building, SAINS@USM Campus Lebuh Bukit Jambul, 11900, George Town, Penang, Malaysia.",
-      "Analytical Biochemistry Research Centre (ABrC), Universiti Sains Malaysia, Universiti Innovation Incubator Building, SAINS@USM Campus Lebuh Bukit Jambul, 11900, George Town, Penang, Malaysia. cygan@usm.my.",
-      "Department of Human Anatomy, Faculty of Medicine and Health Sciences, Universiti Putra Malaysia, Serdang, Malaysia.",
-      "Department of Pharmacology, School of Pharmaceutical Sciences, Universiti Sains Malaysia, Lebuh Bukit Jambul, 11800, George Town, Penang, Malaysia.",
-      "Centre for Drug Research, Universiti Sains Malaysia (USM), 11800, George Town, Penang, Malaysia.",
-      "Department of Pharmaceutical Chemistry, College of Pharmacy, University Hafr Al Batin, 39524, Hafr Al Batin, Saudi Arabia.",
-      "Department of Pharmacology and Toxicology, College of Pharmacy, Qassim University, 51452, Buraydah, Saudi Arabia.",
-      "Department of Pharmacy Practice, College of Pharmacy, University Hafr Al Batin, 39524, Hafr Al Batin, Saudi Arabia.",
-      "Department of Pharmacy Practice, College of Pharmacy, University Hafr Al Batin, 39524, Hafr Al Batin, Saudi Arabia. ashfaqa@uhb.edu.sa."
-    ],
-    "doi": "10.1007/s10735-025-10481-9",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40580398/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Vascular Function / Sensing"
-    ],
-    "studyTypeTags": [
-      "Basic Research"
-    ],
-    "relevance": "medium",
-    "score": 2,
-    "scoreReasons": [
-      "+2 专题匹配: Vascular Function / Sensing"
-    ],
-    "isChinaResearch": false,
-    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
-    "source": "PubMed",
-    "researchDirection": "vascular-flow-vibration"
-  },
-  {
-    "pmid": "40522426",
-    "title": "Vascular Protection of Neferine on Attenuating Angiotensin II-Induced Blood Pressure Elevation by Integrated Network Pharmacology Analysis and RNA-Sequencing Approach.",
-    "abstract": "OBJECTIVE: To explore the functional roles and underlying mechanisms of neferine in the context of angiotensin II (Ang II)-induced hypertension and vascular dysfunction.\n\nMETHODS: Male mice were infused with Ang II to induce hypertension and randomly divided into treatment groups receiving neferine or a control vehicle based on baseline blood pressure using a random number table method. The hypertensive mouse model was constructed by infusing Ang II via a micro-osmotic pump (500 ng/kg per minute), and neferine (0.1, 1, or 10 mg/kg), valsartan (10 mg/kg), or double distilled water was administered intragastrically once daily for 6 weeks. A non-invasive blood pressure system, ultrasound, and hematoxylin and eosin staining were performed to assess blood pressure and vascular changes. RNA sequencing and network pharmacology were employed to identify differentially expressed transcripts (DETs) and pathways. Vascular ring tension assay was used to test vascular function. A7R5 cells were incubated with neferine for 24 h and then treated with Ang II to record the real-time Ca2+ concentration by confocal microscope. Immunohistochemistry (IHC) and Western blot were used to evaluate vasorelaxation, calcium, and the extracellular signal-regulated kinase (ERK)1/2 pathway.\n\nRESULTS: Neferine treatment effectively mitigated the elevation in blood pressure, pulse wave velocity, aortic thickening in the abdominal aorta of Ang II-infused mice (P<0.05). RNA sequencing and network pharmacology analysis identified 355 DETs that were significantly reversed by neferine treatment, along with 25 potential target genes, which were further enriched in multiple pathways and biological processes, such as ERK1 and ERK2 cascade regulation, calcium pathway, and vascular smooth muscle contraction. Further investigation revealed that neferine treatment enhanced vasorelaxation and reduced Ca2+-dependent contraction of abdominal aortic rings, independent of endothelium function (P<0.05). The underlying mechanisms were mediated, at least in part, via suppression of receptor-operated channels, store-operated channels, or voltage-operated calcium channels. Neferine pre-treatment demonstrated a reduction in intracellular Ca2+ release in Ang II stimulated A7R5 cells. IHC staining and Western blot confirmed that neferine treatment effectively attenuated the upregulation of p-ERK1/2 both in vivo and in vitro, which was similar with treatment of ERK1/2 inhibitor PD98059 (P<0.05).\n\nCONCLUSIONS: Neferine remarkably alleviates Ang II-induced elevation of blood pressure, vascular dysfunction, and pathological changes in the abdominal aorta. This beneficial effect is mediated by the modulation of multiple pathways, including calcium and ERK1/2 pathways.",
-    "englishSummary": "OBJECTIVE: To explore the functional roles and underlying mechanisms of neferine in the context of angiotensin II (Ang II)-induced hypertension and vascular dysfunction. METHODS: Male mice were infused with Ang II to induce hypertension and randomly divided into treatment groups receiving neferine or a control vehicle based on baseline blood pressure using a random number table method. The hypertensive mouse model was constructed by infusing Ang II via a micro-osmotic pump (500 ng/kg per minute), and neferine (0.1, 1, or 10 mg/kg), valsartan (10 mg/kg), or double distilled water was administered intragastrically once daily for 6 weeks.",
-    "journal": "Chinese journal of integrative medicine",
-    "journalIssns": [
-      "1993-0402",
-      "1672-0415"
-    ],
-    "publicationDate": "2025-06-16",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Shen AL",
-      "Zhang XL",
-      "Guo Z",
-      "Wu MZ",
-      "Cheng Y",
-      "Lian DW",
-      "Fu CG",
-      "Peng J",
-      "Yu M",
-      "Chen KJ"
-    ],
-    "affiliations": [
-      "Department of Cardiology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China.",
-      "National Clinical Research Center for Cardiovascular Diseases of Traditional Chinese Medicine, Beijing, 100091, China.",
-      "Postdoctoral Workstation, Tianjiang Pharmaceutical Co., Ltd., Jiangyin, Jiangsu Province, 214400, China.",
-      "Academy of Integrative Medicine, Fujian University of Traditional Chinese Medicine, Fuzhou, 350122, China.",
-      "Fujian Key Laboratory of Integrative Medicine on Geriatrics, Fujian University of Traditional Chinese Medicine, Fuzhou, 350122, China.",
-      "Fujian Collaborative Innovation Center for Integrative Medicine in Prevention and Treatment of Major Chronic Cardiovascular Diseases, Fuzhou, 350122, China.",
-      "Department of Cardiology, Xiyuan Hospital, China Academy of Chinese Medical Sciences, Beijing, 100091, China. Kjchenvip@163.com.",
-      "National Clinical Research Center for Cardiovascular Diseases of Traditional Chinese Medicine, Beijing, 100091, China. Kjchenvip@163.com.",
-      "Postdoctoral Workstation, Tianjiang Pharmaceutical Co., Ltd., Jiangyin, Jiangsu Province, 214400, China. Kjchenvip@163.com.",
-      "Academy of Integrative Medicine, Fujian University of Traditional Chinese Medicine, Fuzhou, 350122, China. Kjchenvip@163.com.",
-      "Fujian Key Laboratory of Integrative Medicine on Geriatrics, Fujian University of Traditional Chinese Medicine, Fuzhou, 350122, China. Kjchenvip@163.com.",
-      "Fujian Collaborative Innovation Center for Integrative Medicine in Prevention and Treatment of Major Chronic Cardiovascular Diseases, Fuzhou, 350122, China. Kjchenvip@163.com."
-    ],
-    "doi": "10.1007/s11655-025-4015-6",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40522426/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Vascular Function / Sensing",
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "Basic Research"
-    ],
-    "relevance": "medium",
-    "score": 2,
-    "scoreReasons": [
-      "+2 专题匹配: Vascular Function / Sensing"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
     "source": "PubMed",
     "researchDirection": "vascular-flow-vibration"
   },
