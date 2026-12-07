@@ -1,216 +1,96 @@
 {
-  "generatedAt": "2026-12-06T01:41:34.067Z",
+  "generatedAt": "2026-12-07T01:52:48.078Z",
   "period": {
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "start": "2026-12-01",
+    "end": "2026-12-07"
   },
-  "dataUpdatedAt": "2026-12-06T01:41:34.067Z",
+  "dataUpdatedAt": "2026-12-07T01:52:48.078Z",
   "sourceUpdates": [
     {
       "name": "PubMed",
       "status": "success",
-      "count": 1103,
-      "updatedAt": "2026-12-06T01:41:34.067Z"
+      "count": 1156,
+      "updatedAt": "2026-12-07T01:52:48.078Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
       "count": 768,
-      "updatedAt": "2026-12-06T01:41:34.067Z"
+      "updatedAt": "2026-12-07T01:52:48.078Z"
     },
     {
       "name": "Guidelines",
       "status": "success",
       "count": 30,
-      "updatedAt": "2026-12-06T01:41:34.067Z"
+      "updatedAt": "2026-12-07T01:52:48.078Z"
     },
     {
       "name": "Devices / Regulatory",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-06T01:41:34.067Z"
+      "updatedAt": "2026-12-07T01:52:48.078Z"
     },
     {
       "name": "Safety",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-06T01:41:34.067Z"
+      "updatedAt": "2026-12-07T01:52:48.078Z"
     },
     {
       "name": "Weekly Brief",
       "status": "success",
-      "count": 21,
-      "updatedAt": "2026-12-06T01:41:34.067Z"
+      "count": 20,
+      "updatedAt": "2026-12-07T01:52:48.078Z"
     }
   ],
   "counts": {
-    "latestResearch": 1103,
-    "highImpact": 521,
-    "chinaResearch": 236,
+    "latestResearch": 1156,
+    "highImpact": 543,
+    "chinaResearch": 244,
     "clinicalTrials": 768,
     "guidelines": 30,
     "devices": 40,
     "safety": 40,
     "manualReview": 10,
-    "totalBriefItems": 21
+    "totalBriefItems": 20
   },
-  "overviewZh": "本周自动汇总 1103 篇 PubMed 文献、768 项进行中/招募中临床试验，并筛出 21 条重点简报条目。",
+  "overviewZh": "本周自动汇总 1156 篇 PubMed 文献、768 项进行中/招募中临床试验，并筛出 20 条重点简报条目。",
   "topicTrends": [
     {
       "tag": "Endovascular",
-      "count": 532
+      "count": 544
     },
     {
       "tag": "Imaging / Diagnosis",
-      "count": 377
-    },
-    {
-      "tag": "Vascular Graft / Stent / Device",
-      "count": 241
+      "count": 385
     },
     {
       "tag": "China Research",
-      "count": 236
+      "count": 244
+    },
+    {
+      "tag": "Vascular Graft / Stent / Device",
+      "count": 243
     },
     {
       "tag": "Aortic Disease",
-      "count": 223
+      "count": 225
     },
     {
       "tag": "Venous Disease",
-      "count": 198
+      "count": 214
     },
     {
       "tag": "PAD / CLTI",
-      "count": 121
+      "count": 132
     },
     {
       "tag": "Open Surgery",
       "count": 99
     }
   ],
-  "priorityReading": [
-    {
-      "pmid": "43110323",
-      "title": "Sex Related Outcomes after Endovascular Repair of Complex and Thoraco-abdominal Aortic Aneurysms: The SERENA Study.",
-      "abstract": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR).\n\nMETHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023. The primary endpoint was five year aortic related events; the secondary endpoint was five year mortality.\n\nRESULTS: A total of 403 patients (300 men, 103 women; mean age 73.5 ± 7.3 years) were included. Women had more TAAAs (52.4% vs. 21.6%; p < .001) and more urgent repairs (21.4% vs. 9.7%; p < .001). Thirty day aortic related events occurred in 23 of 103 (22.3%) women compared with 34 of 300 (11.3%) men (p = .006). Sex remained an independent predictor of short term aortic related events in multivariable analysis (odds ratio 1.96, 95% confidence interval [CI] 1.00 - 3.82). Mean follow up was 83.0 ± 3.4 months. Five year freedom from aortic related events was 50.9% in women vs. 68.1% in men (log rank p = .015), and overall survival was 55.1% vs. 65.4% (log rank p = .020). Female sex had the strongest independent association with adverse aortic related events (hazard ratio [HR] 2.72, 95% CI 1.60 - 4.63; p < .001), followed by renal insufficiency (HR 2.24, 95% CI 1.27 - 3.97; p = .005) and aneurysm diameter (HR per mm increase 1.03, 95% CI 1.01-1.05; p = .010). Women also had an independently increased risk of death during follow up (HR 1.63, 95% CI 1.10 - 2.44; p = .016). However, this difference was no longer evident beyond the first year in the landmark analysis (HR 1.28, 95% CI 0.80 - 2.05).\n\nCONCLUSION: In this cohort, women had an increased risk of peri-operative death and both early and late aortic related events. The survival disadvantage appears predominantly concentrated within the first year after repair.",
-      "journalIssns": [
-        "1532-2165",
-        "1078-5884"
-      ],
-      "source": "PubMed",
-      "date": "2026-11-30",
-      "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
-      "journalMetrics": {
-        "journalId": "ejves",
-        "impactFactor": {
-          "value": 8.5,
-          "year": 2025,
-          "releaseYear": 2026,
-          "sourceId": "jcr-release-2026",
-          "page": 31,
-          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-        },
-        "jcr": {
-          "quartile": "Q1",
-          "year": 2025,
-          "releaseYear": 2026,
-          "sourceId": "jcr-release-2026",
-          "page": 31,
-          "verified": true,
-          "scope": "source-listed",
-          "categories": [],
-          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-        },
-        "cas": {
-          "zone": 1,
-          "year": 2025,
-          "scope": "major",
-          "verified": true,
-          "sourceId": "pvd-2025",
-          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-        }
-      },
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Imaging / Diagnosis"
-      ],
-      "studyTypeTags": [
-        "Cohort"
-      ],
-      "relevance": "high",
-      "score": 7,
-      "reason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。",
-      "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及血管腔内修复。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110323/",
-      "doi": "10.1016/j.ejvs.2026.11.048"
-    }
-  ],
-  "priorityArticles": [
-    {
-      "pmid": "43110323",
-      "title": "Sex Related Outcomes after Endovascular Repair of Complex and Thoraco-abdominal Aortic Aneurysms: The SERENA Study.",
-      "abstract": "OBJECTIVE: Short term outcomes after complex abdominal aortic aneurysm and thoraco-abdominal aortic aneurysm (TAAA) repair appear to be worse in women, yet evidence beyond the peri-operative period remains inconsistent. The aim of this study was to evaluate sex specific outcomes up to 5 years after complex endovascular aortic repair (EVAR).\n\nMETHODS: This was a single centre, retrospective, comparative cohort study including all patients undergoing complex EVAR between January 2010 and December 2023. The primary endpoint was five year aortic related events; the secondary endpoint was five year mortality.\n\nRESULTS: A total of 403 patients (300 men, 103 women; mean age 73.5 ± 7.3 years) were included. Women had more TAAAs (52.4% vs. 21.6%; p < .001) and more urgent repairs (21.4% vs. 9.7%; p < .001). Thirty day aortic related events occurred in 23 of 103 (22.3%) women compared with 34 of 300 (11.3%) men (p = .006). Sex remained an independent predictor of short term aortic related events in multivariable analysis (odds ratio 1.96, 95% confidence interval [CI] 1.00 - 3.82). Mean follow up was 83.0 ± 3.4 months. Five year freedom from aortic related events was 50.9% in women vs. 68.1% in men (log rank p = .015), and overall survival was 55.1% vs. 65.4% (log rank p = .020). Female sex had the strongest independent association with adverse aortic related events (hazard ratio [HR] 2.72, 95% CI 1.60 - 4.63; p < .001), followed by renal insufficiency (HR 2.24, 95% CI 1.27 - 3.97; p = .005) and aneurysm diameter (HR per mm increase 1.03, 95% CI 1.01-1.05; p = .010). Women also had an independently increased risk of death during follow up (HR 1.63, 95% CI 1.10 - 2.44; p = .016). However, this difference was no longer evident beyond the first year in the landmark analysis (HR 1.28, 95% CI 0.80 - 2.05).\n\nCONCLUSION: In this cohort, women had an increased risk of peri-operative death and both early and late aortic related events. The survival disadvantage appears predominantly concentrated within the first year after repair.",
-      "journalIssns": [
-        "1532-2165",
-        "1078-5884"
-      ],
-      "source": "PubMed",
-      "date": "2026-11-30",
-      "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
-      "journalMetrics": {
-        "journalId": "ejves",
-        "impactFactor": {
-          "value": 8.5,
-          "year": 2025,
-          "releaseYear": 2026,
-          "sourceId": "jcr-release-2026",
-          "page": 31,
-          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-        },
-        "jcr": {
-          "quartile": "Q1",
-          "year": 2025,
-          "releaseYear": 2026,
-          "sourceId": "jcr-release-2026",
-          "page": 31,
-          "verified": true,
-          "scope": "source-listed",
-          "categories": [],
-          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-        },
-        "cas": {
-          "zone": 1,
-          "year": 2025,
-          "scope": "major",
-          "verified": true,
-          "sourceId": "pvd-2025",
-          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-        }
-      },
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Imaging / Diagnosis"
-      ],
-      "studyTypeTags": [
-        "Cohort"
-      ],
-      "relevance": "high",
-      "score": 7,
-      "reason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。",
-      "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及血管腔内修复。",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43110323/",
-      "doi": "10.1016/j.ejvs.2026.11.048"
-    }
-  ],
+  "priorityReading": [],
+  "priorityArticles": [],
   "chinaHighlights": [],
   "chinaResearch": [],
   "trialHighlights": [
@@ -607,6 +487,19 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/38754723/"
     },
     {
+      "title": "First-in-Man Experience With a Novel False Lumen Occlusion Device for Chronic Aortic Dissection: A Safety and Feasibility Pilot Study.",
+      "source": "Devices / Regulatory",
+      "date": "2026-12-05",
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "China Research"
+      ],
+      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
+    },
+    {
       "title": "Five Year Results of Endovascular versus Medical Therapy in Acute Type B Aortic Intramural Haematoma: Meta-Analysis of Reconstructed Time to Event Data.",
       "source": "Devices / Regulatory",
       "date": "2023-12-23",
@@ -631,17 +524,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/37422209/"
     },
     {
-      "title": "Early Clinical Results of Endovascular Aneurysm Repair Using the TREO Stent Graft in Japanese Patients: 12-Month Results From the TREASURE Registry.",
-      "source": "Devices / Regulatory",
-      "date": "2026-12-02",
+      "title": "First-in-Man Experience With a Novel False Lumen Occlusion Device for Chronic Aortic Dissection: A Safety and Feasibility Pilot Study.",
+      "source": "Safety",
+      "date": "2026-12-05",
       "topicTags": [
         "Aortic Disease",
         "Endovascular",
         "Vascular Graft / Stent / Device",
-        "Imaging / Diagnosis"
+        "China Research"
       ],
-      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43127719/"
+      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
     },
     {
       "title": "Short- and mid-term outcomes of the off-the-shelf G-Branch endograft for chronic post-dissection thoracoabdominal aortic aneurysm: a single-center retrospective study.",
@@ -655,20 +548,6 @@
       ],
       "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43135532/"
-    },
-    {
-      "title": "Outcomes post-thrombectomy in children: A multi-site assessment of a new non-lytic endovascular device combined with anticoagulation for management of adolescents with extensive acute lower limb deep vein thrombosis.",
-      "source": "Safety",
-      "date": "2026-10-31",
-      "topicTags": [
-        "Venous Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device",
-        "Antithrombotic Therapy",
-        "Imaging / Diagnosis"
-      ],
-      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Venous Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42976529/"
     }
   ],
   "reviewQueue": [
@@ -737,6 +616,19 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/38754723/"
     },
     {
+      "title": "First-in-Man Experience With a Novel False Lumen Occlusion Device for Chronic Aortic Dissection: A Safety and Feasibility Pilot Study.",
+      "source": "Devices / Regulatory",
+      "date": "2026-12-05",
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "China Research"
+      ],
+      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
+    },
+    {
       "title": "Five Year Results of Endovascular versus Medical Therapy in Acute Type B Aortic Intramural Haematoma: Meta-Analysis of Reconstructed Time to Event Data.",
       "source": "Devices / Regulatory",
       "date": "2023-12-23",
@@ -761,17 +653,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/37422209/"
     },
     {
-      "title": "Early Clinical Results of Endovascular Aneurysm Repair Using the TREO Stent Graft in Japanese Patients: 12-Month Results From the TREASURE Registry.",
-      "source": "Devices / Regulatory",
-      "date": "2026-12-02",
+      "title": "First-in-Man Experience With a Novel False Lumen Occlusion Device for Chronic Aortic Dissection: A Safety and Feasibility Pilot Study.",
+      "source": "Safety",
+      "date": "2026-12-05",
       "topicTags": [
         "Aortic Disease",
         "Endovascular",
         "Vascular Graft / Stent / Device",
-        "Imaging / Diagnosis"
+        "China Research"
       ],
-      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43127719/"
+      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
     },
     {
       "title": "Short- and mid-term outcomes of the off-the-shelf G-Branch endograft for chronic post-dissection thoracoabdominal aortic aneurysm: a single-center retrospective study.",
@@ -785,20 +677,6 @@
       ],
       "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43135532/"
-    },
-    {
-      "title": "Outcomes post-thrombectomy in children: A multi-site assessment of a new non-lytic endovascular device combined with anticoagulation for management of adolescents with extensive acute lower limb deep vein thrombosis.",
-      "source": "Safety",
-      "date": "2026-10-31",
-      "topicTags": [
-        "Venous Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device",
-        "Antithrombotic Therapy",
-        "Imaging / Diagnosis"
-      ],
-      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Venous Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42976529/"
     }
   ],
   "note": "文献采用近7天实际发表、高相关、已核实JCR Q1的精选；不以旧文、未知分区或普通综述凑数。试验与人工复核提醒沿用原规则，不调用AI。"
