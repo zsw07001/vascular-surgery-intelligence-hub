@@ -1,72 +1,68 @@
 {
-  "generatedAt": "2026-12-07T01:52:48.078Z",
+  "generatedAt": "2026-12-08T06:45:44.790Z",
   "period": {
-    "start": "2026-12-01",
-    "end": "2026-12-07"
+    "start": "2026-12-02",
+    "end": "2026-12-08"
   },
-  "dataUpdatedAt": "2026-12-07T01:52:48.078Z",
+  "dataUpdatedAt": "2026-12-08T06:45:44.790Z",
   "sourceUpdates": [
     {
       "name": "PubMed",
       "status": "success",
-      "count": 1156,
-      "updatedAt": "2026-12-07T01:52:48.078Z"
+      "count": 1118,
+      "updatedAt": "2026-12-08T06:45:44.790Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
-      "count": 768,
-      "updatedAt": "2026-12-07T01:52:48.078Z"
+      "count": 773,
+      "updatedAt": "2026-12-08T06:45:44.790Z"
     },
     {
       "name": "Guidelines",
       "status": "success",
       "count": 30,
-      "updatedAt": "2026-12-07T01:52:48.078Z"
+      "updatedAt": "2026-12-08T06:45:44.790Z"
     },
     {
       "name": "Devices / Regulatory",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-07T01:52:48.078Z"
+      "updatedAt": "2026-12-08T06:45:44.790Z"
     },
     {
       "name": "Safety",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-07T01:52:48.078Z"
+      "updatedAt": "2026-12-08T06:45:44.790Z"
     },
     {
       "name": "Weekly Brief",
       "status": "success",
       "count": 20,
-      "updatedAt": "2026-12-07T01:52:48.078Z"
+      "updatedAt": "2026-12-08T06:45:44.790Z"
     }
   ],
   "counts": {
-    "latestResearch": 1156,
-    "highImpact": 543,
-    "chinaResearch": 244,
-    "clinicalTrials": 768,
+    "latestResearch": 1118,
+    "highImpact": 497,
+    "chinaResearch": 181,
+    "clinicalTrials": 773,
     "guidelines": 30,
     "devices": 40,
     "safety": 40,
     "manualReview": 10,
     "totalBriefItems": 20
   },
-  "overviewZh": "本周自动汇总 1156 篇 PubMed 文献、768 项进行中/招募中临床试验，并筛出 20 条重点简报条目。",
+  "overviewZh": "本周自动汇总 1118 篇 PubMed 文献、773 项进行中/招募中临床试验，并筛出 20 条重点简报条目。",
   "topicTrends": [
     {
       "tag": "Endovascular",
-      "count": 544
+      "count": 516
     },
     {
       "tag": "Imaging / Diagnosis",
-      "count": 385
-    },
-    {
-      "tag": "China Research",
-      "count": 244
+      "count": 366
     },
     {
       "tag": "Vascular Graft / Stent / Device",
@@ -74,19 +70,23 @@
     },
     {
       "tag": "Aortic Disease",
-      "count": 225
+      "count": 218
     },
     {
       "tag": "Venous Disease",
-      "count": 214
+      "count": 208
+    },
+    {
+      "tag": "China Research",
+      "count": 181
     },
     {
       "tag": "PAD / CLTI",
-      "count": 132
+      "count": 141
     },
     {
       "tag": "Open Surgery",
-      "count": 99
+      "count": 98
     }
   ],
   "priorityReading": [],
@@ -500,6 +500,19 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
     },
     {
+      "title": "Endovascular Therapy for Femoropopliteal Artery Lesions Involving the Popliteal Artery: 1-Year Outcomes from a Real-World Multicenter Registry.",
+      "source": "Devices / Regulatory",
+      "date": "2026-10-13",
+      "topicTags": [
+        "PAD / CLTI",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "China Research"
+      ],
+      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；PAD / CLTI / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42869965/"
+    },
+    {
       "title": "Five Year Results of Endovascular versus Medical Therapy in Acute Type B Aortic Intramural Haematoma: Meta-Analysis of Reconstructed Time to Event Data.",
       "source": "Devices / Regulatory",
       "date": "2023-12-23",
@@ -510,18 +523,6 @@
       ],
       "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38145870/"
-    },
-    {
-      "title": "Midterm Outcomes of Endovascular vs. Medical Therapy for Uncomplicated Type B Aortic Dissection: Meta-Analysis of Reconstructed Time to Event Data.",
-      "source": "Devices / Regulatory",
-      "date": "2023-07-06",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device"
-      ],
-      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/37422209/"
     },
     {
       "title": "First-in-Man Experience With a Novel False Lumen Occlusion Device for Chronic Aortic Dissection: A Safety and Feasibility Pilot Study.",
@@ -537,17 +538,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
     },
     {
-      "title": "Short- and mid-term outcomes of the off-the-shelf G-Branch endograft for chronic post-dissection thoracoabdominal aortic aneurysm: a single-center retrospective study.",
+      "title": "Endovascular Therapy for Femoropopliteal Artery Lesions Involving the Popliteal Artery: 1-Year Outcomes from a Real-World Multicenter Registry.",
       "source": "Safety",
-      "date": "2026-11-23",
+      "date": "2026-10-13",
       "topicTags": [
-        "Aortic Disease",
+        "PAD / CLTI",
         "Endovascular",
         "Vascular Graft / Stent / Device",
         "China Research"
       ],
-      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135532/"
+      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；PAD / CLTI / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42869965/"
     }
   ],
   "reviewQueue": [
@@ -629,6 +630,19 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
     },
     {
+      "title": "Endovascular Therapy for Femoropopliteal Artery Lesions Involving the Popliteal Artery: 1-Year Outcomes from a Real-World Multicenter Registry.",
+      "source": "Devices / Regulatory",
+      "date": "2026-10-13",
+      "topicTags": [
+        "PAD / CLTI",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "China Research"
+      ],
+      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；PAD / CLTI / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42869965/"
+    },
+    {
       "title": "Five Year Results of Endovascular versus Medical Therapy in Acute Type B Aortic Intramural Haematoma: Meta-Analysis of Reconstructed Time to Event Data.",
       "source": "Devices / Regulatory",
       "date": "2023-12-23",
@@ -639,18 +653,6 @@
       ],
       "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38145870/"
-    },
-    {
-      "title": "Midterm Outcomes of Endovascular vs. Medical Therapy for Uncomplicated Type B Aortic Dissection: Meta-Analysis of Reconstructed Time to Event Data.",
-      "source": "Devices / Regulatory",
-      "date": "2023-07-06",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device"
-      ],
-      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/37422209/"
     },
     {
       "title": "First-in-Man Experience With a Novel False Lumen Occlusion Device for Chronic Aortic Dissection: A Safety and Feasibility Pilot Study.",
@@ -666,17 +668,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
     },
     {
-      "title": "Short- and mid-term outcomes of the off-the-shelf G-Branch endograft for chronic post-dissection thoracoabdominal aortic aneurysm: a single-center retrospective study.",
+      "title": "Endovascular Therapy for Femoropopliteal Artery Lesions Involving the Popliteal Artery: 1-Year Outcomes from a Real-World Multicenter Registry.",
       "source": "Safety",
-      "date": "2026-11-23",
+      "date": "2026-10-13",
       "topicTags": [
-        "Aortic Disease",
+        "PAD / CLTI",
         "Endovascular",
         "Vascular Graft / Stent / Device",
         "China Research"
       ],
-      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135532/"
+      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；PAD / CLTI / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42869965/"
     }
   ],
   "note": "文献采用近7天实际发表、高相关、已核实JCR Q1的精选；不以旧文、未知分区或普通综述凑数。试验与人工复核提醒沿用原规则，不调用AI。"
