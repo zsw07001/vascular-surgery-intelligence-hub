@@ -1,117 +1,322 @@
 {
-  "generatedAt": "2026-12-08T06:45:44.790Z",
+  "generatedAt": "2026-12-09T04:47:35.914Z",
   "period": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-03",
+    "end": "2026-12-09"
   },
-  "dataUpdatedAt": "2026-12-08T06:45:44.790Z",
+  "dataUpdatedAt": "2026-12-09T04:47:35.914Z",
   "sourceUpdates": [
     {
       "name": "PubMed",
       "status": "success",
-      "count": 1118,
-      "updatedAt": "2026-12-08T06:45:44.790Z"
+      "count": 1219,
+      "updatedAt": "2026-12-09T04:47:35.914Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
-      "count": 773,
-      "updatedAt": "2026-12-08T06:45:44.790Z"
+      "count": 770,
+      "updatedAt": "2026-12-09T04:47:35.914Z"
     },
     {
       "name": "Guidelines",
       "status": "success",
       "count": 30,
-      "updatedAt": "2026-12-08T06:45:44.790Z"
+      "updatedAt": "2026-12-09T04:47:35.914Z"
     },
     {
       "name": "Devices / Regulatory",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-08T06:45:44.790Z"
+      "updatedAt": "2026-12-09T04:47:35.914Z"
     },
     {
       "name": "Safety",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-08T06:45:44.790Z"
+      "updatedAt": "2026-12-09T04:47:35.914Z"
     },
     {
       "name": "Weekly Brief",
       "status": "success",
-      "count": 20,
-      "updatedAt": "2026-12-08T06:45:44.790Z"
+      "count": 22,
+      "updatedAt": "2026-12-09T04:47:35.914Z"
     }
   ],
   "counts": {
-    "latestResearch": 1118,
-    "highImpact": 497,
-    "chinaResearch": 181,
-    "clinicalTrials": 773,
+    "latestResearch": 1219,
+    "highImpact": 537,
+    "chinaResearch": 210,
+    "clinicalTrials": 770,
     "guidelines": 30,
     "devices": 40,
     "safety": 40,
     "manualReview": 10,
-    "totalBriefItems": 20
+    "totalBriefItems": 22
   },
-  "overviewZh": "本周自动汇总 1118 篇 PubMed 文献、773 项进行中/招募中临床试验，并筛出 20 条重点简报条目。",
+  "overviewZh": "本周自动汇总 1219 篇 PubMed 文献、770 项进行中/招募中临床试验，并筛出 22 条重点简报条目。",
   "topicTrends": [
     {
       "tag": "Endovascular",
-      "count": 516
+      "count": 544
     },
     {
       "tag": "Imaging / Diagnosis",
-      "count": 366
+      "count": 403
     },
     {
       "tag": "Vascular Graft / Stent / Device",
-      "count": 243
+      "count": 256
     },
     {
       "tag": "Aortic Disease",
-      "count": 218
+      "count": 238
     },
     {
       "tag": "Venous Disease",
-      "count": 208
+      "count": 225
     },
     {
       "tag": "China Research",
-      "count": 181
+      "count": 210
     },
     {
       "tag": "PAD / CLTI",
-      "count": 141
+      "count": 155
     },
     {
       "tag": "Open Surgery",
-      "count": 98
+      "count": 109
     }
   ],
-  "priorityReading": [],
-  "priorityArticles": [],
+  "priorityReading": [
+    {
+      "pmid": "43149850",
+      "title": "Follow-up of carotid ultrasound in mild stenosis (FOCUS): long-term progression patterns of mild carotid stenosis-a 30-year sonographic registry.",
+      "abstract": "INTRODUCTION: Information regarding how to monitor mild carotid stenosis (CS) is scarce. Our aim was to investigate the long-term patterns and independent predictors of progression in mild CS.\n\nMETHODS: We conducted a retrospective single-center study of a prospective carotid ultrasound (CUS) registry (1990-2020). We included patients with mild CS (< 50%) who underwent at least two consecutive CUS studies. CS progression was defined as progression to ≥ 50% stenosis. Independent predictors were evaluated using Kaplan-Meier survival curves, multivariable Cox regression models on multiply imputed datasets, and landmark survival analyses (≤ 2 years vs. > 2 years of follow-up). Multiple testing across models was controlled using the Benjamini-Hochberg False Discovery Rate (FDR) procedure.\n\nRESULTS: 4529 CUS studies from 887 patients were analyzed (mean follow-up: 43.86 months; 70.6% men). Overall, 236 patients (26.61%) experienced CS progression. In the global multivariable model, baseline bilateral mild CS [aHR = 1.43 (95% CI 1.06-1.93); p = 0.02; FDR q = 0.07], prior TIA/stroke [aHR = 1.38 (95% CI 1.06-1.81); p = 0.02; FDR q = 0.05)], and initial evaluation in 2000-09 [aHR = 0.67 (95% CI 0.47-0.95); p = 0.03; FDR q = 0.08] were independent predictors of progression. In the early phase (164 progressors), bilateral mild CS independently predicted progression [aHR = 1.49 (95% CI 1.05-2.16); p = 0.02; FDR q = 0.07], while evaluation in 2000-09 was associated with reduced risk [aHR = 0.52 (95% CI 0.34-0.80); p = 0.003; FDR q = 0.05]. Beyond 2 years of follow-up (72 progressors), bilateral mild CS was no longer associated, whereas a prior TIA/stroke emerged as the primary independent predictor [aHR = 1.74 (95% CI 1.07-2.84); p = 0.03; FDR q = 0.09].\n\nCONCLUSIONS: Patients with mild CS exhibit distinct temporal patterns of progression, with greater progression mainly within the first 2 years of follow-up. Therefore, CUS surveillance in mild CS seems reasonable, especially within the first 2 years of follow-up and in patients with prior cerebrovascular events but needs to be proven in prospective studies.",
+      "journalIssns": [
+        "1432-1459",
+        "0340-5354"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-07",
+      "journal": "Journal of neurology",
+      "journalMetrics": {
+        "journalId": "jcr-1432-1459",
+        "impactFactor": {
+          "value": 5.4,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 75,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 75,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": null
+      },
+      "topicTags": [
+        "Carotid Disease",
+        "Imaging / Diagnosis"
+      ],
+      "studyTypeTags": [
+        "Registry"
+      ],
+      "relevance": "high",
+      "score": 7,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。",
+      "summaryZh": "这项登记研究聚焦颈动脉狭窄及其治疗。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149850/",
+      "doi": "10.1007/s00415-026-14302-1"
+    },
+    {
+      "pmid": "43152202",
+      "title": "Long-Term Quality of Life in Patients With Postthrombotic Syndrome Following Endovascular Iliac Vein Stent Placement: A Multicenter Randomized Trial.",
+      "abstract": "BACKGROUND: Postthrombotic syndrome (PTS) impairs many patients' quality of life (QOL) after deep vein thrombosis. In this prespecified analysis of the C-TRACT Trial (Chronic Venous Thrombosis: Relief With Adjunctive Catheter-Directed Therapy), the effects of endovascular therapy (EVT) on patient-reported QOL, symptoms, and safety outcomes through 24 months of follow-up were assessed.\n\nMETHODS: Patients with moderate or severe PTS and iliac vein obstruction were randomized 1:1 to receive EVT (iliac vein stent placement and enhanced antithrombotic therapy for 6 months) plus standard PTS care or No-EVT (standard PTS care alone) in 29 US centers. The first 197 patients randomized (July 2018-February 2024) self-reported their QOL at baseline and 6, 12, 18, and 24 months using the validated Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey questionnaire (venous disease-specific QOL) and the Medical Outcomes Study 36-Item Short Form Health Status Survey (generic QOL). Linear mixed model-derived mean scores on these scales were compared between the 2 groups, as were 24-month rates of bleeding, recurrent venous thromboembolism, and death.\n\nRESULTS: The mean±SD age of the patients analyzed was 55.1±13.3 years, and 88 of 196 (44.9%) were female. In the no-EVT group, 11 of 99 patients (11.1%) crossed over to receive EVT during follow-up; in the EVT group, 16 of 97 patients (16.5%) underwent reintervention after initial stenting. At 24 months, QOL scores were higher (better) in the EVT group than in the No-EVT group (Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey points: EVT, 63.5 [SE, 3.0] versus No-EVT, 53.0 [SE, 2.8]; adjusted difference, 10.5 [95% CI, 4.6-16.4]; P<0.001; Medical Outcomes Study 36-Item Short Form Health Status Survey Physical Component Summary points: EVT, 56.3 [SE, 1.8] versus No-EVT, 51.2 [SE, 1.7]; adjusted difference, 5.2 [95% CI, 1.5-8.9]; P=0.006). EVT also improved venous symptoms (24-month Venous Insufficiency Epidemiological and Economic Study Symptoms Subscale points: EVT, 61.4 [SE, 3.1] versus No-EVT, 54.1 [SE, 3.0]; adjusted difference, 7.3 [95% CI, 1.0-13.6]; P=0.02). Rates of symptomatic recurrent venous thromboembolism (EVT, 2/97 [2.1%]; No-EVT, 7/99 [7.1%]), any bleeding (EVT, 15/97 [15.5%]; No-EVT, 8/99 [8.1%]), major bleeding (EVT, 4/97 [4.1%]; No-EVT, 2/99 [2.0%]), and death (EVT, 2/97 [2.1%]; No-EVT, 3/99 [3.0%]) did not differ between groups.\n\nCONCLUSIONS: In patients with moderate or severe PTS and iliac vein obstruction, EVT led to improved venous disease-specific and generic physical QOL through 24 months without significantly increasing major safety events.\n\nREGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT03250247.",
+      "journalIssns": [
+        "1524-4539",
+        "0009-7322"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-08",
+      "journal": "Circulation",
+      "journalMetrics": {
+        "journalId": "circulation",
+        "impactFactor": {
+          "value": 41.3,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 2,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=2",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 2,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=2",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": {
+          "zone": 1,
+          "year": 2025,
+          "scope": "major",
+          "verified": true,
+          "sourceId": "pvd-2025",
+          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+        }
+      },
+      "topicTags": [
+        "Venous Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "Antithrombotic Therapy"
+      ],
+      "studyTypeTags": [
+        "Clinical Trial"
+      ],
+      "relevance": "high",
+      "score": 9,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
+      "summaryZh": "这篇文献聚焦支架或腔内移植物。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152202/",
+      "doi": "10.1161/CIRCULATIONAHA.126.083155"
+    }
+  ],
+  "priorityArticles": [
+    {
+      "pmid": "43149850",
+      "title": "Follow-up of carotid ultrasound in mild stenosis (FOCUS): long-term progression patterns of mild carotid stenosis-a 30-year sonographic registry.",
+      "abstract": "INTRODUCTION: Information regarding how to monitor mild carotid stenosis (CS) is scarce. Our aim was to investigate the long-term patterns and independent predictors of progression in mild CS.\n\nMETHODS: We conducted a retrospective single-center study of a prospective carotid ultrasound (CUS) registry (1990-2020). We included patients with mild CS (< 50%) who underwent at least two consecutive CUS studies. CS progression was defined as progression to ≥ 50% stenosis. Independent predictors were evaluated using Kaplan-Meier survival curves, multivariable Cox regression models on multiply imputed datasets, and landmark survival analyses (≤ 2 years vs. > 2 years of follow-up). Multiple testing across models was controlled using the Benjamini-Hochberg False Discovery Rate (FDR) procedure.\n\nRESULTS: 4529 CUS studies from 887 patients were analyzed (mean follow-up: 43.86 months; 70.6% men). Overall, 236 patients (26.61%) experienced CS progression. In the global multivariable model, baseline bilateral mild CS [aHR = 1.43 (95% CI 1.06-1.93); p = 0.02; FDR q = 0.07], prior TIA/stroke [aHR = 1.38 (95% CI 1.06-1.81); p = 0.02; FDR q = 0.05)], and initial evaluation in 2000-09 [aHR = 0.67 (95% CI 0.47-0.95); p = 0.03; FDR q = 0.08] were independent predictors of progression. In the early phase (164 progressors), bilateral mild CS independently predicted progression [aHR = 1.49 (95% CI 1.05-2.16); p = 0.02; FDR q = 0.07], while evaluation in 2000-09 was associated with reduced risk [aHR = 0.52 (95% CI 0.34-0.80); p = 0.003; FDR q = 0.05]. Beyond 2 years of follow-up (72 progressors), bilateral mild CS was no longer associated, whereas a prior TIA/stroke emerged as the primary independent predictor [aHR = 1.74 (95% CI 1.07-2.84); p = 0.03; FDR q = 0.09].\n\nCONCLUSIONS: Patients with mild CS exhibit distinct temporal patterns of progression, with greater progression mainly within the first 2 years of follow-up. Therefore, CUS surveillance in mild CS seems reasonable, especially within the first 2 years of follow-up and in patients with prior cerebrovascular events but needs to be proven in prospective studies.",
+      "journalIssns": [
+        "1432-1459",
+        "0340-5354"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-07",
+      "journal": "Journal of neurology",
+      "journalMetrics": {
+        "journalId": "jcr-1432-1459",
+        "impactFactor": {
+          "value": 5.4,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 75,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 75,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": null
+      },
+      "topicTags": [
+        "Carotid Disease",
+        "Imaging / Diagnosis"
+      ],
+      "studyTypeTags": [
+        "Registry"
+      ],
+      "relevance": "high",
+      "score": 7,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。",
+      "summaryZh": "这项登记研究聚焦颈动脉狭窄及其治疗。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149850/",
+      "doi": "10.1007/s00415-026-14302-1"
+    },
+    {
+      "pmid": "43152202",
+      "title": "Long-Term Quality of Life in Patients With Postthrombotic Syndrome Following Endovascular Iliac Vein Stent Placement: A Multicenter Randomized Trial.",
+      "abstract": "BACKGROUND: Postthrombotic syndrome (PTS) impairs many patients' quality of life (QOL) after deep vein thrombosis. In this prespecified analysis of the C-TRACT Trial (Chronic Venous Thrombosis: Relief With Adjunctive Catheter-Directed Therapy), the effects of endovascular therapy (EVT) on patient-reported QOL, symptoms, and safety outcomes through 24 months of follow-up were assessed.\n\nMETHODS: Patients with moderate or severe PTS and iliac vein obstruction were randomized 1:1 to receive EVT (iliac vein stent placement and enhanced antithrombotic therapy for 6 months) plus standard PTS care or No-EVT (standard PTS care alone) in 29 US centers. The first 197 patients randomized (July 2018-February 2024) self-reported their QOL at baseline and 6, 12, 18, and 24 months using the validated Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey questionnaire (venous disease-specific QOL) and the Medical Outcomes Study 36-Item Short Form Health Status Survey (generic QOL). Linear mixed model-derived mean scores on these scales were compared between the 2 groups, as were 24-month rates of bleeding, recurrent venous thromboembolism, and death.\n\nRESULTS: The mean±SD age of the patients analyzed was 55.1±13.3 years, and 88 of 196 (44.9%) were female. In the no-EVT group, 11 of 99 patients (11.1%) crossed over to receive EVT during follow-up; in the EVT group, 16 of 97 patients (16.5%) underwent reintervention after initial stenting. At 24 months, QOL scores were higher (better) in the EVT group than in the No-EVT group (Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey points: EVT, 63.5 [SE, 3.0] versus No-EVT, 53.0 [SE, 2.8]; adjusted difference, 10.5 [95% CI, 4.6-16.4]; P<0.001; Medical Outcomes Study 36-Item Short Form Health Status Survey Physical Component Summary points: EVT, 56.3 [SE, 1.8] versus No-EVT, 51.2 [SE, 1.7]; adjusted difference, 5.2 [95% CI, 1.5-8.9]; P=0.006). EVT also improved venous symptoms (24-month Venous Insufficiency Epidemiological and Economic Study Symptoms Subscale points: EVT, 61.4 [SE, 3.1] versus No-EVT, 54.1 [SE, 3.0]; adjusted difference, 7.3 [95% CI, 1.0-13.6]; P=0.02). Rates of symptomatic recurrent venous thromboembolism (EVT, 2/97 [2.1%]; No-EVT, 7/99 [7.1%]), any bleeding (EVT, 15/97 [15.5%]; No-EVT, 8/99 [8.1%]), major bleeding (EVT, 4/97 [4.1%]; No-EVT, 2/99 [2.0%]), and death (EVT, 2/97 [2.1%]; No-EVT, 3/99 [3.0%]) did not differ between groups.\n\nCONCLUSIONS: In patients with moderate or severe PTS and iliac vein obstruction, EVT led to improved venous disease-specific and generic physical QOL through 24 months without significantly increasing major safety events.\n\nREGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT03250247.",
+      "journalIssns": [
+        "1524-4539",
+        "0009-7322"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-08",
+      "journal": "Circulation",
+      "journalMetrics": {
+        "journalId": "circulation",
+        "impactFactor": {
+          "value": 41.3,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 2,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=2",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 2,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=2",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": {
+          "zone": 1,
+          "year": 2025,
+          "scope": "major",
+          "verified": true,
+          "sourceId": "pvd-2025",
+          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+        }
+      },
+      "topicTags": [
+        "Venous Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "Antithrombotic Therapy"
+      ],
+      "studyTypeTags": [
+        "Clinical Trial"
+      ],
+      "relevance": "high",
+      "score": 9,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
+      "summaryZh": "这篇文献聚焦支架或腔内移植物。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152202/",
+      "doi": "10.1161/CIRCULATIONAHA.126.083155"
+    }
+  ],
   "chinaHighlights": [],
   "chinaResearch": [],
   "trialHighlights": [
     {
-      "nctId": "NCT07322913",
-      "title": "Post-Market Clinical Follow-up Registry to Evaluate the Safety and Performance of the Intervascular Vascular Grafts and Patches in Patients Undergoing Bypass, Replacement, or Repair of Aortic, Peripheral, or Carotid Arteries",
-      "source": "ClinicalTrials.gov",
-      "date": "2026-09-11",
-      "topicTags": [
-        "PAD / CLTI",
-        "Aortic Disease",
-        "Carotid Disease",
-        "Vascular Graft / Stent / Device"
-      ],
-      "status": "RECRUITING",
-      "studyType": "OBSERVATIONAL",
-      "enrollment": 1200,
-      "reason": "正在招募；主题：PAD / CLTI / Aortic Disease / Carotid Disease；计划入组 1200；最近更新 2026-09-11",
-      "url": "https://clinicaltrials.gov/study/NCT07322913"
-    },
-    {
       "nctId": "NCT02089607",
       "title": "Clinical Outcomes and Quality of Life Measures in Patients Treated for Complex Abdominal, Thoracoabdominal and Aortic Arch Aneurysms or Dissections With Fenestrated and Branched Stent Grafts",
       "source": "ClinicalTrials.gov",
@@ -144,6 +349,23 @@
       "url": "https://clinicaltrials.gov/study/NCT02050113"
     },
     {
+      "nctId": "NCT06528873",
+      "title": "NAZARÉ: Concurrent Optical and Magnetic Stimulation (COMS) for Treatment of Patients With Chronic Ulcers of Vascular Origin in a Real-world Setting Including Care at Patient's Home, a Prospective Randomized, Controlled, Assessor Blinded, Phase IV, Clinical Trial",
+      "source": "ClinicalTrials.gov",
+      "date": "2026-12-08",
+      "topicTags": [
+        "PAD / CLTI",
+        "Venous Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device"
+      ],
+      "status": "RECRUITING",
+      "studyType": "INTERVENTIONAL",
+      "enrollment": 122,
+      "reason": "正在招募；介入性研究；主题：PAD / CLTI / Venous Disease / Endovascular；最近更新 2026-12-08",
+      "url": "https://clinicaltrials.gov/study/NCT06528873"
+    },
+    {
       "nctId": "NCT05215587",
       "title": "Scandinavian Trial of Uncomplicated Aortic Dissection Therapy",
       "source": "ClinicalTrials.gov",
@@ -174,23 +396,6 @@
       "enrollment": 500,
       "reason": "正在招募；介入性研究；主题：Carotid Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 500；最近更新 2026-12-04",
       "url": "https://clinicaltrials.gov/study/NCT07841132"
-    },
-    {
-      "nctId": "NCT06528873",
-      "title": "NAZARÉ: Concurrent Optical and Magnetic Stimulation (COMS) for Treatment of Patients With Chronic Ulcers of Vascular Origin in a Real-world Setting Including Care at Patient's Home, a Prospective Randomized, Controlled, Assessor Blinded, Phase IV, Clinical Trial",
-      "source": "ClinicalTrials.gov",
-      "date": "2026-11-16",
-      "topicTags": [
-        "PAD / CLTI",
-        "Venous Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device"
-      ],
-      "status": "RECRUITING",
-      "studyType": "INTERVENTIONAL",
-      "enrollment": 122,
-      "reason": "正在招募；介入性研究；主题：PAD / CLTI / Venous Disease / Endovascular；最近更新 2026-11-16",
-      "url": "https://clinicaltrials.gov/study/NCT06528873"
     },
     {
       "nctId": "NCT05378347",
@@ -255,27 +460,26 @@
       "enrollment": 1440,
       "reason": "尚未开始招募；介入性研究；主题：Carotid Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 1440；最近更新 2026-09-24",
       "url": "https://clinicaltrials.gov/study/NCT07839390"
+    },
+    {
+      "nctId": "NCT05064540",
+      "title": "JAGUAR Trial: ObJective Analysis to GaUge EVAR Outcomes Through Randomization",
+      "source": "ClinicalTrials.gov",
+      "date": "2026-09-09",
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device"
+      ],
+      "status": "RECRUITING",
+      "studyType": "INTERVENTIONAL",
+      "enrollment": 450,
+      "reason": "正在招募；介入性研究；主题：Aortic Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 450；最近更新 2026-09-09",
+      "url": "https://clinicaltrials.gov/study/NCT05064540"
     }
   ],
   "clinicalTrials": [
     {
-      "nctId": "NCT07322913",
-      "title": "Post-Market Clinical Follow-up Registry to Evaluate the Safety and Performance of the Intervascular Vascular Grafts and Patches in Patients Undergoing Bypass, Replacement, or Repair of Aortic, Peripheral, or Carotid Arteries",
-      "source": "ClinicalTrials.gov",
-      "date": "2026-09-11",
-      "topicTags": [
-        "PAD / CLTI",
-        "Aortic Disease",
-        "Carotid Disease",
-        "Vascular Graft / Stent / Device"
-      ],
-      "status": "RECRUITING",
-      "studyType": "OBSERVATIONAL",
-      "enrollment": 1200,
-      "reason": "正在招募；主题：PAD / CLTI / Aortic Disease / Carotid Disease；计划入组 1200；最近更新 2026-09-11",
-      "url": "https://clinicaltrials.gov/study/NCT07322913"
-    },
-    {
       "nctId": "NCT02089607",
       "title": "Clinical Outcomes and Quality of Life Measures in Patients Treated for Complex Abdominal, Thoracoabdominal and Aortic Arch Aneurysms or Dissections With Fenestrated and Branched Stent Grafts",
       "source": "ClinicalTrials.gov",
@@ -308,6 +512,23 @@
       "url": "https://clinicaltrials.gov/study/NCT02050113"
     },
     {
+      "nctId": "NCT06528873",
+      "title": "NAZARÉ: Concurrent Optical and Magnetic Stimulation (COMS) for Treatment of Patients With Chronic Ulcers of Vascular Origin in a Real-world Setting Including Care at Patient's Home, a Prospective Randomized, Controlled, Assessor Blinded, Phase IV, Clinical Trial",
+      "source": "ClinicalTrials.gov",
+      "date": "2026-12-08",
+      "topicTags": [
+        "PAD / CLTI",
+        "Venous Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device"
+      ],
+      "status": "RECRUITING",
+      "studyType": "INTERVENTIONAL",
+      "enrollment": 122,
+      "reason": "正在招募；介入性研究；主题：PAD / CLTI / Venous Disease / Endovascular；最近更新 2026-12-08",
+      "url": "https://clinicaltrials.gov/study/NCT06528873"
+    },
+    {
       "nctId": "NCT05215587",
       "title": "Scandinavian Trial of Uncomplicated Aortic Dissection Therapy",
       "source": "ClinicalTrials.gov",
@@ -338,23 +559,6 @@
       "enrollment": 500,
       "reason": "正在招募；介入性研究；主题：Carotid Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 500；最近更新 2026-12-04",
       "url": "https://clinicaltrials.gov/study/NCT07841132"
-    },
-    {
-      "nctId": "NCT06528873",
-      "title": "NAZARÉ: Concurrent Optical and Magnetic Stimulation (COMS) for Treatment of Patients With Chronic Ulcers of Vascular Origin in a Real-world Setting Including Care at Patient's Home, a Prospective Randomized, Controlled, Assessor Blinded, Phase IV, Clinical Trial",
-      "source": "ClinicalTrials.gov",
-      "date": "2026-11-16",
-      "topicTags": [
-        "PAD / CLTI",
-        "Venous Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device"
-      ],
-      "status": "RECRUITING",
-      "studyType": "INTERVENTIONAL",
-      "enrollment": 122,
-      "reason": "正在招募；介入性研究；主题：PAD / CLTI / Venous Disease / Endovascular；最近更新 2026-11-16",
-      "url": "https://clinicaltrials.gov/study/NCT06528873"
     },
     {
       "nctId": "NCT05378347",
@@ -419,6 +623,22 @@
       "enrollment": 1440,
       "reason": "尚未开始招募；介入性研究；主题：Carotid Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 1440；最近更新 2026-09-24",
       "url": "https://clinicaltrials.gov/study/NCT07839390"
+    },
+    {
+      "nctId": "NCT05064540",
+      "title": "JAGUAR Trial: ObJective Analysis to GaUge EVAR Outcomes Through Randomization",
+      "source": "ClinicalTrials.gov",
+      "date": "2026-09-09",
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device"
+      ],
+      "status": "RECRUITING",
+      "studyType": "INTERVENTIONAL",
+      "enrollment": 450,
+      "reason": "正在招募；介入性研究；主题：Aortic Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 450；最近更新 2026-09-09",
+      "url": "https://clinicaltrials.gov/study/NCT05064540"
     }
   ],
   "manualReview": [
