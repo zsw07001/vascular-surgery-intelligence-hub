@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:50:24.370Z",
+  "generatedAt": "2026-12-11T10:14:55.604Z",
   "defaultWindow": 30,
   "rankingSystem": "JCR",
   "jcrYear": 2025,
@@ -22,19 +22,115 @@
       "id": "vascular",
       "title": "血管外科",
       "fileName": "latest-research.json",
-      "libraryCount": 1008,
+      "libraryCount": 985,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-10T08:50:24.370Z",
+      "lastSuccessfulUpdate": "2026-12-11T10:14:55.604Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 124,
-            "directHighRelevance": 25,
-            "metricsPending": 8,
-            "eligible": 5
+            "recentPublications": 122,
+            "directHighRelevance": 31,
+            "metricsPending": 10,
+            "eligible": 8
           },
           "articles": [
+            {
+              "pmid": "43166843",
+              "title": "Volumetric Aortic Sac Surveillance Improves Prediction of Reintervention After Endovascular Aneurysm Repair.",
+              "abstract": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.\n\nMETHODS: Adults undergoing elective infrarenal EVAR between 2010 and 2020 within a large integrated healthcare system were identified using a prospectively maintained institutional registry. Patients with ruptured, mycotic, or inflammatory aneurysms were excluded. Maximal sac diameter and total sac volume were quantified from postoperative computed tomography angiography using PRAEVAAorta2 (Nurea) segmentation software. Repeated-measures Cox proportional hazards models assessed associations between serial sac measurements and reintervention-free survival after adjustment for demographic and clinical covariates. Model performance was compared using Akaike Information Criterion (AIC), which evaluates the relative fit of competing models while accounting for model complexity, with lower values indicating superior fit. Among patients with at least two postoperative CT scans, landmark analyses evaluated the association between sac enlargement (≥5% volume increase or ≥5 mm diameter increase from the first postoperative CT) and subsequent reintervention using Fine-Gray competing-risk regression with death treated as a competing event.\n\nRESULTS: Among 1,150 patients (16% female; median follow-up, 6.9 years), 261 (22.7%) underwent reintervention. Both sac diameter and sac volume were independently associated with reintervention-free survival; however, the volume-based model demonstrated substantially better fit than the diameter-based model (AIC 5178.7 vs 5240.5). Among 985 patients with longitudinal imaging follow-up, isolated volumetric enlargement occurred in 14.6% and was associated with a two-fold increased risk of subsequent reintervention in the 1-year landmark analysis (SHR 2.00, 95% CI 1.40-2.87; P<0.001). This association remained significant in the 2-year landmark sensitivity analysis (SHR 1.52, 95% CI 1.04-2.23; P=0.03). In contrast, isolated diameter enlargement was not significantly associated with reintervention at either landmark time point.\n\nCONCLUSIONS: Aortic sac volume more accurately identifies EVAR patients at risk for reintervention than diameter alone and is associated with elevated risk even in the absence of diameter growth. Incorporation of volumetric analysis into routine EVAR surveillance may improve risk stratification and facilitate earlier identification of patients requiring closer follow-up or secondary intervention.",
+              "englishSummary": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-10",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Ho VT",
+                "Hull MM",
+                "Lancaster E",
+                "Flanagan C",
+                "Harris JE",
+                "Prentice HA",
+                "Schermerhorn M",
+                "Chang RW"
+              ],
+              "affiliations": [
+                "Department of Vascular Surgery, The Permanente Medical Group, San Leandro, California, USA; Division of Research, Kaiser Permanente Northern California, Pleasanton, California, USA. Electronic address: Vy.T.Ho@kp.org.",
+                "Kaiser Permanente Quality Data Analytics and Reporting, Pasadena, California, USA.",
+                "Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, California, USA.",
+                "Department of Surgery, University of California San Francisco, San Francisco, California, USA.",
+                "Medical Device Surveillance & Assessment, Kaiser Permanente, San Diego, California, USA.",
+                "Department of Surgery, Division of Vascular and Endovascular Surgery, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA.",
+                "Division of Research, Kaiser Permanente Northern California, Pleasanton, California, USA; Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, California, USA."
+              ],
+              "doi": "10.1016/j.jvs.2026.11.046",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166843/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular",
+                "Vascular Graft / Stent / Device",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [
+                "Registry"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: endovascular",
+                "+2 clinical evidence design: registry",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: intervention"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "主要内容涉及血管腔内修复、再次干预需求。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Registry（标题/方法线索）",
+              "digestRank": 36,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
             {
               "pmid": "43160330",
               "title": "Society for Vascular Surgery Vascular Quality Initiative Contemporary Benchmarks: Open Abdominal Aortic Aneurysm Repair.",
@@ -219,6 +315,93 @@
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
             {
+              "pmid": "43166842",
+              "title": "No reproducible age threshold for textbook outcomes after carotid endarterectomy vs. transcarotid artery revascularization.",
+              "abstract": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure.\n\nMETHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status. Prior ipsilateral revascularization was excluded. The registry-harmonized textbook outcome required freedom from in-hospital stroke or transient ischemic attack, myocardial infarction, cranial nerve injury persisting at discharge, severe reperfusion complications, and procedure-specific local complications, together with home discharge by postoperative day 1 and 30-day survival. Complete-outcome cohorts were restricted to center-year strata performing both procedures. Propensity-score overlap weighting and logistic regression with restricted cubic splines evaluated age-by-procedure interactions. Three hundred center-level bootstrap samples, refitting propensity-score and outcome models, assessed uncertainty and curve-intersection stability across ages 55-85 years.\n\nRESULTS: Among 70,657 eligible procedures, 53,482 entered the primary analysis, including 36,866 asymptomatic and 16,616 symptomatic patients. Carotid endarterectomy accounted for 25,429 and 11,543 procedures, respectively. Unadjusted textbook outcome achievement after endarterectomy vs. transcarotid revascularization was 75.1% vs. 74.5% among asymptomatic patients (P=.229) and 55.4% vs. 58.3% among symptomatic patients (P<.001). Failure of the early-discharge criterion occurred in 22.7% vs. 24.4% of asymptomatic patients and 41.7% vs. 39.4% of symptomatic patients. After weighting, absolute standardized differences were below .001 overall and below .10 within age bands. No statistically significant age-by-procedure interaction was detected in asymptomatic (P=.391) or symptomatic (P=.122) patients. Curve intersections were unstable when centers were resampled. Thirty-day vital status was unavailable for 22.9% of eligible procedures. Neither of two assumptions about mortality among patients with missing follow-up identified a single consistent age threshold; opposing extreme assumptions could reverse which procedure appeared more favorable.\n\nCONCLUSIONS: No reproducible age threshold favoring either procedure was identified for registry-harmonized textbook outcome achievement. Apparent curve intersections were unstable, and sensitivity signals depended on discharge definitions. These findings do not support a chronological age-only rule for selecting between carotid endarterectomy and transcarotid artery revascularization, but do not establish procedural equivalence. Residual confounding and incomplete 30-day ascertainment limit inference.",
+              "englishSummary": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure. METHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-10",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Baghbani A",
+                "Hicks T",
+                "Keyhani K",
+                "Keyhani A",
+                "Martin GH",
+                "Saqib NU",
+                "Wang SK"
+              ],
+              "affiliations": [
+                "Department of Cardiothoracic and Vascular Surgery, McGovern Medical School at UTHealth Houston, Houston, TX, USA.",
+                "Department of Cardiothoracic and Vascular Surgery, McGovern Medical School at UTHealth Houston, Houston, TX, USA. Electronic address: Shihuan.K.Wang@uth.tmc.edu."
+              ],
+              "doi": "10.1016/j.jvs.2026.11.050",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166842/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Carotid Disease",
+                "Open Surgery"
+              ],
+              "studyTypeTags": [
+                "Registry"
+              ],
+              "relevance": "high",
+              "score": 6,
+              "scoreReasons": [
+                "+2 clinical evidence design: registry",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: outcome"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Registry（标题/方法线索）",
+              "digestRank": 33,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
               "pmid": "43152202",
               "title": "Long-Term Quality of Life in Patients With Postthrombotic Syndrome Following Endovascular Iliac Vein Stent Placement: A Multicenter Randomized Trial.",
               "abstract": "BACKGROUND: Postthrombotic syndrome (PTS) impairs many patients' quality of life (QOL) after deep vein thrombosis. In this prespecified analysis of the C-TRACT Trial (Chronic Venous Thrombosis: Relief With Adjunctive Catheter-Directed Therapy), the effects of endovascular therapy (EVT) on patient-reported QOL, symptoms, and safety outcomes through 24 months of follow-up were assessed.\n\nMETHODS: Patients with moderate or severe PTS and iliac vein obstruction were randomized 1:1 to receive EVT (iliac vein stent placement and enhanced antithrombotic therapy for 6 months) plus standard PTS care or No-EVT (standard PTS care alone) in 29 US centers. The first 197 patients randomized (July 2018-February 2024) self-reported their QOL at baseline and 6, 12, 18, and 24 months using the validated Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey questionnaire (venous disease-specific QOL) and the Medical Outcomes Study 36-Item Short Form Health Status Survey (generic QOL). Linear mixed model-derived mean scores on these scales were compared between the 2 groups, as were 24-month rates of bleeding, recurrent venous thromboembolism, and death.\n\nRESULTS: The mean±SD age of the patients analyzed was 55.1±13.3 years, and 88 of 196 (44.9%) were female. In the no-EVT group, 11 of 99 patients (11.1%) crossed over to receive EVT during follow-up; in the EVT group, 16 of 97 patients (16.5%) underwent reintervention after initial stenting. At 24 months, QOL scores were higher (better) in the EVT group than in the No-EVT group (Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey points: EVT, 63.5 [SE, 3.0] versus No-EVT, 53.0 [SE, 2.8]; adjusted difference, 10.5 [95% CI, 4.6-16.4]; P<0.001; Medical Outcomes Study 36-Item Short Form Health Status Survey Physical Component Summary points: EVT, 56.3 [SE, 1.8] versus No-EVT, 51.2 [SE, 1.7]; adjusted difference, 5.2 [95% CI, 1.5-8.9]; P=0.006). EVT also improved venous symptoms (24-month Venous Insufficiency Epidemiological and Economic Study Symptoms Subscale points: EVT, 61.4 [SE, 3.1] versus No-EVT, 54.1 [SE, 3.0]; adjusted difference, 7.3 [95% CI, 1.0-13.6]; P=0.02). Rates of symptomatic recurrent venous thromboembolism (EVT, 2/97 [2.1%]; No-EVT, 7/99 [7.1%]), any bleeding (EVT, 15/97 [15.5%]; No-EVT, 8/99 [8.1%]), major bleeding (EVT, 4/97 [4.1%]; No-EVT, 2/99 [2.0%]), and death (EVT, 2/97 [2.1%]; No-EVT, 3/99 [3.0%]) did not differ between groups.\n\nCONCLUSIONS: In patients with moderate or severe PTS and iliac vein obstruction, EVT led to improved venous disease-specific and generic physical QOL through 24 months without significantly increasing major safety events.\n\nREGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT03250247.",
@@ -356,6 +539,94 @@
               "digestGroup": "vascular",
               "digestKind": "研究论文",
               "digestRank": 32,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43166840",
+              "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
+              "abstract": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion.\n\nMETHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024. Clinical characteristics, endoleak types, additional endovascular interventions, reasons for treatment selection, and outcomes of open conversion were evaluated.\n\nRESULTS: Of 86 patients, 36 underwent open conversion and 50 were managed without open conversion. Patients who underwent open conversion were younger than those managed without open conversion (median age, 76 vs 86 years; P < .001). The median interval from initial EVAR to the first documented ≥10 mm sac enlargement was 4.9 years. Additional endovascular reintervention was performed in 47 patients. Among 44 Type II endoleak embolization procedures, 34 (77%) were technically successful, but Type II endoleak was subsequently detected after 19 of these successful procedures (56%). Among 10 patients with a preoperative diagnosis of suspected Type V endoleak who underwent open conversion, previously undetected endoleaks were identified intraoperatively in seven, including Type IIIb in five. No in-hospital deaths or major postoperative complications (Clavien-Dindo grades III-V) occurred after open conversion, although nine patients (25%) developed KDIGO Stage 1 acute kidney injury. Eight deaths from confirmed aneurysm rupture and four unexplained sudden deaths occurred among patients managed without open conversion.\n\nCONCLUSIONS: Patients who developed ≥10 mm aneurysm sac enlargement after EVAR typically showed progressive sac growth over several years, often with Type II endoleak, recurrent endoleak after embolization, or occult Type IIIb endoleak identified only at open conversion. Clinical courses ranged from persistent enlargement to rupture, particularly among older patients managed without surgery. Open conversion remains an important diagnostic and therapeutic option when anatomical limitations or recurrent endoleaks prevent durable endovascular control.",
+              "englishSummary": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion. METHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-10",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Yoshida K",
+                "Seike Y",
+                "Miyatani K",
+                "Shijo T",
+                "Inoue Y",
+                "Horinouchi H",
+                "Fukuda T",
+                "Matsuda H"
+              ],
+              "affiliations": [
+                "Department of Cardiovascular Surgery, National Cerebral and Cardiovascular Center.",
+                "Department of Cardiovascular Surgery, National Cerebral and Cardiovascular Center. Electronic address: ys46421g@ncvc.go.jp.",
+                "Department of Radiology, National Cerebral and Cardiovascular Center."
+              ],
+              "doi": "10.1016/j.jvs.2026.11.054",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166840/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [],
+              "relevance": "high",
+              "score": 7,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: endovascular",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: treatment"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "主要内容涉及血管腔内修复。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "研究论文",
+              "digestRank": 30,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             },
@@ -548,10 +819,10 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 405,
-            "directHighRelevance": 71,
-            "metricsPending": 24,
-            "eligible": 24
+            "recentPublications": 411,
+            "directHighRelevance": 78,
+            "metricsPending": 25,
+            "eligible": 25
           },
           "articles": [
             {
@@ -908,6 +1179,102 @@
               "digestRank": 41,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。RCT；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43166843",
+              "title": "Volumetric Aortic Sac Surveillance Improves Prediction of Reintervention After Endovascular Aneurysm Repair.",
+              "abstract": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.\n\nMETHODS: Adults undergoing elective infrarenal EVAR between 2010 and 2020 within a large integrated healthcare system were identified using a prospectively maintained institutional registry. Patients with ruptured, mycotic, or inflammatory aneurysms were excluded. Maximal sac diameter and total sac volume were quantified from postoperative computed tomography angiography using PRAEVAAorta2 (Nurea) segmentation software. Repeated-measures Cox proportional hazards models assessed associations between serial sac measurements and reintervention-free survival after adjustment for demographic and clinical covariates. Model performance was compared using Akaike Information Criterion (AIC), which evaluates the relative fit of competing models while accounting for model complexity, with lower values indicating superior fit. Among patients with at least two postoperative CT scans, landmark analyses evaluated the association between sac enlargement (≥5% volume increase or ≥5 mm diameter increase from the first postoperative CT) and subsequent reintervention using Fine-Gray competing-risk regression with death treated as a competing event.\n\nRESULTS: Among 1,150 patients (16% female; median follow-up, 6.9 years), 261 (22.7%) underwent reintervention. Both sac diameter and sac volume were independently associated with reintervention-free survival; however, the volume-based model demonstrated substantially better fit than the diameter-based model (AIC 5178.7 vs 5240.5). Among 985 patients with longitudinal imaging follow-up, isolated volumetric enlargement occurred in 14.6% and was associated with a two-fold increased risk of subsequent reintervention in the 1-year landmark analysis (SHR 2.00, 95% CI 1.40-2.87; P<0.001). This association remained significant in the 2-year landmark sensitivity analysis (SHR 1.52, 95% CI 1.04-2.23; P=0.03). In contrast, isolated diameter enlargement was not significantly associated with reintervention at either landmark time point.\n\nCONCLUSIONS: Aortic sac volume more accurately identifies EVAR patients at risk for reintervention than diameter alone and is associated with elevated risk even in the absence of diameter growth. Incorporation of volumetric analysis into routine EVAR surveillance may improve risk stratification and facilitate earlier identification of patients requiring closer follow-up or secondary intervention.",
+              "englishSummary": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-10",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Ho VT",
+                "Hull MM",
+                "Lancaster E",
+                "Flanagan C",
+                "Harris JE",
+                "Prentice HA",
+                "Schermerhorn M",
+                "Chang RW"
+              ],
+              "affiliations": [
+                "Department of Vascular Surgery, The Permanente Medical Group, San Leandro, California, USA; Division of Research, Kaiser Permanente Northern California, Pleasanton, California, USA. Electronic address: Vy.T.Ho@kp.org.",
+                "Kaiser Permanente Quality Data Analytics and Reporting, Pasadena, California, USA.",
+                "Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, California, USA.",
+                "Department of Surgery, University of California San Francisco, San Francisco, California, USA.",
+                "Medical Device Surveillance & Assessment, Kaiser Permanente, San Diego, California, USA.",
+                "Department of Surgery, Division of Vascular and Endovascular Surgery, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA.",
+                "Division of Research, Kaiser Permanente Northern California, Pleasanton, California, USA; Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, California, USA."
+              ],
+              "doi": "10.1016/j.jvs.2026.11.046",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166843/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular",
+                "Vascular Graft / Stent / Device",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [
+                "Registry"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: endovascular",
+                "+2 clinical evidence design: registry",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: intervention"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "主要内容涉及血管腔内修复、再次干预需求。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Registry（标题/方法线索）",
+              "digestRank": 36,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
             {
               "pmid": "43160330",
@@ -1575,6 +1942,93 @@
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
             {
+              "pmid": "43166842",
+              "title": "No reproducible age threshold for textbook outcomes after carotid endarterectomy vs. transcarotid artery revascularization.",
+              "abstract": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure.\n\nMETHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status. Prior ipsilateral revascularization was excluded. The registry-harmonized textbook outcome required freedom from in-hospital stroke or transient ischemic attack, myocardial infarction, cranial nerve injury persisting at discharge, severe reperfusion complications, and procedure-specific local complications, together with home discharge by postoperative day 1 and 30-day survival. Complete-outcome cohorts were restricted to center-year strata performing both procedures. Propensity-score overlap weighting and logistic regression with restricted cubic splines evaluated age-by-procedure interactions. Three hundred center-level bootstrap samples, refitting propensity-score and outcome models, assessed uncertainty and curve-intersection stability across ages 55-85 years.\n\nRESULTS: Among 70,657 eligible procedures, 53,482 entered the primary analysis, including 36,866 asymptomatic and 16,616 symptomatic patients. Carotid endarterectomy accounted for 25,429 and 11,543 procedures, respectively. Unadjusted textbook outcome achievement after endarterectomy vs. transcarotid revascularization was 75.1% vs. 74.5% among asymptomatic patients (P=.229) and 55.4% vs. 58.3% among symptomatic patients (P<.001). Failure of the early-discharge criterion occurred in 22.7% vs. 24.4% of asymptomatic patients and 41.7% vs. 39.4% of symptomatic patients. After weighting, absolute standardized differences were below .001 overall and below .10 within age bands. No statistically significant age-by-procedure interaction was detected in asymptomatic (P=.391) or symptomatic (P=.122) patients. Curve intersections were unstable when centers were resampled. Thirty-day vital status was unavailable for 22.9% of eligible procedures. Neither of two assumptions about mortality among patients with missing follow-up identified a single consistent age threshold; opposing extreme assumptions could reverse which procedure appeared more favorable.\n\nCONCLUSIONS: No reproducible age threshold favoring either procedure was identified for registry-harmonized textbook outcome achievement. Apparent curve intersections were unstable, and sensitivity signals depended on discharge definitions. These findings do not support a chronological age-only rule for selecting between carotid endarterectomy and transcarotid artery revascularization, but do not establish procedural equivalence. Residual confounding and incomplete 30-day ascertainment limit inference.",
+              "englishSummary": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure. METHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-10",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Baghbani A",
+                "Hicks T",
+                "Keyhani K",
+                "Keyhani A",
+                "Martin GH",
+                "Saqib NU",
+                "Wang SK"
+              ],
+              "affiliations": [
+                "Department of Cardiothoracic and Vascular Surgery, McGovern Medical School at UTHealth Houston, Houston, TX, USA.",
+                "Department of Cardiothoracic and Vascular Surgery, McGovern Medical School at UTHealth Houston, Houston, TX, USA. Electronic address: Shihuan.K.Wang@uth.tmc.edu."
+              ],
+              "doi": "10.1016/j.jvs.2026.11.050",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166842/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Carotid Disease",
+                "Open Surgery"
+              ],
+              "studyTypeTags": [
+                "Registry"
+              ],
+              "relevance": "high",
+              "score": 6,
+              "scoreReasons": [
+                "+2 clinical evidence design: registry",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: outcome"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Registry（标题/方法线索）",
+              "digestRank": 33,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
               "pmid": "41172259",
               "title": "Comprehensive risk factor control in Type 2 diabetes and incident peripheral artery disease.",
               "abstract": "AIMS: Patients with Type 2 diabetes (T2D) are at an elevated risk of peripheral artery disease (PAD) compared with the general population. This study aimed to investigate whether joint risk factor control could mitigate the T2D-related excess risk of PAD.\n\nMETHODS AND RESULTS: This study included 14 458 participants with T2D who were initially free of cardiovascular disease and PAD and matched them with 56 961 control individuals from the UK Biobank cohort. Participants with T2D were categorized according to the number of risk factors controlled, including no current smoking, being physically active, healthy diet, and guideline-recommended levels of glycated haemoglobin, body mass index, blood pressure, LDL cholesterol, and urinary albumin. During a median follow-up of 11.9 years, 408 (2.8%) participants with T2D and 671 (1.2%) matched non-T2D individuals developed PAD. Among participants with T2D, a greater number of controlled risk factors were associated with lower PAD incidence (∼23% lower risk per additional factor). Compared with the matched non-T2D individuals, the hazard ratio [95% confidence interval (CI)] for PAD among participants with T2D gradually decreased from 2.49 (1.94, 3.19) for those with ≤2 risk factors controlled to 0.82 (0.51, 1.31) for those with ≥6 risk factors controlled. At 45 years of age, the difference in PAD-free survival time was on average -1.41 (95% CI -1.78, -1.03) years for participants with T2D who had ≤2 risk factors controlled and -0.11 (95% CI -0.38, 0.16) years for those who had ≥6 risk factors controlled compared with the non-T2D individuals.\n\nCONCLUSION: Individuals with T2D who achieved optimal risk factor control had no excess risk of PAD than matched non-T2D counterparts. Efforts to promote comprehensive risk factor management in T2D are imperative for reducing the burden of PAD.",
@@ -2165,61 +2619,63 @@
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             },
             {
-              "pmid": "43091716",
-              "title": "Genetic Association Analysis of Known Thoracic Aortic Aneurysm and Dissection Susceptibility Genes in a Han-Taiwanese Population.",
-              "abstract": "Thoracic aortic aneurysm and dissection (TAAD) is a fatal disease and has genetic heritability. Identifying associated loci of heritable thoracic aortic disease is therefore crucial for early screening and preventive surgery. We conducted a two-step single-center-based genome-wide association study to evaluate the genetic association of TAAD in Han-Taiwanese population. 91 patients with TAAD and 910 gender-matched controls were identified. In the first step, WDR36 and PPP4R1, which have not previously been reported to be associated with TAAD in human studies, exceeded the genome-wide significance threshold. In the second step, we focused our analysis on the previously reported TAAD-related genes to assess their associated risks in our population. Three genes with seven different single nucleotide polymorphism (SNP)s were found to be significant, including COL5A2, PRKG1 and SMAD4. Among these seven SNPs, the minor allele frequency of rs994493314, rs1195959339, rs375518580, rs1054669161 and rs1006794099 were lower than 1% in Han-Taiwanese population but extremely rare in the general population, supporting the potential differences in allele frequencies across populations. The result of this study provides additional insights into the genetic associations of TAAD in the Han-Taiwanese population and helps address the existing knowledge gap.",
-              "englishSummary": "Thoracic aortic aneurysm and dissection (TAAD) is a fatal disease and has genetic heritability. Identifying associated loci of heritable thoracic aortic disease is therefore crucial for early screening and preventive surgery. We conducted a two-step single-center-based genome-wide association study to evaluate the genetic association of TAAD in Han-Taiwanese population.",
-              "journal": "International journal of molecular sciences",
+              "pmid": "43166840",
+              "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
+              "abstract": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion.\n\nMETHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024. Clinical characteristics, endoleak types, additional endovascular interventions, reasons for treatment selection, and outcomes of open conversion were evaluated.\n\nRESULTS: Of 86 patients, 36 underwent open conversion and 50 were managed without open conversion. Patients who underwent open conversion were younger than those managed without open conversion (median age, 76 vs 86 years; P < .001). The median interval from initial EVAR to the first documented ≥10 mm sac enlargement was 4.9 years. Additional endovascular reintervention was performed in 47 patients. Among 44 Type II endoleak embolization procedures, 34 (77%) were technically successful, but Type II endoleak was subsequently detected after 19 of these successful procedures (56%). Among 10 patients with a preoperative diagnosis of suspected Type V endoleak who underwent open conversion, previously undetected endoleaks were identified intraoperatively in seven, including Type IIIb in five. No in-hospital deaths or major postoperative complications (Clavien-Dindo grades III-V) occurred after open conversion, although nine patients (25%) developed KDIGO Stage 1 acute kidney injury. Eight deaths from confirmed aneurysm rupture and four unexplained sudden deaths occurred among patients managed without open conversion.\n\nCONCLUSIONS: Patients who developed ≥10 mm aneurysm sac enlargement after EVAR typically showed progressive sac growth over several years, often with Type II endoleak, recurrent endoleak after embolization, or occult Type IIIb endoleak identified only at open conversion. Clinical courses ranged from persistent enlargement to rupture, particularly among older patients managed without surgery. Open conversion remains an important diagnostic and therapeutic option when anatomical limitations or recurrent endoleaks prevent durable endovascular control.",
+              "englishSummary": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion. METHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024.",
+              "journal": "Journal of vascular surgery",
               "journalIssns": [
-                "1422-0067"
+                "1097-6809",
+                "0741-5214"
               ],
-              "publicationDate": "2026-11-11",
+              "publicationDate": "2026-12-10",
               "publicationDatePrecision": "day",
               "authors": [
-                "Chu C",
-                "Liu TY",
-                "Yao JH",
-                "Lin YN",
-                "Tsai FJ",
-                "Chang SS"
+                "Yoshida K",
+                "Seike Y",
+                "Miyatani K",
+                "Shijo T",
+                "Inoue Y",
+                "Horinouchi H",
+                "Fukuda T",
+                "Matsuda H"
               ],
               "affiliations": [
-                "Division of Cardiovascular Medicine, Department of Medicine, China Medical University Hospital, 2, Yu-Der Road, North District, Taichung 40447, Taiwan.",
-                "Million-Person Precision Medicine Initiative, Department of Medical Research, China Medical University Hospital, 2, Yu-Der Road, North District, Taichung 40447, Taiwan.",
-                "School of Medicine, China Medical University, 2, Yu-Der Road, North District, Taichung 40447, Taiwan."
+                "Department of Cardiovascular Surgery, National Cerebral and Cardiovascular Center.",
+                "Department of Cardiovascular Surgery, National Cerebral and Cardiovascular Center. Electronic address: ys46421g@ncvc.go.jp.",
+                "Department of Radiology, National Cerebral and Cardiovascular Center."
               ],
-              "doi": "10.3390/ijms272210086",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43091716/",
+              "doi": "10.1016/j.jvs.2026.11.054",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166840/",
               "publicationTypes": [
-                "Journal Article",
-                "Observational Study"
+                "Journal Article"
               ],
               "topicTags": [
                 "Aortic Disease",
-                "China Research"
+                "Endovascular",
+                "Imaging / Diagnosis"
               ],
               "studyTypeTags": [],
               "relevance": "high",
-              "score": 9,
+              "score": 7,
               "scoreReasons": [
-                "+3 title vascular surgery topic: aortic aneurysm",
-                "+2 human study: human",
-                "+2 treatment or prognosis relevance: surgery",
-                "+2 China affiliation: China"
+                "+3 title vascular surgery topic: endovascular",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: treatment"
               ],
-              "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复。",
+              "isChinaResearch": false,
+              "summaryZh": "主要内容涉及血管腔内修复。",
               "source": "PubMed",
               "summaryBasis": "title-and-objective-rules",
               "journalMetrics": {
-                "journalId": "jcr-1422-0067",
+                "journalId": "jvs",
                 "impactFactor": {
-                  "value": 5.6,
+                  "value": 3.9,
                   "year": 2025,
                   "releaseYear": 2026,
                   "sourceId": "jcr-release-2026",
-                  "page": 71,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
                   "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
                 },
                 "jcr": {
@@ -2227,18 +2683,26 @@
                   "year": 2025,
                   "releaseYear": 2026,
                   "sourceId": "jcr-release-2026",
-                  "page": 71,
+                  "page": 129,
                   "verified": true,
                   "scope": "source-listed",
                   "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
                   "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
                 },
-                "cas": null
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
               },
               "digestGroup": "vascular",
               "digestKind": "研究论文",
-              "digestRank": 32,
+              "digestRank": 30,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             },
@@ -2327,167 +2791,6 @@
                   "sourceId": "pvd-2025",
                   "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
                   "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-                }
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 30,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43091127",
-              "title": "Sex-Related Differences in Presentation and Outcomes After Surgery for Acute Type A Aortic Dissection.",
-              "abstract": "Background/Objectives: Sex-specific differences are recognized in cardiovascular medicine but remain poorly defined in acute aortic syndromes. We examined the association of sex with early and late outcomes after surgery for acute type A aortic dissection, considering presentation, dissection morphology and operative management. Methods: We retrospectively analyzed 357 consecutive patients (34.2% female) treated between January 2017 and December 2025. Characteristics, dissection morphology, operative strategies and outcomes were compared by sex. Multivariable logistic regression, inverse probability weighting and Cox regression were used. Results: Women were older (median 66 vs. 60 years, p < 0.001) and more often had pericardial tamponade (40.2% vs. 24.3%, p = 0.002) and catecholamine support (45.1% vs. 31.1%, p = 0.009). Thirty-day mortality was 16.4% in women and 14.0% in men (adjusted odds ratio [aOR] 0.85; 95% confidence interval [CI] 0.43-1.63). Results were similar after inverse probability weighting (odds ratio 0.85; 95% CI 0.44-1.63). Five-year survival was 78.6% vs. 81.0% (hazard ratio 0.87; 95% CI 0.53-1.45). New permanent neurologic deficits occurred in 10.7% vs. 7.2% (aOR 1.55; 95% CI 0.68-3.49). Conclusions: Women presented older and more often hemodynamically unstable. After risk adjustment, early mortality, late survival and new permanent neurologic deficits did not differ significantly between sexes. Early mortality was associated with age, malperfusion and hemodynamic instability, but not with female sex.",
-              "englishSummary": "Background/Objectives: Sex-specific differences are recognized in cardiovascular medicine but remain poorly defined in acute aortic syndromes. We examined the association of sex with early and late outcomes after surgery for acute type A aortic dissection, considering presentation, dissection morphology and operative management. Methods: We retrospectively analyzed 357 consecutive patients (34.2% female) treated between January 2017 and December 2025.",
-              "journal": "Journal of clinical medicine",
-              "journalIssns": [
-                "2077-0383"
-              ],
-              "publicationDate": "2026-11-20",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Gottsberger J",
-                "Huber F",
-                "Szalkiewicz P",
-                "Schachner B",
-                "Zierer AF"
-              ],
-              "affiliations": [
-                "Department for Cardiothoracic and Vascular Surgery, Johannes Kepler University Linz, Kepler University Hospital GmbH, 4020 Linz, Austria."
-              ],
-              "doi": "10.3390/jcm15229096",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43091127/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Aortic Disease"
-              ],
-              "studyTypeTags": [],
-              "relevance": "high",
-              "score": 7,
-              "scoreReasons": [
-                "+3 title vascular surgery topic: aortic dissection",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: surgery"
-              ],
-              "isChinaResearch": false,
-              "summaryZh": "这篇文献聚焦急性A型主动脉夹层。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jcr-2077-0383",
-                "impactFactor": {
-                  "value": 3.3,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 170,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 170,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": null
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 30,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43048814",
-              "title": "Longitudinal Trends of Intact and Ruptured Abdominal Aortic Aneurysm Repairs in the United States: A Cross-Sectional Study.",
-              "abstract": "BACKGROUND: The COVID-19 pandemic disrupted access to elective procedures and routine care. Given the risk of abdominal aortic aneurysm (AAA) rupture, understanding repair trends is important to assess the impact of the pandemic on vascular outcomes.\n\nMETHODS: This repeated cross-sectional analysis used the TriNetX network, a multicenter US electronic health records database. We included 423 874 patients diagnosed with AAA from 2016 to 2024. Patients were categorized by clinical presentation-intact AAA and ruptured AAA-and stratified by surgical approach: endovascular aneurysm repair or open aneurysm repair. Annual trends in AAA repair rates were assessed using joinpoint regression to calculate annual percentage change.\n\nRESULTS: Among 19 330 AAA repairs, 3791 (19.6%) were open aneurysm repair, and 15 539 (80.4%) were endovascular aneurysm repair. From 2018 to 2024, 1623 repairs (9.9%) were for ruptured AAA and 14 835 (90.1%) were for intact AAA. The rate of intact AAA repairs initially remained stable from 2018 to 2022 but significantly decreased after the pandemic from 2022 to 2024 (annual percentage change, -2.87% [95% CI, -10.95 to -1.00]). In contrast, ruptured AAA repairs rates shifted sharply during the pandemic, with an established prepandemic decline in ruptured repairs from 2018 to 2020 (annual percentage change, -11.48%) reversed, with an increase from 2020 to 2022 (annual percentage change +12.01%), before declining from 2022 to 2024 (annual percentage change, -11.00%).\n\nCONCLUSIONS: In this retrospective cross-sectional study, repairs for intact AAA declined, while repairs for ruptured AAA increased during the pandemic period. These trends suggest that potential delays in routine surveillance and elective surgery during the pandemic may have increased acute presentations.",
-              "englishSummary": "BACKGROUND: The COVID-19 pandemic disrupted access to elective procedures and routine care. Given the risk of abdominal aortic aneurysm (AAA) rupture, understanding repair trends is important to assess the impact of the pandemic on vascular outcomes. METHODS: This repeated cross-sectional analysis used the TriNetX network, a multicenter US electronic health records database.",
-              "journal": "Journal of the American Heart Association",
-              "journalIssns": [
-                "2047-9980"
-              ],
-              "publicationDate": "2026-11-18",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Luu IY",
-                "Hong AT",
-                "Lin F",
-                "Han SM",
-                "Pyun AJ",
-                "Miranda E",
-                "Zenilman A",
-                "Tan TW"
-              ],
-              "affiliations": [
-                "Division of Vascular Surgery and Endovascular Therapy, Department of Surgery, Keck School of Medicine University of Southern California Los Angeles CA USA.",
-                "University of South Florida Morsani College of Medicine Tampa FL USA.",
-                "Department of Surgery New York University Grossman School of Medicine New York NY USA."
-              ],
-              "doi": "10.1161/JAHA.125.045275",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43048814/",
-              "publicationTypes": [
-                "Journal Article",
-                "Multicenter Study",
-                "Observational Study"
-              ],
-              "topicTags": [
-                "Aortic Disease",
-                "Endovascular",
-                "Imaging / Diagnosis"
-              ],
-              "studyTypeTags": [],
-              "relevance": "high",
-              "score": 7,
-              "scoreReasons": [
-                "+3 title vascular surgery topic: aortic aneurysm",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: surgery"
-              ],
-              "isChinaResearch": false,
-              "summaryZh": "这篇文献聚焦腹主动脉瘤。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jaha",
-                "impactFactor": {
-                  "value": 6,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 62,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=62",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 62,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=62",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": {
-                  "zone": 1,
-                  "year": 2025,
-                  "scope": "major",
-                  "verified": true,
-                  "sourceId": "cardio-2025",
-                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/10061332-1719-4850-8894-ec27d6e3f531.pdf",
-                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·心血管系统（JIF 2024 / 中科院大类2025）"
                 }
               },
               "digestGroup": "vascular",
@@ -2661,84 +2964,6 @@
               "digestRank": 32,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43091716",
-              "title": "Genetic Association Analysis of Known Thoracic Aortic Aneurysm and Dissection Susceptibility Genes in a Han-Taiwanese Population.",
-              "abstract": "Thoracic aortic aneurysm and dissection (TAAD) is a fatal disease and has genetic heritability. Identifying associated loci of heritable thoracic aortic disease is therefore crucial for early screening and preventive surgery. We conducted a two-step single-center-based genome-wide association study to evaluate the genetic association of TAAD in Han-Taiwanese population. 91 patients with TAAD and 910 gender-matched controls were identified. In the first step, WDR36 and PPP4R1, which have not previously been reported to be associated with TAAD in human studies, exceeded the genome-wide significance threshold. In the second step, we focused our analysis on the previously reported TAAD-related genes to assess their associated risks in our population. Three genes with seven different single nucleotide polymorphism (SNP)s were found to be significant, including COL5A2, PRKG1 and SMAD4. Among these seven SNPs, the minor allele frequency of rs994493314, rs1195959339, rs375518580, rs1054669161 and rs1006794099 were lower than 1% in Han-Taiwanese population but extremely rare in the general population, supporting the potential differences in allele frequencies across populations. The result of this study provides additional insights into the genetic associations of TAAD in the Han-Taiwanese population and helps address the existing knowledge gap.",
-              "englishSummary": "Thoracic aortic aneurysm and dissection (TAAD) is a fatal disease and has genetic heritability. Identifying associated loci of heritable thoracic aortic disease is therefore crucial for early screening and preventive surgery. We conducted a two-step single-center-based genome-wide association study to evaluate the genetic association of TAAD in Han-Taiwanese population.",
-              "journal": "International journal of molecular sciences",
-              "journalIssns": [
-                "1422-0067"
-              ],
-              "publicationDate": "2026-11-11",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Chu C",
-                "Liu TY",
-                "Yao JH",
-                "Lin YN",
-                "Tsai FJ",
-                "Chang SS"
-              ],
-              "affiliations": [
-                "Division of Cardiovascular Medicine, Department of Medicine, China Medical University Hospital, 2, Yu-Der Road, North District, Taichung 40447, Taiwan.",
-                "Million-Person Precision Medicine Initiative, Department of Medical Research, China Medical University Hospital, 2, Yu-Der Road, North District, Taichung 40447, Taiwan.",
-                "School of Medicine, China Medical University, 2, Yu-Der Road, North District, Taichung 40447, Taiwan."
-              ],
-              "doi": "10.3390/ijms272210086",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43091716/",
-              "publicationTypes": [
-                "Journal Article",
-                "Observational Study"
-              ],
-              "topicTags": [
-                "Aortic Disease",
-                "China Research"
-              ],
-              "studyTypeTags": [],
-              "relevance": "high",
-              "score": 9,
-              "scoreReasons": [
-                "+3 title vascular surgery topic: aortic aneurysm",
-                "+2 human study: human",
-                "+2 treatment or prognosis relevance: surgery",
-                "+2 China affiliation: China"
-              ],
-              "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jcr-1422-0067",
-                "impactFactor": {
-                  "value": 5.6,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 71,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 71,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": null
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 32,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             }
           ]
         }
@@ -2748,16 +2973,16 @@
       "id": "hydrogen-brain-iri",
       "title": "氢气治疗与脑缺血再灌注",
       "fileName": "topic-hydrogen-brain-iri.json",
-      "libraryCount": 571,
+      "libraryCount": 563,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-10T08:50:24.370Z",
+      "lastSuccessfulUpdate": "2026-12-11T10:14:55.604Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 24,
+            "recentPublications": 25,
             "directHighRelevance": 12,
-            "metricsPending": 7,
+            "metricsPending": 6,
             "eligible": 3
           },
           "articles": [
@@ -3336,10 +3561,10 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 136,
-            "directHighRelevance": 72,
-            "metricsPending": 39,
-            "eligible": 11
+            "recentPublications": 133,
+            "directHighRelevance": 69,
+            "metricsPending": 38,
+            "eligible": 9
           },
           "articles": [
             {
@@ -4165,169 +4390,6 @@
               "digestRank": 28,
               "digestIsReview": false,
               "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43041721",
-              "title": "Atomically dispersed nanoactivators drive innate mitochondrial biogenesis for active neuroprotection in ischemic stroke.",
-              "abstract": "Mitigating mitochondrial bioenergetic failure is a pivotal yet formidable neuroprotective goal in treating cerebral ischemia-reperfusion injury (CIRI). However, conventional pharmacological interventions remain largely confined to passive antioxidant defense, which temporarily scavenges reactive oxygen species (ROS) without restoring organelle function. Here, we report a bimetallic nanoactivator (RMV) designed to drive active mitochondrial revival for rescuing ischemic tissues. RMV comprises atomically dispersed ruthenium sites anchored within an oxygen-deficient manganese hydroxide matrix via synergistic Ru-O-Mn bridges. Benefiting from its intrinsic mitochondriotropic properties, RMV effectively intercepts aberrant electron leakage and breaks the self-amplifying cycle of ROS-induced ROS release through cascade multi-enzyme mimetic activities. Importantly, transcriptomic profiling and ultrastructural analysis reveal that RMV transcends passive antioxidant defense by functioning as a bioactive switch. It revives the suppressed SIRT1-PGC1α-TFAM signaling axis, fundamentally driving mitochondrial biogenesis and the reconstruction of functionally intact respiratory chains. In a murine stroke model, RMV treatment induces a 1.52-fold expansion of the neuronal mitochondrial biomass under ischemic stress, thereby suppressing neuronal apoptosis, reducing infarct volumes, and favorably reshaping an M2-polarized neuroimmune microenvironment. These integrated effects yield robust and sustained neurofunctional recovery. Our study shifts the neuroprotective paradigm from reactive damage control to active mitochondrial biogenesis, offering an atomically engineered strategy for ischemic stroke management.",
-              "englishSummary": "Mitigating mitochondrial bioenergetic failure is a pivotal yet formidable neuroprotective goal in treating cerebral ischemia-reperfusion injury (CIRI). However, conventional pharmacological interventions remain largely confined to passive antioxidant defense, which temporarily scavenges reactive oxygen species (ROS) without restoring organelle function. Here, we report a bimetallic nanoactivator (RMV) designed to drive active mitochondrial revival for rescuing ischemic tissues.",
-              "journal": "Bioactive materials",
-              "journalIssns": [
-                "2452-199X"
-              ],
-              "publicationDate": "2026-11-11",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Liu M",
-                "Lin M",
-                "Chen M",
-                "Huang Q",
-                "Xia C",
-                "Chen L",
-                "Chen Y",
-                "Zhang J"
-              ],
-              "affiliations": [
-                "Department of Radiology, Huadong Hospital, Shanghai Key Laboratory of Clinical Geriatric Medicine, Shanghai Institute of Geriatrics and Gerontology, State Key Laboratory of Brain Function and Disorders, Fudan University, Shanghai, 200040, China.",
-                "Shanghai Institute of Infectious Disease and Biosecurity, Department of Radiology, Huadong Hospital, Fudan University, Shanghai, 200040, China.",
-                "Materdicine Lab, School of Life Sciences, Shanghai University, Shanghai, 200444, China."
-              ],
-              "doi": "10.1016/j.bioactmat.2026.10.037",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43041721/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Brain Ischemia / Reperfusion",
-                "China Research"
-              ],
-              "studyTypeTags": [],
-              "relevance": "high",
-              "score": 5,
-              "scoreReasons": [
-                "+2 专题匹配: Brain Ischemia / Reperfusion",
-                "+3 标题命中专题词"
-              ],
-              "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。",
-              "source": "PubMed",
-              "researchDirection": "hydrogen-brain-iri",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "bioactive",
-                "impactFactor": {
-                  "value": 23.6,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 5,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=5",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 5,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=5",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": {
-                  "zone": 1,
-                  "year": 2025,
-                  "scope": "major",
-                  "verified": true,
-                  "sourceId": "bioeng-2025",
-                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/e9ce98bd-4e4b-42fd-83cb-a1af10a57d84.pdf",
-                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·生物医学工程（JIF 2024 / 中科院大类2025）"
-                }
-              },
-              "digestGroup": "hydrogen-brain-iri",
-              "digestKind": "研究论文",
-              "digestRank": 28,
-              "digestIsReview": false,
-              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43095123",
-              "title": "Puerarin alleviates cerebral ischemia/reperfusion injury-induced oxidative stress via the Neurl1/JAG1/Notch1 signaling pathway.",
-              "abstract": "BACKGROUND: Cerebral ischemia/reperfusion injury (CIRI) remains a major challenge in stroke therapy, with limited effective neuroprotective interventions. Puerarin (Pue), a major bioactive isoflavone from Pueraria lobata, exhibits promising neuroprotective effects, yet its precise molecular targets and mechanisms remain unclear.\n\nPURPOSE: To elucidate the molecular mechanisms of Pue's neuroprotection against CIRI, including its direct protein target and downstream signaling pathways.\n\nMETHODS: Both in vivo and in vitro models were employed, including transient middle cerebral artery occlusion (tMCAO) in rats and oxygen-glucose deprivation/reperfusion (OGD/R) in HT22 cells. Neuroprotective effects were assessed by infarct volume, neurological scores, histopathology, oxidative stress markers (SOD, GSH, MDA), reactive oxygen species (ROS) levels, and mitochondrial membrane potential (MMP). An integrated transcriptomic-computational screening, molecular docking, and molecular dynamics (MD) simulations were used to identify Neuralized E3 ubiquitin protein ligase 1 (Neurl1) as a potential molecular target of Pue. Functional validation of candidate genes was conducted via genetic knockdown and pharmacological modulation (JAG1 peptide, DAPT).\n\nRESULTS: Pue dose-dependently reduced cerebral infarct volume, attenuated neurological deficits and histopathological damage, and alleviated oxidative stress in tMCAO rats. In OGD/R HT22 cells, Pue suppressed cytosolic and mitochondrial ROS accumulation and preserved mitochondrial membrane potential (MMP). Neuralized E3 ubiquitin protein ligase 1 (Neurl1) was identified as a molecular target of Pue. Mechanistically, Pue restored CIRI-induced suppression of Neurl1 protein expression in both tMCAO rats and OGD/R HT22 cells, accompanied by downregulation of Jagged1 (JAG1) and inhibition of Notch1 signaling. Neurl1 knockdown partially counteracted protective effects of Pue against oxidative stress and mitochondrial dysfunction. In vivo, co-administration of a Notch1 activator (JAG1 peptide) partially reversed the neuroprotective effects of Pue, whereas Notch1 inhibition with DAPT showed neuroprotective effects comparable to those of Pue.\n\nCONCLUSION: Pue exerts neuroprotective effects against CIRI by restoring Neurl1 expression, which is associated with modulation of the JAG1/Notch1 signaling pathway and attenuation of oxidative stress. These findings identify the Neurl1/JAG1/Notch1 axis as a potential therapeutic target for CIRI.",
-              "englishSummary": "BACKGROUND: Cerebral ischemia/reperfusion injury (CIRI) remains a major challenge in stroke therapy, with limited effective neuroprotective interventions. Puerarin (Pue), a major bioactive isoflavone from Pueraria lobata, exhibits promising neuroprotective effects, yet its precise molecular targets and mechanisms remain unclear. PURPOSE: To elucidate the molecular mechanisms of Pue's neuroprotection against CIRI, including its direct protein target and downstream signaling pathways.",
-              "journal": "Frontiers in pharmacology",
-              "journalIssns": [
-                "1663-9812"
-              ],
-              "publicationDate": "2026-11-11",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Xu G",
-                "Zhang J",
-                "Kong H",
-                "Li C",
-                "Zhang J"
-              ],
-              "affiliations": [
-                "School of Basic Medical Sciences, Zhejiang Chinese Medical University, Hangzhou, China.",
-                "The Fifth Clinical College of Medicine, Zhejiang Chinese Medical University, Hangzhou, China.",
-                "School of Life Sciences, Zhejiang Chinese Medical University, Hangzhou, China."
-              ],
-              "doi": "10.3389/fphar.2026.1888975",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43095123/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Brain Ischemia / Reperfusion",
-                "China Research"
-              ],
-              "studyTypeTags": [
-                "Basic Research"
-              ],
-              "relevance": "high",
-              "score": 5,
-              "scoreReasons": [
-                "+2 专题匹配: Brain Ischemia / Reperfusion",
-                "+3 标题命中专题词"
-              ],
-              "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦脑缺血再灌注损伤。主要内容涉及相关细胞信号机制。",
-              "source": "PubMed",
-              "researchDirection": "hydrogen-brain-iri",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jcr-1663-9812",
-                "impactFactor": {
-                  "value": 5.4,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 75,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 75,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": null
-              },
-              "digestGroup": "hydrogen-brain-iri",
-              "digestKind": "研究论文",
-              "digestRank": 28,
-              "digestIsReview": false,
-              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             }
           ],
           "chinaArticles": [
@@ -5066,63 +5128,137 @@
               "digestRank": 28,
               "digestIsReview": false,
               "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "vascular-flow-vibration",
+      "title": "血流震颤与血管功能检测",
+      "fileName": "topic-vascular-flow-vibration.json",
+      "libraryCount": 75,
+      "sourceStatus": "success",
+      "lastSuccessfulUpdate": "2026-12-11T10:14:55.604Z",
+      "periods": {
+        "7": {
+          "days": 7,
+          "stats": {
+            "recentPublications": 1,
+            "directHighRelevance": 0,
+            "metricsPending": 0,
+            "eligible": 0
+          },
+          "articles": [],
+          "chinaArticles": []
+        },
+        "30": {
+          "days": 30,
+          "stats": {
+            "recentPublications": 9,
+            "directHighRelevance": 1,
+            "metricsPending": 1,
+            "eligible": 0
+          },
+          "articles": [],
+          "chinaArticles": []
+        }
+      }
+    },
+    {
+      "id": "biodegradable-stents",
+      "title": "可降解支架",
+      "fileName": "topic-biodegradable-stents.json",
+      "libraryCount": 60,
+      "sourceStatus": "success",
+      "lastSuccessfulUpdate": "2026-12-11T10:14:55.604Z",
+      "periods": {
+        "7": {
+          "days": 7,
+          "stats": {
+            "recentPublications": 1,
+            "directHighRelevance": 0,
+            "metricsPending": 0,
+            "eligible": 0
+          },
+          "articles": [],
+          "chinaArticles": []
+        },
+        "30": {
+          "days": 30,
+          "stats": {
+            "recentPublications": 12,
+            "directHighRelevance": 9,
+            "metricsPending": 5,
+            "eligible": 1
+          },
+          "articles": [
             {
-              "pmid": "43041721",
-              "title": "Atomically dispersed nanoactivators drive innate mitochondrial biogenesis for active neuroprotection in ischemic stroke.",
-              "abstract": "Mitigating mitochondrial bioenergetic failure is a pivotal yet formidable neuroprotective goal in treating cerebral ischemia-reperfusion injury (CIRI). However, conventional pharmacological interventions remain largely confined to passive antioxidant defense, which temporarily scavenges reactive oxygen species (ROS) without restoring organelle function. Here, we report a bimetallic nanoactivator (RMV) designed to drive active mitochondrial revival for rescuing ischemic tissues. RMV comprises atomically dispersed ruthenium sites anchored within an oxygen-deficient manganese hydroxide matrix via synergistic Ru-O-Mn bridges. Benefiting from its intrinsic mitochondriotropic properties, RMV effectively intercepts aberrant electron leakage and breaks the self-amplifying cycle of ROS-induced ROS release through cascade multi-enzyme mimetic activities. Importantly, transcriptomic profiling and ultrastructural analysis reveal that RMV transcends passive antioxidant defense by functioning as a bioactive switch. It revives the suppressed SIRT1-PGC1α-TFAM signaling axis, fundamentally driving mitochondrial biogenesis and the reconstruction of functionally intact respiratory chains. In a murine stroke model, RMV treatment induces a 1.52-fold expansion of the neuronal mitochondrial biomass under ischemic stress, thereby suppressing neuronal apoptosis, reducing infarct volumes, and favorably reshaping an M2-polarized neuroimmune microenvironment. These integrated effects yield robust and sustained neurofunctional recovery. Our study shifts the neuroprotective paradigm from reactive damage control to active mitochondrial biogenesis, offering an atomically engineered strategy for ischemic stroke management.",
-              "englishSummary": "Mitigating mitochondrial bioenergetic failure is a pivotal yet formidable neuroprotective goal in treating cerebral ischemia-reperfusion injury (CIRI). However, conventional pharmacological interventions remain largely confined to passive antioxidant defense, which temporarily scavenges reactive oxygen species (ROS) without restoring organelle function. Here, we report a bimetallic nanoactivator (RMV) designed to drive active mitochondrial revival for rescuing ischemic tissues.",
-              "journal": "Bioactive materials",
+              "pmid": "43166139",
+              "title": "Functionalizing bioresorbable vascular scaffolds with shear-stress-primed MSC exosomes accelerates re-endothelialization and prevents restenosis.",
+              "abstract": "Neointimal hyperplasia (NIH) and in-stent restenosis (ISR) are major complications after stenting, driven by endothelial denudation and vascular smooth muscle cell (VSMC) phenotypic switching. Mesenchymal stem cell-derived exosomes (MSC-exo) show promise for vascular repair; but their therapeutic cargo is limited by the parent cell state. Enhancing exosome bioactivity is thus critical. We applied physiological shear stress (4.8-11.1 dyn cm-2) to reprogram MSCs into endothelial progenitor-like cells (eMSCs). Exosomes from these shear-stress-primed cells (eMSC-exo) were subsequently immobilized onto bioresorbable vascular scaffolds, yielding eMSC-exosome-eluting scaffolds (eMES). Notably, eMSC-exo retain MSC advantages (low immunogenicity, excellent biosafety) and gain endothelial progenitor functions that promote endothelialization and vascular regeneration. in vitro, compared with MSC-exo, eMSC-exo significantly accelerated endothelial cell migration, suppressed VSMCs migration, and inhibited both endothelial-to-mesenchymal transition (EndMT) and the synthetic phenotypic switching of VSMCs. The eMES achieved sustained exosome release and exhibited excellent hemocompatibility. In a rat model of abdominal aortic implantation, eMES reduced neointimal area at 3 months, accelerated re-endothelialization, maintained a contractile VSMC phenotype, enhanced elastic fiber content, and suppressed local and systemic inflammation. Collectively, these findings provide preclinical proof-of-concept that shear-stress-primed exosome-functionalized scaffolds promote vascular repair and attenuate neointimal hyperplasia in a healthy rat abdominal aortic implantation model.",
+              "englishSummary": "Neointimal hyperplasia (NIH) and in-stent restenosis (ISR) are major complications after stenting, driven by endothelial denudation and vascular smooth muscle cell (VSMC) phenotypic switching. Mesenchymal stem cell-derived exosomes (MSC-exo) show promise for vascular repair; but their therapeutic cargo is limited by the parent cell state. Enhancing exosome bioactivity is thus critical.",
+              "journal": "Biomaterials",
               "journalIssns": [
-                "2452-199X"
+                "1878-5905",
+                "0142-9612"
               ],
-              "publicationDate": "2026-11-11",
+              "publicationDate": "2026-12-04",
               "publicationDatePrecision": "day",
               "authors": [
-                "Liu M",
-                "Lin M",
-                "Chen M",
-                "Huang Q",
-                "Xia C",
-                "Chen L",
-                "Chen Y",
-                "Zhang J"
+                "Yang M",
+                "Yang Y",
+                "Shu C",
+                "Zou H",
+                "Wang Y",
+                "Shi W",
+                "Huang J",
+                "Li X",
+                "Xiao J",
+                "Liu Q",
+                "Wang G",
+                "Wang Y",
+                "Yin T"
               ],
               "affiliations": [
-                "Department of Radiology, Huadong Hospital, Shanghai Key Laboratory of Clinical Geriatric Medicine, Shanghai Institute of Geriatrics and Gerontology, State Key Laboratory of Brain Function and Disorders, Fudan University, Shanghai, 200040, China.",
-                "Shanghai Institute of Infectious Disease and Biosecurity, Department of Radiology, Huadong Hospital, Fudan University, Shanghai, 200040, China.",
-                "Materdicine Lab, School of Life Sciences, Shanghai University, Shanghai, 200444, China."
+                "Key Laboratory of Biorheological Science and Technology, Ministry of Education, College of Bioengineering, Chongqing University, Chongqing, 400044, China.",
+                "Department of Cardiovascular Medicine, Chongqing Emergency Medical Center, Chongqing University Central Hospital, Chongqing, China.",
+                "Beijing Advanced Medical Technologies Inc., Beijing, 102609, China.",
+                "School of Medicine, Chongqing University, Chongqing, 400033, China. Electronic address: yazhou_wang@cqu.edu.cn.",
+                "Key Laboratory of Biorheological Science and Technology, Ministry of Education, College of Bioengineering, Chongqing University, Chongqing, 400044, China. Electronic address: tieying_yin@cqu.edu.cn."
               ],
-              "doi": "10.1016/j.bioactmat.2026.10.037",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43041721/",
+              "doi": "10.1016/j.biomaterials.2026.124820",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166139/",
               "publicationTypes": [
                 "Journal Article"
               ],
               "topicTags": [
-                "Brain Ischemia / Reperfusion",
+                "Bioresorbable Stent / Scaffold",
                 "China Research"
               ],
-              "studyTypeTags": [],
+              "studyTypeTags": [
+                "Basic Research"
+              ],
               "relevance": "high",
               "score": 5,
               "scoreReasons": [
-                "+2 专题匹配: Brain Ischemia / Reperfusion",
+                "+2 专题匹配: Bioresorbable Stent / Scaffold",
                 "+3 标题命中专题词"
               ],
               "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。",
+              "summaryZh": "这篇文献聚焦可降解/可吸收支架。主要内容涉及外泌体干预、血管通畅性、狭窄或闭塞。",
               "source": "PubMed",
-              "researchDirection": "hydrogen-brain-iri",
+              "researchDirection": "biodegradable-stents",
               "summaryBasis": "title-and-objective-rules",
               "journalMetrics": {
-                "journalId": "bioactive",
+                "journalId": "biomaterials",
                 "impactFactor": {
-                  "value": 23.6,
+                  "value": 13.6,
                   "year": 2025,
                   "releaseYear": 2026,
                   "sourceId": "jcr-release-2026",
-                  "page": 5,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=5",
+                  "page": 13,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=13",
                   "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
                 },
                 "jcr": {
@@ -5130,11 +5266,11 @@
                   "year": 2025,
                   "releaseYear": 2026,
                   "sourceId": "jcr-release-2026",
-                  "page": 5,
+                  "page": 13,
                   "verified": true,
                   "scope": "source-listed",
                   "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=5",
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=13",
                   "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
                 },
                 "cas": {
@@ -5147,42 +5283,55 @@
                   "sourceLabel": "豫北医学院图书馆·2025投稿资讯·生物医学工程（JIF 2024 / 中科院大类2025）"
                 }
               },
-              "digestGroup": "hydrogen-brain-iri",
+              "digestGroup": "biodegradable-stents",
               "digestKind": "研究论文",
               "digestRank": 28,
               "digestIsReview": false,
-              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
+              "selectionReason": "直接涉及可降解支架及其材料、性能或应用证据。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            }
+          ],
+          "chinaArticles": [
             {
-              "pmid": "43095123",
-              "title": "Puerarin alleviates cerebral ischemia/reperfusion injury-induced oxidative stress via the Neurl1/JAG1/Notch1 signaling pathway.",
-              "abstract": "BACKGROUND: Cerebral ischemia/reperfusion injury (CIRI) remains a major challenge in stroke therapy, with limited effective neuroprotective interventions. Puerarin (Pue), a major bioactive isoflavone from Pueraria lobata, exhibits promising neuroprotective effects, yet its precise molecular targets and mechanisms remain unclear.\n\nPURPOSE: To elucidate the molecular mechanisms of Pue's neuroprotection against CIRI, including its direct protein target and downstream signaling pathways.\n\nMETHODS: Both in vivo and in vitro models were employed, including transient middle cerebral artery occlusion (tMCAO) in rats and oxygen-glucose deprivation/reperfusion (OGD/R) in HT22 cells. Neuroprotective effects were assessed by infarct volume, neurological scores, histopathology, oxidative stress markers (SOD, GSH, MDA), reactive oxygen species (ROS) levels, and mitochondrial membrane potential (MMP). An integrated transcriptomic-computational screening, molecular docking, and molecular dynamics (MD) simulations were used to identify Neuralized E3 ubiquitin protein ligase 1 (Neurl1) as a potential molecular target of Pue. Functional validation of candidate genes was conducted via genetic knockdown and pharmacological modulation (JAG1 peptide, DAPT).\n\nRESULTS: Pue dose-dependently reduced cerebral infarct volume, attenuated neurological deficits and histopathological damage, and alleviated oxidative stress in tMCAO rats. In OGD/R HT22 cells, Pue suppressed cytosolic and mitochondrial ROS accumulation and preserved mitochondrial membrane potential (MMP). Neuralized E3 ubiquitin protein ligase 1 (Neurl1) was identified as a molecular target of Pue. Mechanistically, Pue restored CIRI-induced suppression of Neurl1 protein expression in both tMCAO rats and OGD/R HT22 cells, accompanied by downregulation of Jagged1 (JAG1) and inhibition of Notch1 signaling. Neurl1 knockdown partially counteracted protective effects of Pue against oxidative stress and mitochondrial dysfunction. In vivo, co-administration of a Notch1 activator (JAG1 peptide) partially reversed the neuroprotective effects of Pue, whereas Notch1 inhibition with DAPT showed neuroprotective effects comparable to those of Pue.\n\nCONCLUSION: Pue exerts neuroprotective effects against CIRI by restoring Neurl1 expression, which is associated with modulation of the JAG1/Notch1 signaling pathway and attenuation of oxidative stress. These findings identify the Neurl1/JAG1/Notch1 axis as a potential therapeutic target for CIRI.",
-              "englishSummary": "BACKGROUND: Cerebral ischemia/reperfusion injury (CIRI) remains a major challenge in stroke therapy, with limited effective neuroprotective interventions. Puerarin (Pue), a major bioactive isoflavone from Pueraria lobata, exhibits promising neuroprotective effects, yet its precise molecular targets and mechanisms remain unclear. PURPOSE: To elucidate the molecular mechanisms of Pue's neuroprotection against CIRI, including its direct protein target and downstream signaling pathways.",
-              "journal": "Frontiers in pharmacology",
+              "pmid": "43166139",
+              "title": "Functionalizing bioresorbable vascular scaffolds with shear-stress-primed MSC exosomes accelerates re-endothelialization and prevents restenosis.",
+              "abstract": "Neointimal hyperplasia (NIH) and in-stent restenosis (ISR) are major complications after stenting, driven by endothelial denudation and vascular smooth muscle cell (VSMC) phenotypic switching. Mesenchymal stem cell-derived exosomes (MSC-exo) show promise for vascular repair; but their therapeutic cargo is limited by the parent cell state. Enhancing exosome bioactivity is thus critical. We applied physiological shear stress (4.8-11.1 dyn cm-2) to reprogram MSCs into endothelial progenitor-like cells (eMSCs). Exosomes from these shear-stress-primed cells (eMSC-exo) were subsequently immobilized onto bioresorbable vascular scaffolds, yielding eMSC-exosome-eluting scaffolds (eMES). Notably, eMSC-exo retain MSC advantages (low immunogenicity, excellent biosafety) and gain endothelial progenitor functions that promote endothelialization and vascular regeneration. in vitro, compared with MSC-exo, eMSC-exo significantly accelerated endothelial cell migration, suppressed VSMCs migration, and inhibited both endothelial-to-mesenchymal transition (EndMT) and the synthetic phenotypic switching of VSMCs. The eMES achieved sustained exosome release and exhibited excellent hemocompatibility. In a rat model of abdominal aortic implantation, eMES reduced neointimal area at 3 months, accelerated re-endothelialization, maintained a contractile VSMC phenotype, enhanced elastic fiber content, and suppressed local and systemic inflammation. Collectively, these findings provide preclinical proof-of-concept that shear-stress-primed exosome-functionalized scaffolds promote vascular repair and attenuate neointimal hyperplasia in a healthy rat abdominal aortic implantation model.",
+              "englishSummary": "Neointimal hyperplasia (NIH) and in-stent restenosis (ISR) are major complications after stenting, driven by endothelial denudation and vascular smooth muscle cell (VSMC) phenotypic switching. Mesenchymal stem cell-derived exosomes (MSC-exo) show promise for vascular repair; but their therapeutic cargo is limited by the parent cell state. Enhancing exosome bioactivity is thus critical.",
+              "journal": "Biomaterials",
               "journalIssns": [
-                "1663-9812"
+                "1878-5905",
+                "0142-9612"
               ],
-              "publicationDate": "2026-11-11",
+              "publicationDate": "2026-12-04",
               "publicationDatePrecision": "day",
               "authors": [
-                "Xu G",
-                "Zhang J",
-                "Kong H",
-                "Li C",
-                "Zhang J"
+                "Yang M",
+                "Yang Y",
+                "Shu C",
+                "Zou H",
+                "Wang Y",
+                "Shi W",
+                "Huang J",
+                "Li X",
+                "Xiao J",
+                "Liu Q",
+                "Wang G",
+                "Wang Y",
+                "Yin T"
               ],
               "affiliations": [
-                "School of Basic Medical Sciences, Zhejiang Chinese Medical University, Hangzhou, China.",
-                "The Fifth Clinical College of Medicine, Zhejiang Chinese Medical University, Hangzhou, China.",
-                "School of Life Sciences, Zhejiang Chinese Medical University, Hangzhou, China."
+                "Key Laboratory of Biorheological Science and Technology, Ministry of Education, College of Bioengineering, Chongqing University, Chongqing, 400044, China.",
+                "Department of Cardiovascular Medicine, Chongqing Emergency Medical Center, Chongqing University Central Hospital, Chongqing, China.",
+                "Beijing Advanced Medical Technologies Inc., Beijing, 102609, China.",
+                "School of Medicine, Chongqing University, Chongqing, 400033, China. Electronic address: yazhou_wang@cqu.edu.cn.",
+                "Key Laboratory of Biorheological Science and Technology, Ministry of Education, College of Bioengineering, Chongqing University, Chongqing, 400044, China. Electronic address: tieying_yin@cqu.edu.cn."
               ],
-              "doi": "10.3389/fphar.2026.1888975",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43095123/",
+              "doi": "10.1016/j.biomaterials.2026.124820",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166139/",
               "publicationTypes": [
                 "Journal Article"
               ],
               "topicTags": [
-                "Brain Ischemia / Reperfusion",
+                "Bioresorbable Stent / Scaffold",
                 "China Research"
               ],
               "studyTypeTags": [
@@ -5191,23 +5340,23 @@
               "relevance": "high",
               "score": 5,
               "scoreReasons": [
-                "+2 专题匹配: Brain Ischemia / Reperfusion",
+                "+2 专题匹配: Bioresorbable Stent / Scaffold",
                 "+3 标题命中专题词"
               ],
               "isChinaResearch": true,
-              "summaryZh": "这篇文献聚焦脑缺血再灌注损伤。主要内容涉及相关细胞信号机制。",
+              "summaryZh": "这篇文献聚焦可降解/可吸收支架。主要内容涉及外泌体干预、血管通畅性、狭窄或闭塞。",
               "source": "PubMed",
-              "researchDirection": "hydrogen-brain-iri",
+              "researchDirection": "biodegradable-stents",
               "summaryBasis": "title-and-objective-rules",
               "journalMetrics": {
-                "journalId": "jcr-1663-9812",
+                "journalId": "biomaterials",
                 "impactFactor": {
-                  "value": 5.4,
+                  "value": 13.6,
                   "year": 2025,
                   "releaseYear": 2026,
                   "sourceId": "jcr-release-2026",
-                  "page": 75,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
+                  "page": 13,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=13",
                   "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
                 },
                 "jcr": {
@@ -5215,86 +5364,30 @@
                   "year": 2025,
                   "releaseYear": 2026,
                   "sourceId": "jcr-release-2026",
-                  "page": 75,
+                  "page": 13,
                   "verified": true,
                   "scope": "source-listed",
                   "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=13",
                   "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
                 },
-                "cas": null
+                "cas": {
+                  "zone": 1,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "bioeng-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/e9ce98bd-4e4b-42fd-83cb-a1af10a57d84.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·生物医学工程（JIF 2024 / 中科院大类2025）"
+                }
               },
-              "digestGroup": "hydrogen-brain-iri",
+              "digestGroup": "biodegradable-stents",
               "digestKind": "研究论文",
               "digestRank": 28,
               "digestIsReview": false,
-              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+              "selectionReason": "直接涉及可降解支架及其材料、性能或应用证据。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             }
           ]
-        }
-      }
-    },
-    {
-      "id": "vascular-flow-vibration",
-      "title": "血流震颤与血管功能检测",
-      "fileName": "topic-vascular-flow-vibration.json",
-      "libraryCount": 73,
-      "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-10T08:50:24.370Z",
-      "periods": {
-        "7": {
-          "days": 7,
-          "stats": {
-            "recentPublications": 1,
-            "directHighRelevance": 0,
-            "metricsPending": 0,
-            "eligible": 0
-          },
-          "articles": [],
-          "chinaArticles": []
-        },
-        "30": {
-          "days": 30,
-          "stats": {
-            "recentPublications": 11,
-            "directHighRelevance": 2,
-            "metricsPending": 2,
-            "eligible": 0
-          },
-          "articles": [],
-          "chinaArticles": []
-        }
-      }
-    },
-    {
-      "id": "biodegradable-stents",
-      "title": "可降解支架",
-      "fileName": "topic-biodegradable-stents.json",
-      "libraryCount": 57,
-      "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-10T08:50:24.370Z",
-      "periods": {
-        "7": {
-          "days": 7,
-          "stats": {
-            "recentPublications": 1,
-            "directHighRelevance": 0,
-            "metricsPending": 0,
-            "eligible": 0
-          },
-          "articles": [],
-          "chinaArticles": []
-        },
-        "30": {
-          "days": 30,
-          "stats": {
-            "recentPublications": 11,
-            "directHighRelevance": 7,
-            "metricsPending": 5,
-            "eligible": 0
-          },
-          "articles": [],
-          "chinaArticles": []
         }
       }
     },
@@ -5302,9 +5395,9 @@
       "id": "neurovascular-bioelectric",
       "title": "神经与血管电信号互调",
       "fileName": "topic-neurovascular-bioelectric.json",
-      "libraryCount": 61,
+      "libraryCount": 60,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-10T08:50:24.370Z",
+      "lastSuccessfulUpdate": "2026-12-11T10:14:55.604Z",
       "periods": {
         "7": {
           "days": 7,
@@ -5431,6 +5524,102 @@
           "digestRank": 37,
           "digestIsReview": false,
           "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。RCT；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
+          "pmid": "43166843",
+          "title": "Volumetric Aortic Sac Surveillance Improves Prediction of Reintervention After Endovascular Aneurysm Repair.",
+          "abstract": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.\n\nMETHODS: Adults undergoing elective infrarenal EVAR between 2010 and 2020 within a large integrated healthcare system were identified using a prospectively maintained institutional registry. Patients with ruptured, mycotic, or inflammatory aneurysms were excluded. Maximal sac diameter and total sac volume were quantified from postoperative computed tomography angiography using PRAEVAAorta2 (Nurea) segmentation software. Repeated-measures Cox proportional hazards models assessed associations between serial sac measurements and reintervention-free survival after adjustment for demographic and clinical covariates. Model performance was compared using Akaike Information Criterion (AIC), which evaluates the relative fit of competing models while accounting for model complexity, with lower values indicating superior fit. Among patients with at least two postoperative CT scans, landmark analyses evaluated the association between sac enlargement (≥5% volume increase or ≥5 mm diameter increase from the first postoperative CT) and subsequent reintervention using Fine-Gray competing-risk regression with death treated as a competing event.\n\nRESULTS: Among 1,150 patients (16% female; median follow-up, 6.9 years), 261 (22.7%) underwent reintervention. Both sac diameter and sac volume were independently associated with reintervention-free survival; however, the volume-based model demonstrated substantially better fit than the diameter-based model (AIC 5178.7 vs 5240.5). Among 985 patients with longitudinal imaging follow-up, isolated volumetric enlargement occurred in 14.6% and was associated with a two-fold increased risk of subsequent reintervention in the 1-year landmark analysis (SHR 2.00, 95% CI 1.40-2.87; P<0.001). This association remained significant in the 2-year landmark sensitivity analysis (SHR 1.52, 95% CI 1.04-2.23; P=0.03). In contrast, isolated diameter enlargement was not significantly associated with reintervention at either landmark time point.\n\nCONCLUSIONS: Aortic sac volume more accurately identifies EVAR patients at risk for reintervention than diameter alone and is associated with elevated risk even in the absence of diameter growth. Incorporation of volumetric analysis into routine EVAR surveillance may improve risk stratification and facilitate earlier identification of patients requiring closer follow-up or secondary intervention.",
+          "englishSummary": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.",
+          "journal": "Journal of vascular surgery",
+          "journalIssns": [
+            "1097-6809",
+            "0741-5214"
+          ],
+          "publicationDate": "2026-12-10",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Ho VT",
+            "Hull MM",
+            "Lancaster E",
+            "Flanagan C",
+            "Harris JE",
+            "Prentice HA",
+            "Schermerhorn M",
+            "Chang RW"
+          ],
+          "affiliations": [
+            "Department of Vascular Surgery, The Permanente Medical Group, San Leandro, California, USA; Division of Research, Kaiser Permanente Northern California, Pleasanton, California, USA. Electronic address: Vy.T.Ho@kp.org.",
+            "Kaiser Permanente Quality Data Analytics and Reporting, Pasadena, California, USA.",
+            "Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, California, USA.",
+            "Department of Surgery, University of California San Francisco, San Francisco, California, USA.",
+            "Medical Device Surveillance & Assessment, Kaiser Permanente, San Diego, California, USA.",
+            "Department of Surgery, Division of Vascular and Endovascular Surgery, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA.",
+            "Division of Research, Kaiser Permanente Northern California, Pleasanton, California, USA; Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, California, USA."
+          ],
+          "doi": "10.1016/j.jvs.2026.11.046",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166843/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Aortic Disease",
+            "Endovascular",
+            "Vascular Graft / Stent / Device",
+            "Imaging / Diagnosis"
+          ],
+          "studyTypeTags": [
+            "Registry"
+          ],
+          "relevance": "high",
+          "score": 9,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: endovascular",
+            "+2 clinical evidence design: registry",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: intervention"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "主要内容涉及血管腔内修复、再次干预需求。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jvs",
+            "impactFactor": {
+              "value": 3.9,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 2,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "Registry（标题/方法线索）",
+          "digestRank": 36,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
           "pmid": "43160330",
@@ -5616,6 +5805,93 @@
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
+          "pmid": "43166842",
+          "title": "No reproducible age threshold for textbook outcomes after carotid endarterectomy vs. transcarotid artery revascularization.",
+          "abstract": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure.\n\nMETHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status. Prior ipsilateral revascularization was excluded. The registry-harmonized textbook outcome required freedom from in-hospital stroke or transient ischemic attack, myocardial infarction, cranial nerve injury persisting at discharge, severe reperfusion complications, and procedure-specific local complications, together with home discharge by postoperative day 1 and 30-day survival. Complete-outcome cohorts were restricted to center-year strata performing both procedures. Propensity-score overlap weighting and logistic regression with restricted cubic splines evaluated age-by-procedure interactions. Three hundred center-level bootstrap samples, refitting propensity-score and outcome models, assessed uncertainty and curve-intersection stability across ages 55-85 years.\n\nRESULTS: Among 70,657 eligible procedures, 53,482 entered the primary analysis, including 36,866 asymptomatic and 16,616 symptomatic patients. Carotid endarterectomy accounted for 25,429 and 11,543 procedures, respectively. Unadjusted textbook outcome achievement after endarterectomy vs. transcarotid revascularization was 75.1% vs. 74.5% among asymptomatic patients (P=.229) and 55.4% vs. 58.3% among symptomatic patients (P<.001). Failure of the early-discharge criterion occurred in 22.7% vs. 24.4% of asymptomatic patients and 41.7% vs. 39.4% of symptomatic patients. After weighting, absolute standardized differences were below .001 overall and below .10 within age bands. No statistically significant age-by-procedure interaction was detected in asymptomatic (P=.391) or symptomatic (P=.122) patients. Curve intersections were unstable when centers were resampled. Thirty-day vital status was unavailable for 22.9% of eligible procedures. Neither of two assumptions about mortality among patients with missing follow-up identified a single consistent age threshold; opposing extreme assumptions could reverse which procedure appeared more favorable.\n\nCONCLUSIONS: No reproducible age threshold favoring either procedure was identified for registry-harmonized textbook outcome achievement. Apparent curve intersections were unstable, and sensitivity signals depended on discharge definitions. These findings do not support a chronological age-only rule for selecting between carotid endarterectomy and transcarotid artery revascularization, but do not establish procedural equivalence. Residual confounding and incomplete 30-day ascertainment limit inference.",
+          "englishSummary": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure. METHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status.",
+          "journal": "Journal of vascular surgery",
+          "journalIssns": [
+            "1097-6809",
+            "0741-5214"
+          ],
+          "publicationDate": "2026-12-10",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Baghbani A",
+            "Hicks T",
+            "Keyhani K",
+            "Keyhani A",
+            "Martin GH",
+            "Saqib NU",
+            "Wang SK"
+          ],
+          "affiliations": [
+            "Department of Cardiothoracic and Vascular Surgery, McGovern Medical School at UTHealth Houston, Houston, TX, USA.",
+            "Department of Cardiothoracic and Vascular Surgery, McGovern Medical School at UTHealth Houston, Houston, TX, USA. Electronic address: Shihuan.K.Wang@uth.tmc.edu."
+          ],
+          "doi": "10.1016/j.jvs.2026.11.050",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166842/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Carotid Disease",
+            "Open Surgery"
+          ],
+          "studyTypeTags": [
+            "Registry"
+          ],
+          "relevance": "high",
+          "score": 6,
+          "scoreReasons": [
+            "+2 clinical evidence design: registry",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: outcome"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jvs",
+            "impactFactor": {
+              "value": 3.9,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 2,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "Registry（标题/方法线索）",
+          "digestRank": 33,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
           "pmid": "43152202",
           "title": "Long-Term Quality of Life in Patients With Postthrombotic Syndrome Following Endovascular Iliac Vein Stent Placement: A Multicenter Randomized Trial.",
           "abstract": "BACKGROUND: Postthrombotic syndrome (PTS) impairs many patients' quality of life (QOL) after deep vein thrombosis. In this prespecified analysis of the C-TRACT Trial (Chronic Venous Thrombosis: Relief With Adjunctive Catheter-Directed Therapy), the effects of endovascular therapy (EVT) on patient-reported QOL, symptoms, and safety outcomes through 24 months of follow-up were assessed.\n\nMETHODS: Patients with moderate or severe PTS and iliac vein obstruction were randomized 1:1 to receive EVT (iliac vein stent placement and enhanced antithrombotic therapy for 6 months) plus standard PTS care or No-EVT (standard PTS care alone) in 29 US centers. The first 197 patients randomized (July 2018-February 2024) self-reported their QOL at baseline and 6, 12, 18, and 24 months using the validated Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey questionnaire (venous disease-specific QOL) and the Medical Outcomes Study 36-Item Short Form Health Status Survey (generic QOL). Linear mixed model-derived mean scores on these scales were compared between the 2 groups, as were 24-month rates of bleeding, recurrent venous thromboembolism, and death.\n\nRESULTS: The mean±SD age of the patients analyzed was 55.1±13.3 years, and 88 of 196 (44.9%) were female. In the no-EVT group, 11 of 99 patients (11.1%) crossed over to receive EVT during follow-up; in the EVT group, 16 of 97 patients (16.5%) underwent reintervention after initial stenting. At 24 months, QOL scores were higher (better) in the EVT group than in the No-EVT group (Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey points: EVT, 63.5 [SE, 3.0] versus No-EVT, 53.0 [SE, 2.8]; adjusted difference, 10.5 [95% CI, 4.6-16.4]; P<0.001; Medical Outcomes Study 36-Item Short Form Health Status Survey Physical Component Summary points: EVT, 56.3 [SE, 1.8] versus No-EVT, 51.2 [SE, 1.7]; adjusted difference, 5.2 [95% CI, 1.5-8.9]; P=0.006). EVT also improved venous symptoms (24-month Venous Insufficiency Epidemiological and Economic Study Symptoms Subscale points: EVT, 61.4 [SE, 3.1] versus No-EVT, 54.1 [SE, 3.0]; adjusted difference, 7.3 [95% CI, 1.0-13.6]; P=0.02). Rates of symptomatic recurrent venous thromboembolism (EVT, 2/97 [2.1%]; No-EVT, 7/99 [7.1%]), any bleeding (EVT, 15/97 [15.5%]; No-EVT, 8/99 [8.1%]), major bleeding (EVT, 4/97 [4.1%]; No-EVT, 2/99 [2.0%]), and death (EVT, 2/97 [2.1%]; No-EVT, 3/99 [3.0%]) did not differ between groups.\n\nCONCLUSIONS: In patients with moderate or severe PTS and iliac vein obstruction, EVT led to improved venous disease-specific and generic physical QOL through 24 months without significantly increasing major safety events.\n\nREGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT03250247.",
@@ -5753,6 +6029,94 @@
           "digestGroup": "vascular",
           "digestKind": "研究论文",
           "digestRank": 32,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+        },
+        {
+          "pmid": "43166840",
+          "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
+          "abstract": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion.\n\nMETHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024. Clinical characteristics, endoleak types, additional endovascular interventions, reasons for treatment selection, and outcomes of open conversion were evaluated.\n\nRESULTS: Of 86 patients, 36 underwent open conversion and 50 were managed without open conversion. Patients who underwent open conversion were younger than those managed without open conversion (median age, 76 vs 86 years; P < .001). The median interval from initial EVAR to the first documented ≥10 mm sac enlargement was 4.9 years. Additional endovascular reintervention was performed in 47 patients. Among 44 Type II endoleak embolization procedures, 34 (77%) were technically successful, but Type II endoleak was subsequently detected after 19 of these successful procedures (56%). Among 10 patients with a preoperative diagnosis of suspected Type V endoleak who underwent open conversion, previously undetected endoleaks were identified intraoperatively in seven, including Type IIIb in five. No in-hospital deaths or major postoperative complications (Clavien-Dindo grades III-V) occurred after open conversion, although nine patients (25%) developed KDIGO Stage 1 acute kidney injury. Eight deaths from confirmed aneurysm rupture and four unexplained sudden deaths occurred among patients managed without open conversion.\n\nCONCLUSIONS: Patients who developed ≥10 mm aneurysm sac enlargement after EVAR typically showed progressive sac growth over several years, often with Type II endoleak, recurrent endoleak after embolization, or occult Type IIIb endoleak identified only at open conversion. Clinical courses ranged from persistent enlargement to rupture, particularly among older patients managed without surgery. Open conversion remains an important diagnostic and therapeutic option when anatomical limitations or recurrent endoleaks prevent durable endovascular control.",
+          "englishSummary": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion. METHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024.",
+          "journal": "Journal of vascular surgery",
+          "journalIssns": [
+            "1097-6809",
+            "0741-5214"
+          ],
+          "publicationDate": "2026-12-10",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Yoshida K",
+            "Seike Y",
+            "Miyatani K",
+            "Shijo T",
+            "Inoue Y",
+            "Horinouchi H",
+            "Fukuda T",
+            "Matsuda H"
+          ],
+          "affiliations": [
+            "Department of Cardiovascular Surgery, National Cerebral and Cardiovascular Center.",
+            "Department of Cardiovascular Surgery, National Cerebral and Cardiovascular Center. Electronic address: ys46421g@ncvc.go.jp.",
+            "Department of Radiology, National Cerebral and Cardiovascular Center."
+          ],
+          "doi": "10.1016/j.jvs.2026.11.054",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166840/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Aortic Disease",
+            "Endovascular",
+            "Imaging / Diagnosis"
+          ],
+          "studyTypeTags": [],
+          "relevance": "high",
+          "score": 7,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: endovascular",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: treatment"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "主要内容涉及血管腔内修复。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jvs",
+            "impactFactor": {
+              "value": 3.9,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 2,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "研究论文",
+          "digestRank": 30,
           "digestIsReview": false,
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
         },
@@ -6583,6 +6947,102 @@
           "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。RCT；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
+          "pmid": "43166843",
+          "title": "Volumetric Aortic Sac Surveillance Improves Prediction of Reintervention After Endovascular Aneurysm Repair.",
+          "abstract": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.\n\nMETHODS: Adults undergoing elective infrarenal EVAR between 2010 and 2020 within a large integrated healthcare system were identified using a prospectively maintained institutional registry. Patients with ruptured, mycotic, or inflammatory aneurysms were excluded. Maximal sac diameter and total sac volume were quantified from postoperative computed tomography angiography using PRAEVAAorta2 (Nurea) segmentation software. Repeated-measures Cox proportional hazards models assessed associations between serial sac measurements and reintervention-free survival after adjustment for demographic and clinical covariates. Model performance was compared using Akaike Information Criterion (AIC), which evaluates the relative fit of competing models while accounting for model complexity, with lower values indicating superior fit. Among patients with at least two postoperative CT scans, landmark analyses evaluated the association between sac enlargement (≥5% volume increase or ≥5 mm diameter increase from the first postoperative CT) and subsequent reintervention using Fine-Gray competing-risk regression with death treated as a competing event.\n\nRESULTS: Among 1,150 patients (16% female; median follow-up, 6.9 years), 261 (22.7%) underwent reintervention. Both sac diameter and sac volume were independently associated with reintervention-free survival; however, the volume-based model demonstrated substantially better fit than the diameter-based model (AIC 5178.7 vs 5240.5). Among 985 patients with longitudinal imaging follow-up, isolated volumetric enlargement occurred in 14.6% and was associated with a two-fold increased risk of subsequent reintervention in the 1-year landmark analysis (SHR 2.00, 95% CI 1.40-2.87; P<0.001). This association remained significant in the 2-year landmark sensitivity analysis (SHR 1.52, 95% CI 1.04-2.23; P=0.03). In contrast, isolated diameter enlargement was not significantly associated with reintervention at either landmark time point.\n\nCONCLUSIONS: Aortic sac volume more accurately identifies EVAR patients at risk for reintervention than diameter alone and is associated with elevated risk even in the absence of diameter growth. Incorporation of volumetric analysis into routine EVAR surveillance may improve risk stratification and facilitate earlier identification of patients requiring closer follow-up or secondary intervention.",
+          "englishSummary": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.",
+          "journal": "Journal of vascular surgery",
+          "journalIssns": [
+            "1097-6809",
+            "0741-5214"
+          ],
+          "publicationDate": "2026-12-10",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Ho VT",
+            "Hull MM",
+            "Lancaster E",
+            "Flanagan C",
+            "Harris JE",
+            "Prentice HA",
+            "Schermerhorn M",
+            "Chang RW"
+          ],
+          "affiliations": [
+            "Department of Vascular Surgery, The Permanente Medical Group, San Leandro, California, USA; Division of Research, Kaiser Permanente Northern California, Pleasanton, California, USA. Electronic address: Vy.T.Ho@kp.org.",
+            "Kaiser Permanente Quality Data Analytics and Reporting, Pasadena, California, USA.",
+            "Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, California, USA.",
+            "Department of Surgery, University of California San Francisco, San Francisco, California, USA.",
+            "Medical Device Surveillance & Assessment, Kaiser Permanente, San Diego, California, USA.",
+            "Department of Surgery, Division of Vascular and Endovascular Surgery, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA.",
+            "Division of Research, Kaiser Permanente Northern California, Pleasanton, California, USA; Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, California, USA."
+          ],
+          "doi": "10.1016/j.jvs.2026.11.046",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166843/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Aortic Disease",
+            "Endovascular",
+            "Vascular Graft / Stent / Device",
+            "Imaging / Diagnosis"
+          ],
+          "studyTypeTags": [
+            "Registry"
+          ],
+          "relevance": "high",
+          "score": 9,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: endovascular",
+            "+2 clinical evidence design: registry",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: intervention"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "主要内容涉及血管腔内修复、再次干预需求。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jvs",
+            "impactFactor": {
+              "value": 3.9,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 2,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "Registry（标题/方法线索）",
+          "digestRank": 36,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
           "pmid": "43160330",
           "title": "Society for Vascular Surgery Vascular Quality Initiative Contemporary Benchmarks: Open Abdominal Aortic Aneurysm Repair.",
           "abstract": "OBJECTIVE: Open abdominal aortic aneurysm (OAR) repair remains a critical treatment modality in vascular surgery. We evaluated national trends in OAR volume, techniques, perioperative outcomes, and medical therapy over the past decade using the Vascular Quality Initiative (VQI) to establish benchmarks of care.\n\nMETHODS: Patients undergoing OAR from 2011-2024 in the VQI registry were analyzed. Trends in case mix, operative approaches, perioperative complications, mortality, medication use, and institutional volume were assessed. Primary outcomes were inpatient and 1-year mortality; secondary outcomes included major complications, length of stay (LOS), and technical practice patterns.\n\nRESULTS: A total of 18,101 patients underwent OAR (median age, 70 years; 75% male). Most cases were elective (71%, n=12,869), with 16% rupture (n=2,977) and 12% symptomatic (n=2,197). Elective inpatient mortality was 3.4% (n=434), compared with 6.8% (n=149) for symptomatic and 36% (n=1,082) for rupture OAR. There was a decreased trend over time in inpatient mortality OR 0.99(0.97, 1.00) p=0.026. Myocardial infarction (MI) rate was 4.8% after elective and 15% after rupture OAR. While return to operative room (RTOR) was 7.9% and 32% in elective and ruptured patients, respectively. Overall major complications declined from 31% (n=185) in 2011 to 27% (n=369) in 2024, driven by a reduction in respiratory complications from 18% (n=110) to 10% (n=147) and stroke from 2% (n=12) to 0.8% (n=11). MI (6.5%) and renal failure requiring dialysis (5.7%) remained stable. Mean LOS was 9.8 days and unchanged across the study period. Technical practices evolved, with increasing use of bifurcated grafts to the iliac arteries (45% in 2024) and declining use of tube grafts (36%) and aortobifemoral repairs (9.2%). Medication patterns at discharge shifted, with ASA and statin use both increasing to 87% and 86%, respectively, by 2024. Beta blocker use decreased from 73% to 55%, coinciding with a rise in ACE inhibitor use to 45%. Long-term follow-up remained stable at 80-85% through most of the study.\n\nCONCLUSIONS: OAR volumes in the United States have remained stable over the past decade, with an elective inpatient mortality rate of 3.4%. Inpatient mortality and complication rates decreased with evolving technical approaches likely due to increased use of endovascular repair, and improved adherence to guideline-directed medical therapy. These findings underscore the continued importance of OAR and highlight opportunities for quality improvement in perioperative care and long-term management.",
@@ -7145,109 +7605,6 @@
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
-          "pmid": "43034026",
-          "title": "Impact of true- and false-lumen origins on target-vessel instability in postdissection fenestrated/branched endovascular aortic repair.",
-          "abstract": "OBJECTIVE: To evaluate the occurrence of target artery-related adverse events in patients with postdissection treated with fenestrated/branched endovascular aortic repair (F/BEVAR), based upon artery origin from the true lumen (TL) or false lumen (FL).\n\nMETHODS: This is a multicenter, prospective, cohort study evaluating patients with postdissection treated with F/BEVAR, in the U.S. Aortic Research Consortium. The primary end point was 5-year target-vessel instability (TVI). Secondary end points included 5-year primary patency, freedom from secondary interventions (SIs), and type IC and IIIC endoleaks. The analysis was performed on a per-vessel basis.\n\nRESULTS: A total of 1052 target arteries were analyzed, primarily including the celiac, superior mesenteric, and renal arteries, with individual hepatic and splenic arteries occasionally incorporated in the repair. Of the 277 patients included, 75% were men, and 19% were Black, with a mean age of 66.8 ± 10.3 years. The mean aneurysm sac diameter was 66.0 ± 11.4 mm, with extent II thoracoabdominal aneurysms being the most prevalent (72.6%) among this cohort. Technical success was obtained in 96% of the cases. As the primary outcome, the incidence of TVI was significantly lower (P < .001) among the TL vessels (16.4%) compared with FL (29.9%) and dual-lumen (DL) arteries (43.8%). As for the secondary outcomes, the incidence of type IC endoleak was significantly higher (P = .001) in FL vessels (9.6%) and DL vessels (8.6%) compared with TL vessels (3.3%). There was no significant difference in the incidence of type IIIC endoleak (P = .241) or target-vessel occlusion (P = .458). Target artery stenosis was significantly more common among arteries originating from the FL compared with TL (2.6% vs 0.4%; P = .009). Fenestrations were associated with a higher incidence (30.5%) of TVI when compared with branches (5.9%; P = .005); however, this was observed only among DL vessels. Arteries incorporated by a fenestration and that had a DL origin, were associated with a higher occurrence of SIs (23.7%) compared with TL vessels (8.6%; P = .010). The same was not observed among the arteries incorporated by a branch configuration. The time-to-event analysis demonstrated a significantly higher 5-year freedom from TVI in TL vessels compared with FL and DL vessels (TL, 83.6%; FL, 70.1%; DL, 56.2%; log-rank, P = .0002). Freedom from SIs at 5 years was significantly higher in TL vessels compared with DL vessels (log-rank, P = .0104), but not to FL arteries (log-rank, P = .0847). The 5-year primary patency did not differ significantly among groups (TL, 98.3%; FL, 92.6%; DL, 93.9%; log-rank, P = .1368). On Cox proportional hazards analysis, DL (95% confidence interval, 1.24-3.28; P = .005) and FL (95% confidence interval, 1.04-2.60; P = .0325) target arteries were associated with an increased hazard of TVI, when compared with TL arteries, having 2.02 (P = .005) and 1.65 (P = .0325) times more risk of presenting TVI than a TL vessel.\n\nCONCLUSIONS: In F/BEVAR for postdissection aneurysms, TVI and SI are significantly lower in target arteries originating from the TL, when compared with FL or DL vessels. Device design, with use of fenestrations or branches may also play a role, with a significant difference only observed in DL target arteries.",
-          "englishSummary": "OBJECTIVE: To evaluate the occurrence of target artery-related adverse events in patients with postdissection treated with fenestrated/branched endovascular aortic repair (F/BEVAR), based upon artery origin from the true lumen (TL) or false lumen (FL). METHODS: This is a multicenter, prospective, cohort study evaluating patients with postdissection treated with F/BEVAR, in the U.S. Aortic Research Consortium.",
-          "journal": "Journal of vascular surgery",
-          "journalIssns": [
-            "1097-6809",
-            "0741-5214"
-          ],
-          "publicationDate": "2026-11-14",
-          "publicationDatePrecision": "day",
-          "authors": [
-            "Gomes VC",
-            "Farber MA",
-            "Beck AW",
-            "Eagleton MJ",
-            "Oderich GS",
-            "Kanamori LR",
-            "Schmid B",
-            "Schanzer A",
-            "Sweet MP",
-            "Zettervall SL",
-            "Timaran CH",
-            "Li X",
-            "Cantor RS",
-            "Parodi FE",
-            "U.S. Aortic Research Consortium"
-          ],
-          "affiliations": [
-            "Division of Vascular Surgery, University of North Carolina, Chapel Hill, NC.",
-            "Division of Vascular Surgery, University of North Carolina, Chapel Hill, NC. Electronic address: mark_farber@med.unc.edu.",
-            "Division of Vascular Surgery, University of Alabama, AL.",
-            "Division of Vascular and Endovascular Surgery, Massachusetts General Hospital, MA.",
-            "Division of Vascular Surgery, Baylor College, TX.",
-            "Division of Vascular Surgery, University of Massachusetts, MA.",
-            "Division of Vascular Surgery, University of Washington, WA.",
-            "Division of Vascular Surgery, Emory University, GA.",
-            "Kirklin Solutions, Inc, Birmingham, AL."
-          ],
-          "doi": "10.1016/j.jvs.2026.10.063",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43034026/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "topicTags": [
-            "Endovascular",
-            "Vascular Graft / Stent / Device"
-          ],
-          "studyTypeTags": [
-            "Cohort"
-          ],
-          "relevance": "high",
-          "score": 9,
-          "scoreReasons": [
-            "+3 title vascular surgery topic: endovascular",
-            "+2 clinical evidence design: cohort",
-            "+2 human study: patients",
-            "+2 treatment or prognosis relevance: device"
-          ],
-          "isChinaResearch": false,
-          "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复。主要内容涉及血管腔内修复。",
-          "source": "PubMed",
-          "summaryBasis": "title-and-objective-rules",
-          "journalMetrics": {
-            "journalId": "jvs",
-            "impactFactor": {
-              "value": 3.9,
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 129,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "jcr": {
-              "quartile": "Q1",
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 129,
-              "verified": true,
-              "scope": "source-listed",
-              "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "cas": {
-              "zone": 2,
-              "year": 2025,
-              "scope": "major",
-              "verified": true,
-              "sourceId": "pvd-2025",
-              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-            }
-          },
-          "digestGroup": "vascular",
-          "digestKind": "Cohort（标题/方法线索）",
-          "digestRank": 34,
-          "digestIsReview": false,
-          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
-        },
-        {
           "pmid": "43160286",
           "title": "Per-conditioning muscles with electrical stimulation confers reperfusion-independent cytoprotection with augmented cerebrovascular responses in rats with acute ischemic stroke.",
           "abstract": "Acute ischemic stroke treatment remains constrained by the narrow therapeutic window and complications of recanalization therapies. Moreover, few strategies exist to enhance collateral flow for early penumbral salvage. This study investigated the effects of per-conditioning muscles with electrical stimulation (EMS per-conditioning), a non-invasive technique applied during cerebral ischemia, in both transient and permanent middle cerebral artery occlusion (MCAO) rat models. EMS per-conditioning significantly reduced acute brain injury, as demonstrated by decreased cytotoxic edema (4-6 h), infarct volume (3 d), and tissue damage (7 d) post-ischemia. During ischemia, it enhanced ipsilateral cerebral blood flow, potentially reflecting augmented collateral circulation, without inducing systemic physiological changes. This hemodynamic enhancement was accompanied by an increase in endothelial nitric oxide synthase activity and a concurrent reduction in inflammation and oxidative stress. Furthermore, in permanent MCAO, this beneficial hemodynamic effect persisted for at least 72 h. The treatment further promoted angiogenesis, likely through activation of the HIF-1α/VEGFA pathway, facilitated vascular remodeling. These structural changes were accompanied by significantly improved neurological, motor, and cognitive recovery in both models by day 7. Notably, cytoprotection was observed in both models but was enhanced under reperfusion conditions. These findings provide the first proof-of-concept for EMS per-conditioning as a promising non-invasive strategy that confers cytoprotection by targeting multiple pathways. It demonstrates potential both as an adjunct to recanalization and as a standalone treatment to mitigate ischemic brain damage and accelerate functional recovery, warranting further translational investigation toward clinical application in acute stroke care.",
@@ -7432,6 +7789,102 @@
           "digestRank": 28,
           "digestIsReview": false,
           "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+        },
+        {
+          "pmid": "43166139",
+          "title": "Functionalizing bioresorbable vascular scaffolds with shear-stress-primed MSC exosomes accelerates re-endothelialization and prevents restenosis.",
+          "abstract": "Neointimal hyperplasia (NIH) and in-stent restenosis (ISR) are major complications after stenting, driven by endothelial denudation and vascular smooth muscle cell (VSMC) phenotypic switching. Mesenchymal stem cell-derived exosomes (MSC-exo) show promise for vascular repair; but their therapeutic cargo is limited by the parent cell state. Enhancing exosome bioactivity is thus critical. We applied physiological shear stress (4.8-11.1 dyn cm-2) to reprogram MSCs into endothelial progenitor-like cells (eMSCs). Exosomes from these shear-stress-primed cells (eMSC-exo) were subsequently immobilized onto bioresorbable vascular scaffolds, yielding eMSC-exosome-eluting scaffolds (eMES). Notably, eMSC-exo retain MSC advantages (low immunogenicity, excellent biosafety) and gain endothelial progenitor functions that promote endothelialization and vascular regeneration. in vitro, compared with MSC-exo, eMSC-exo significantly accelerated endothelial cell migration, suppressed VSMCs migration, and inhibited both endothelial-to-mesenchymal transition (EndMT) and the synthetic phenotypic switching of VSMCs. The eMES achieved sustained exosome release and exhibited excellent hemocompatibility. In a rat model of abdominal aortic implantation, eMES reduced neointimal area at 3 months, accelerated re-endothelialization, maintained a contractile VSMC phenotype, enhanced elastic fiber content, and suppressed local and systemic inflammation. Collectively, these findings provide preclinical proof-of-concept that shear-stress-primed exosome-functionalized scaffolds promote vascular repair and attenuate neointimal hyperplasia in a healthy rat abdominal aortic implantation model.",
+          "englishSummary": "Neointimal hyperplasia (NIH) and in-stent restenosis (ISR) are major complications after stenting, driven by endothelial denudation and vascular smooth muscle cell (VSMC) phenotypic switching. Mesenchymal stem cell-derived exosomes (MSC-exo) show promise for vascular repair; but their therapeutic cargo is limited by the parent cell state. Enhancing exosome bioactivity is thus critical.",
+          "journal": "Biomaterials",
+          "journalIssns": [
+            "1878-5905",
+            "0142-9612"
+          ],
+          "publicationDate": "2026-12-04",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Yang M",
+            "Yang Y",
+            "Shu C",
+            "Zou H",
+            "Wang Y",
+            "Shi W",
+            "Huang J",
+            "Li X",
+            "Xiao J",
+            "Liu Q",
+            "Wang G",
+            "Wang Y",
+            "Yin T"
+          ],
+          "affiliations": [
+            "Key Laboratory of Biorheological Science and Technology, Ministry of Education, College of Bioengineering, Chongqing University, Chongqing, 400044, China.",
+            "Department of Cardiovascular Medicine, Chongqing Emergency Medical Center, Chongqing University Central Hospital, Chongqing, China.",
+            "Beijing Advanced Medical Technologies Inc., Beijing, 102609, China.",
+            "School of Medicine, Chongqing University, Chongqing, 400033, China. Electronic address: yazhou_wang@cqu.edu.cn.",
+            "Key Laboratory of Biorheological Science and Technology, Ministry of Education, College of Bioengineering, Chongqing University, Chongqing, 400044, China. Electronic address: tieying_yin@cqu.edu.cn."
+          ],
+          "doi": "10.1016/j.biomaterials.2026.124820",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166139/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Bioresorbable Stent / Scaffold",
+            "China Research"
+          ],
+          "studyTypeTags": [
+            "Basic Research"
+          ],
+          "relevance": "high",
+          "score": 5,
+          "scoreReasons": [
+            "+2 专题匹配: Bioresorbable Stent / Scaffold",
+            "+3 标题命中专题词"
+          ],
+          "isChinaResearch": true,
+          "summaryZh": "这篇文献聚焦可降解/可吸收支架。主要内容涉及外泌体干预、血管通畅性、狭窄或闭塞。",
+          "source": "PubMed",
+          "researchDirection": "biodegradable-stents",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "biomaterials",
+            "impactFactor": {
+              "value": 13.6,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 13,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=13",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 13,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=13",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 1,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "bioeng-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/e9ce98bd-4e4b-42fd-83cb-a1af10a57d84.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·生物医学工程（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "biodegradable-stents",
+          "digestKind": "研究论文",
+          "digestRank": 28,
+          "digestIsReview": false,
+          "selectionReason": "直接涉及可降解支架及其材料、性能或应用证据。研究设计与结论仍需原文复核。JCR 2025 Q1。"
         },
         {
           "pmid": "43097958",
@@ -7965,92 +8418,6 @@
               "sourceId": "cardio-2025",
               "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/10061332-1719-4850-8894-ec27d6e3f531.pdf",
               "sourceLabel": "豫北医学院图书馆·2025投稿资讯·心血管系统（JIF 2024 / 中科院大类2025）"
-            }
-          },
-          "digestGroup": "hydrogen-brain-iri",
-          "digestKind": "研究论文",
-          "digestRank": 28,
-          "digestIsReview": false,
-          "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-        },
-        {
-          "pmid": "43041721",
-          "title": "Atomically dispersed nanoactivators drive innate mitochondrial biogenesis for active neuroprotection in ischemic stroke.",
-          "abstract": "Mitigating mitochondrial bioenergetic failure is a pivotal yet formidable neuroprotective goal in treating cerebral ischemia-reperfusion injury (CIRI). However, conventional pharmacological interventions remain largely confined to passive antioxidant defense, which temporarily scavenges reactive oxygen species (ROS) without restoring organelle function. Here, we report a bimetallic nanoactivator (RMV) designed to drive active mitochondrial revival for rescuing ischemic tissues. RMV comprises atomically dispersed ruthenium sites anchored within an oxygen-deficient manganese hydroxide matrix via synergistic Ru-O-Mn bridges. Benefiting from its intrinsic mitochondriotropic properties, RMV effectively intercepts aberrant electron leakage and breaks the self-amplifying cycle of ROS-induced ROS release through cascade multi-enzyme mimetic activities. Importantly, transcriptomic profiling and ultrastructural analysis reveal that RMV transcends passive antioxidant defense by functioning as a bioactive switch. It revives the suppressed SIRT1-PGC1α-TFAM signaling axis, fundamentally driving mitochondrial biogenesis and the reconstruction of functionally intact respiratory chains. In a murine stroke model, RMV treatment induces a 1.52-fold expansion of the neuronal mitochondrial biomass under ischemic stress, thereby suppressing neuronal apoptosis, reducing infarct volumes, and favorably reshaping an M2-polarized neuroimmune microenvironment. These integrated effects yield robust and sustained neurofunctional recovery. Our study shifts the neuroprotective paradigm from reactive damage control to active mitochondrial biogenesis, offering an atomically engineered strategy for ischemic stroke management.",
-          "englishSummary": "Mitigating mitochondrial bioenergetic failure is a pivotal yet formidable neuroprotective goal in treating cerebral ischemia-reperfusion injury (CIRI). However, conventional pharmacological interventions remain largely confined to passive antioxidant defense, which temporarily scavenges reactive oxygen species (ROS) without restoring organelle function. Here, we report a bimetallic nanoactivator (RMV) designed to drive active mitochondrial revival for rescuing ischemic tissues.",
-          "journal": "Bioactive materials",
-          "journalIssns": [
-            "2452-199X"
-          ],
-          "publicationDate": "2026-11-11",
-          "publicationDatePrecision": "day",
-          "authors": [
-            "Liu M",
-            "Lin M",
-            "Chen M",
-            "Huang Q",
-            "Xia C",
-            "Chen L",
-            "Chen Y",
-            "Zhang J"
-          ],
-          "affiliations": [
-            "Department of Radiology, Huadong Hospital, Shanghai Key Laboratory of Clinical Geriatric Medicine, Shanghai Institute of Geriatrics and Gerontology, State Key Laboratory of Brain Function and Disorders, Fudan University, Shanghai, 200040, China.",
-            "Shanghai Institute of Infectious Disease and Biosecurity, Department of Radiology, Huadong Hospital, Fudan University, Shanghai, 200040, China.",
-            "Materdicine Lab, School of Life Sciences, Shanghai University, Shanghai, 200444, China."
-          ],
-          "doi": "10.1016/j.bioactmat.2026.10.037",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43041721/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "topicTags": [
-            "Brain Ischemia / Reperfusion",
-            "China Research"
-          ],
-          "studyTypeTags": [],
-          "relevance": "high",
-          "score": 5,
-          "scoreReasons": [
-            "+2 专题匹配: Brain Ischemia / Reperfusion",
-            "+3 标题命中专题词"
-          ],
-          "isChinaResearch": true,
-          "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。",
-          "source": "PubMed",
-          "researchDirection": "hydrogen-brain-iri",
-          "summaryBasis": "title-and-objective-rules",
-          "journalMetrics": {
-            "journalId": "bioactive",
-            "impactFactor": {
-              "value": 23.6,
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 5,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=5",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "jcr": {
-              "quartile": "Q1",
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 5,
-              "verified": true,
-              "scope": "source-listed",
-              "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=5",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "cas": {
-              "zone": 1,
-              "year": 2025,
-              "scope": "major",
-              "verified": true,
-              "sourceId": "bioeng-2025",
-              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/e9ce98bd-4e4b-42fd-83cb-a1af10a57d84.pdf",
-              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·生物医学工程（JIF 2024 / 中科院大类2025）"
             }
           },
           "digestGroup": "hydrogen-brain-iri",

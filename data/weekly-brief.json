@@ -1,80 +1,80 @@
 {
-  "generatedAt": "2026-12-10T08:50:34.008Z",
+  "generatedAt": "2026-12-11T10:15:05.661Z",
   "period": {
-    "start": "2026-12-04",
-    "end": "2026-12-10"
+    "start": "2026-12-05",
+    "end": "2026-12-11"
   },
-  "dataUpdatedAt": "2026-12-10T08:50:34.008Z",
+  "dataUpdatedAt": "2026-12-11T10:15:05.661Z",
   "sourceUpdates": [
     {
       "name": "PubMed",
       "status": "success",
-      "count": 1008,
-      "updatedAt": "2026-12-10T08:50:34.008Z"
+      "count": 985,
+      "updatedAt": "2026-12-11T10:15:05.661Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
-      "count": 763,
-      "updatedAt": "2026-12-10T08:50:34.008Z"
+      "count": 771,
+      "updatedAt": "2026-12-11T10:15:05.661Z"
     },
     {
       "name": "Guidelines",
       "status": "success",
       "count": 30,
-      "updatedAt": "2026-12-10T08:50:34.008Z"
+      "updatedAt": "2026-12-11T10:15:05.661Z"
     },
     {
       "name": "Devices / Regulatory",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-10T08:50:34.008Z"
+      "updatedAt": "2026-12-11T10:15:05.661Z"
     },
     {
       "name": "Safety",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-10T08:50:34.008Z"
+      "updatedAt": "2026-12-11T10:15:05.661Z"
     },
     {
       "name": "Weekly Brief",
       "status": "success",
-      "count": 25,
-      "updatedAt": "2026-12-10T08:50:34.008Z"
+      "count": 28,
+      "updatedAt": "2026-12-11T10:15:05.661Z"
     }
   ],
   "counts": {
-    "latestResearch": 1008,
-    "highImpact": 424,
-    "chinaResearch": 178,
-    "clinicalTrials": 763,
+    "latestResearch": 985,
+    "highImpact": 422,
+    "chinaResearch": 187,
+    "clinicalTrials": 771,
     "guidelines": 30,
     "devices": 40,
     "safety": 40,
     "manualReview": 10,
-    "totalBriefItems": 25
+    "totalBriefItems": 28
   },
-  "overviewZh": "本周自动汇总 1008 篇 PubMed 文献、763 项进行中/招募中临床试验，并筛出 25 条重点简报条目。",
+  "overviewZh": "本周自动汇总 985 篇 PubMed 文献、771 项进行中/招募中临床试验，并筛出 28 条重点简报条目。",
   "topicTrends": [
     {
       "tag": "Endovascular",
-      "count": 427
+      "count": 419
     },
     {
       "tag": "Imaging / Diagnosis",
-      "count": 332
+      "count": 330
     },
     {
       "tag": "Vascular Graft / Stent / Device",
-      "count": 198
-    },
-    {
-      "tag": "Venous Disease",
-      "count": 179
+      "count": 193
     },
     {
       "tag": "China Research",
-      "count": 178
+      "count": 187
+    },
+    {
+      "tag": "Venous Disease",
+      "count": 182
     },
     {
       "tag": "Aortic Disease",
@@ -82,14 +82,74 @@
     },
     {
       "tag": "PAD / CLTI",
-      "count": 123
+      "count": 121
     },
     {
       "tag": "Open Surgery",
-      "count": 89
+      "count": 86
     }
   ],
   "priorityReading": [
+    {
+      "pmid": "43166843",
+      "title": "Volumetric Aortic Sac Surveillance Improves Prediction of Reintervention After Endovascular Aneurysm Repair.",
+      "abstract": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.\n\nMETHODS: Adults undergoing elective infrarenal EVAR between 2010 and 2020 within a large integrated healthcare system were identified using a prospectively maintained institutional registry. Patients with ruptured, mycotic, or inflammatory aneurysms were excluded. Maximal sac diameter and total sac volume were quantified from postoperative computed tomography angiography using PRAEVAAorta2 (Nurea) segmentation software. Repeated-measures Cox proportional hazards models assessed associations between serial sac measurements and reintervention-free survival after adjustment for demographic and clinical covariates. Model performance was compared using Akaike Information Criterion (AIC), which evaluates the relative fit of competing models while accounting for model complexity, with lower values indicating superior fit. Among patients with at least two postoperative CT scans, landmark analyses evaluated the association between sac enlargement (≥5% volume increase or ≥5 mm diameter increase from the first postoperative CT) and subsequent reintervention using Fine-Gray competing-risk regression with death treated as a competing event.\n\nRESULTS: Among 1,150 patients (16% female; median follow-up, 6.9 years), 261 (22.7%) underwent reintervention. Both sac diameter and sac volume were independently associated with reintervention-free survival; however, the volume-based model demonstrated substantially better fit than the diameter-based model (AIC 5178.7 vs 5240.5). Among 985 patients with longitudinal imaging follow-up, isolated volumetric enlargement occurred in 14.6% and was associated with a two-fold increased risk of subsequent reintervention in the 1-year landmark analysis (SHR 2.00, 95% CI 1.40-2.87; P<0.001). This association remained significant in the 2-year landmark sensitivity analysis (SHR 1.52, 95% CI 1.04-2.23; P=0.03). In contrast, isolated diameter enlargement was not significantly associated with reintervention at either landmark time point.\n\nCONCLUSIONS: Aortic sac volume more accurately identifies EVAR patients at risk for reintervention than diameter alone and is associated with elevated risk even in the absence of diameter growth. Incorporation of volumetric analysis into routine EVAR surveillance may improve risk stratification and facilitate earlier identification of patients requiring closer follow-up or secondary intervention.",
+      "journalIssns": [
+        "1097-6809",
+        "0741-5214"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-10",
+      "journal": "Journal of vascular surgery",
+      "journalMetrics": {
+        "journalId": "jvs",
+        "impactFactor": {
+          "value": 3.9,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": {
+          "zone": 2,
+          "year": 2025,
+          "scope": "major",
+          "verified": true,
+          "sourceId": "pvd-2025",
+          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+        }
+      },
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "Imaging / Diagnosis"
+      ],
+      "studyTypeTags": [
+        "Registry"
+      ],
+      "relevance": "high",
+      "score": 9,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。",
+      "summaryZh": "主要内容涉及血管腔内修复、再次干预需求。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166843/",
+      "doi": "10.1016/j.jvs.2026.11.046"
+    },
     {
       "pmid": "43160330",
       "title": "Society for Vascular Surgery Vascular Quality Initiative Contemporary Benchmarks: Open Abdominal Aortic Aneurysm Repair.",
@@ -201,6 +261,64 @@
       "doi": "10.1007/s00415-026-14302-1"
     },
     {
+      "pmid": "43166842",
+      "title": "No reproducible age threshold for textbook outcomes after carotid endarterectomy vs. transcarotid artery revascularization.",
+      "abstract": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure.\n\nMETHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status. Prior ipsilateral revascularization was excluded. The registry-harmonized textbook outcome required freedom from in-hospital stroke or transient ischemic attack, myocardial infarction, cranial nerve injury persisting at discharge, severe reperfusion complications, and procedure-specific local complications, together with home discharge by postoperative day 1 and 30-day survival. Complete-outcome cohorts were restricted to center-year strata performing both procedures. Propensity-score overlap weighting and logistic regression with restricted cubic splines evaluated age-by-procedure interactions. Three hundred center-level bootstrap samples, refitting propensity-score and outcome models, assessed uncertainty and curve-intersection stability across ages 55-85 years.\n\nRESULTS: Among 70,657 eligible procedures, 53,482 entered the primary analysis, including 36,866 asymptomatic and 16,616 symptomatic patients. Carotid endarterectomy accounted for 25,429 and 11,543 procedures, respectively. Unadjusted textbook outcome achievement after endarterectomy vs. transcarotid revascularization was 75.1% vs. 74.5% among asymptomatic patients (P=.229) and 55.4% vs. 58.3% among symptomatic patients (P<.001). Failure of the early-discharge criterion occurred in 22.7% vs. 24.4% of asymptomatic patients and 41.7% vs. 39.4% of symptomatic patients. After weighting, absolute standardized differences were below .001 overall and below .10 within age bands. No statistically significant age-by-procedure interaction was detected in asymptomatic (P=.391) or symptomatic (P=.122) patients. Curve intersections were unstable when centers were resampled. Thirty-day vital status was unavailable for 22.9% of eligible procedures. Neither of two assumptions about mortality among patients with missing follow-up identified a single consistent age threshold; opposing extreme assumptions could reverse which procedure appeared more favorable.\n\nCONCLUSIONS: No reproducible age threshold favoring either procedure was identified for registry-harmonized textbook outcome achievement. Apparent curve intersections were unstable, and sensitivity signals depended on discharge definitions. These findings do not support a chronological age-only rule for selecting between carotid endarterectomy and transcarotid artery revascularization, but do not establish procedural equivalence. Residual confounding and incomplete 30-day ascertainment limit inference.",
+      "journalIssns": [
+        "1097-6809",
+        "0741-5214"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-10",
+      "journal": "Journal of vascular surgery",
+      "journalMetrics": {
+        "journalId": "jvs",
+        "impactFactor": {
+          "value": 3.9,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": {
+          "zone": 2,
+          "year": 2025,
+          "scope": "major",
+          "verified": true,
+          "sourceId": "pvd-2025",
+          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+        }
+      },
+      "topicTags": [
+        "Carotid Disease",
+        "Open Surgery"
+      ],
+      "studyTypeTags": [
+        "Registry"
+      ],
+      "relevance": "high",
+      "score": 6,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。",
+      "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166842/",
+      "doi": "10.1016/j.jvs.2026.11.050"
+    },
+    {
       "pmid": "43152202",
       "title": "Long-Term Quality of Life in Patients With Postthrombotic Syndrome Following Endovascular Iliac Vein Stent Placement: A Multicenter Randomized Trial.",
       "abstract": "BACKGROUND: Postthrombotic syndrome (PTS) impairs many patients' quality of life (QOL) after deep vein thrombosis. In this prespecified analysis of the C-TRACT Trial (Chronic Venous Thrombosis: Relief With Adjunctive Catheter-Directed Therapy), the effects of endovascular therapy (EVT) on patient-reported QOL, symptoms, and safety outcomes through 24 months of follow-up were assessed.\n\nMETHODS: Patients with moderate or severe PTS and iliac vein obstruction were randomized 1:1 to receive EVT (iliac vein stent placement and enhanced antithrombotic therapy for 6 months) plus standard PTS care or No-EVT (standard PTS care alone) in 29 US centers. The first 197 patients randomized (July 2018-February 2024) self-reported their QOL at baseline and 6, 12, 18, and 24 months using the validated Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey questionnaire (venous disease-specific QOL) and the Medical Outcomes Study 36-Item Short Form Health Status Survey (generic QOL). Linear mixed model-derived mean scores on these scales were compared between the 2 groups, as were 24-month rates of bleeding, recurrent venous thromboembolism, and death.\n\nRESULTS: The mean±SD age of the patients analyzed was 55.1±13.3 years, and 88 of 196 (44.9%) were female. In the no-EVT group, 11 of 99 patients (11.1%) crossed over to receive EVT during follow-up; in the EVT group, 16 of 97 patients (16.5%) underwent reintervention after initial stenting. At 24 months, QOL scores were higher (better) in the EVT group than in the No-EVT group (Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey points: EVT, 63.5 [SE, 3.0] versus No-EVT, 53.0 [SE, 2.8]; adjusted difference, 10.5 [95% CI, 4.6-16.4]; P<0.001; Medical Outcomes Study 36-Item Short Form Health Status Survey Physical Component Summary points: EVT, 56.3 [SE, 1.8] versus No-EVT, 51.2 [SE, 1.7]; adjusted difference, 5.2 [95% CI, 1.5-8.9]; P=0.006). EVT also improved venous symptoms (24-month Venous Insufficiency Epidemiological and Economic Study Symptoms Subscale points: EVT, 61.4 [SE, 3.1] versus No-EVT, 54.1 [SE, 3.0]; adjusted difference, 7.3 [95% CI, 1.0-13.6]; P=0.02). Rates of symptomatic recurrent venous thromboembolism (EVT, 2/97 [2.1%]; No-EVT, 7/99 [7.1%]), any bleeding (EVT, 15/97 [15.5%]; No-EVT, 8/99 [8.1%]), major bleeding (EVT, 4/97 [4.1%]; No-EVT, 2/99 [2.0%]), and death (EVT, 2/97 [2.1%]; No-EVT, 3/99 [3.0%]) did not differ between groups.\n\nCONCLUSIONS: In patients with moderate or severe PTS and iliac vein obstruction, EVT led to improved venous disease-specific and generic physical QOL through 24 months without significantly increasing major safety events.\n\nREGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT03250247.",
@@ -259,6 +377,63 @@
       "summaryZh": "这篇文献聚焦支架或腔内移植物。",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43152202/",
       "doi": "10.1161/CIRCULATIONAHA.126.083155"
+    },
+    {
+      "pmid": "43166840",
+      "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
+      "abstract": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion.\n\nMETHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024. Clinical characteristics, endoleak types, additional endovascular interventions, reasons for treatment selection, and outcomes of open conversion were evaluated.\n\nRESULTS: Of 86 patients, 36 underwent open conversion and 50 were managed without open conversion. Patients who underwent open conversion were younger than those managed without open conversion (median age, 76 vs 86 years; P < .001). The median interval from initial EVAR to the first documented ≥10 mm sac enlargement was 4.9 years. Additional endovascular reintervention was performed in 47 patients. Among 44 Type II endoleak embolization procedures, 34 (77%) were technically successful, but Type II endoleak was subsequently detected after 19 of these successful procedures (56%). Among 10 patients with a preoperative diagnosis of suspected Type V endoleak who underwent open conversion, previously undetected endoleaks were identified intraoperatively in seven, including Type IIIb in five. No in-hospital deaths or major postoperative complications (Clavien-Dindo grades III-V) occurred after open conversion, although nine patients (25%) developed KDIGO Stage 1 acute kidney injury. Eight deaths from confirmed aneurysm rupture and four unexplained sudden deaths occurred among patients managed without open conversion.\n\nCONCLUSIONS: Patients who developed ≥10 mm aneurysm sac enlargement after EVAR typically showed progressive sac growth over several years, often with Type II endoleak, recurrent endoleak after embolization, or occult Type IIIb endoleak identified only at open conversion. Clinical courses ranged from persistent enlargement to rupture, particularly among older patients managed without surgery. Open conversion remains an important diagnostic and therapeutic option when anatomical limitations or recurrent endoleaks prevent durable endovascular control.",
+      "journalIssns": [
+        "1097-6809",
+        "0741-5214"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-10",
+      "journal": "Journal of vascular surgery",
+      "journalMetrics": {
+        "journalId": "jvs",
+        "impactFactor": {
+          "value": 3.9,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": {
+          "zone": 2,
+          "year": 2025,
+          "scope": "major",
+          "verified": true,
+          "sourceId": "pvd-2025",
+          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+        }
+      },
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Imaging / Diagnosis"
+      ],
+      "studyTypeTags": [],
+      "relevance": "high",
+      "score": 7,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
+      "summaryZh": "主要内容涉及血管腔内修复。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166840/",
+      "doi": "10.1016/j.jvs.2026.11.054"
     },
     {
       "pmid": "43160595",
@@ -379,6 +554,66 @@
   ],
   "priorityArticles": [
     {
+      "pmid": "43166843",
+      "title": "Volumetric Aortic Sac Surveillance Improves Prediction of Reintervention After Endovascular Aneurysm Repair.",
+      "abstract": "OBJECTIVES: Decisions regarding surveillance or re-intervention following endovascular aortic repair (EVAR) are often guided by changes in maximal aneurysm sac diameter, which may fail to capture asymmetric sac remodeling. Automated machine learning-based volumetric analysis offers a three-dimensional assessment of sac behavior and may improve identification of patients at risk for secondary intervention. We evaluated the association of aneurysm sac volume and diameter with reintervention after EVAR.\n\nMETHODS: Adults undergoing elective infrarenal EVAR between 2010 and 2020 within a large integrated healthcare system were identified using a prospectively maintained institutional registry. Patients with ruptured, mycotic, or inflammatory aneurysms were excluded. Maximal sac diameter and total sac volume were quantified from postoperative computed tomography angiography using PRAEVAAorta2 (Nurea) segmentation software. Repeated-measures Cox proportional hazards models assessed associations between serial sac measurements and reintervention-free survival after adjustment for demographic and clinical covariates. Model performance was compared using Akaike Information Criterion (AIC), which evaluates the relative fit of competing models while accounting for model complexity, with lower values indicating superior fit. Among patients with at least two postoperative CT scans, landmark analyses evaluated the association between sac enlargement (≥5% volume increase or ≥5 mm diameter increase from the first postoperative CT) and subsequent reintervention using Fine-Gray competing-risk regression with death treated as a competing event.\n\nRESULTS: Among 1,150 patients (16% female; median follow-up, 6.9 years), 261 (22.7%) underwent reintervention. Both sac diameter and sac volume were independently associated with reintervention-free survival; however, the volume-based model demonstrated substantially better fit than the diameter-based model (AIC 5178.7 vs 5240.5). Among 985 patients with longitudinal imaging follow-up, isolated volumetric enlargement occurred in 14.6% and was associated with a two-fold increased risk of subsequent reintervention in the 1-year landmark analysis (SHR 2.00, 95% CI 1.40-2.87; P<0.001). This association remained significant in the 2-year landmark sensitivity analysis (SHR 1.52, 95% CI 1.04-2.23; P=0.03). In contrast, isolated diameter enlargement was not significantly associated with reintervention at either landmark time point.\n\nCONCLUSIONS: Aortic sac volume more accurately identifies EVAR patients at risk for reintervention than diameter alone and is associated with elevated risk even in the absence of diameter growth. Incorporation of volumetric analysis into routine EVAR surveillance may improve risk stratification and facilitate earlier identification of patients requiring closer follow-up or secondary intervention.",
+      "journalIssns": [
+        "1097-6809",
+        "0741-5214"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-10",
+      "journal": "Journal of vascular surgery",
+      "journalMetrics": {
+        "journalId": "jvs",
+        "impactFactor": {
+          "value": 3.9,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": {
+          "zone": 2,
+          "year": 2025,
+          "scope": "major",
+          "verified": true,
+          "sourceId": "pvd-2025",
+          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+        }
+      },
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "Imaging / Diagnosis"
+      ],
+      "studyTypeTags": [
+        "Registry"
+      ],
+      "relevance": "high",
+      "score": 9,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。",
+      "summaryZh": "主要内容涉及血管腔内修复、再次干预需求。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166843/",
+      "doi": "10.1016/j.jvs.2026.11.046"
+    },
+    {
       "pmid": "43160330",
       "title": "Society for Vascular Surgery Vascular Quality Initiative Contemporary Benchmarks: Open Abdominal Aortic Aneurysm Repair.",
       "abstract": "OBJECTIVE: Open abdominal aortic aneurysm (OAR) repair remains a critical treatment modality in vascular surgery. We evaluated national trends in OAR volume, techniques, perioperative outcomes, and medical therapy over the past decade using the Vascular Quality Initiative (VQI) to establish benchmarks of care.\n\nMETHODS: Patients undergoing OAR from 2011-2024 in the VQI registry were analyzed. Trends in case mix, operative approaches, perioperative complications, mortality, medication use, and institutional volume were assessed. Primary outcomes were inpatient and 1-year mortality; secondary outcomes included major complications, length of stay (LOS), and technical practice patterns.\n\nRESULTS: A total of 18,101 patients underwent OAR (median age, 70 years; 75% male). Most cases were elective (71%, n=12,869), with 16% rupture (n=2,977) and 12% symptomatic (n=2,197). Elective inpatient mortality was 3.4% (n=434), compared with 6.8% (n=149) for symptomatic and 36% (n=1,082) for rupture OAR. There was a decreased trend over time in inpatient mortality OR 0.99(0.97, 1.00) p=0.026. Myocardial infarction (MI) rate was 4.8% after elective and 15% after rupture OAR. While return to operative room (RTOR) was 7.9% and 32% in elective and ruptured patients, respectively. Overall major complications declined from 31% (n=185) in 2011 to 27% (n=369) in 2024, driven by a reduction in respiratory complications from 18% (n=110) to 10% (n=147) and stroke from 2% (n=12) to 0.8% (n=11). MI (6.5%) and renal failure requiring dialysis (5.7%) remained stable. Mean LOS was 9.8 days and unchanged across the study period. Technical practices evolved, with increasing use of bifurcated grafts to the iliac arteries (45% in 2024) and declining use of tube grafts (36%) and aortobifemoral repairs (9.2%). Medication patterns at discharge shifted, with ASA and statin use both increasing to 87% and 86%, respectively, by 2024. Beta blocker use decreased from 73% to 55%, coinciding with a rise in ACE inhibitor use to 45%. Long-term follow-up remained stable at 80-85% through most of the study.\n\nCONCLUSIONS: OAR volumes in the United States have remained stable over the past decade, with an elective inpatient mortality rate of 3.4%. Inpatient mortality and complication rates decreased with evolving technical approaches likely due to increased use of endovascular repair, and improved adherence to guideline-directed medical therapy. These findings underscore the continued importance of OAR and highlight opportunities for quality improvement in perioperative care and long-term management.",
@@ -489,6 +724,64 @@
       "doi": "10.1007/s00415-026-14302-1"
     },
     {
+      "pmid": "43166842",
+      "title": "No reproducible age threshold for textbook outcomes after carotid endarterectomy vs. transcarotid artery revascularization.",
+      "abstract": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure.\n\nMETHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status. Prior ipsilateral revascularization was excluded. The registry-harmonized textbook outcome required freedom from in-hospital stroke or transient ischemic attack, myocardial infarction, cranial nerve injury persisting at discharge, severe reperfusion complications, and procedure-specific local complications, together with home discharge by postoperative day 1 and 30-day survival. Complete-outcome cohorts were restricted to center-year strata performing both procedures. Propensity-score overlap weighting and logistic regression with restricted cubic splines evaluated age-by-procedure interactions. Three hundred center-level bootstrap samples, refitting propensity-score and outcome models, assessed uncertainty and curve-intersection stability across ages 55-85 years.\n\nRESULTS: Among 70,657 eligible procedures, 53,482 entered the primary analysis, including 36,866 asymptomatic and 16,616 symptomatic patients. Carotid endarterectomy accounted for 25,429 and 11,543 procedures, respectively. Unadjusted textbook outcome achievement after endarterectomy vs. transcarotid revascularization was 75.1% vs. 74.5% among asymptomatic patients (P=.229) and 55.4% vs. 58.3% among symptomatic patients (P<.001). Failure of the early-discharge criterion occurred in 22.7% vs. 24.4% of asymptomatic patients and 41.7% vs. 39.4% of symptomatic patients. After weighting, absolute standardized differences were below .001 overall and below .10 within age bands. No statistically significant age-by-procedure interaction was detected in asymptomatic (P=.391) or symptomatic (P=.122) patients. Curve intersections were unstable when centers were resampled. Thirty-day vital status was unavailable for 22.9% of eligible procedures. Neither of two assumptions about mortality among patients with missing follow-up identified a single consistent age threshold; opposing extreme assumptions could reverse which procedure appeared more favorable.\n\nCONCLUSIONS: No reproducible age threshold favoring either procedure was identified for registry-harmonized textbook outcome achievement. Apparent curve intersections were unstable, and sensitivity signals depended on discharge definitions. These findings do not support a chronological age-only rule for selecting between carotid endarterectomy and transcarotid artery revascularization, but do not establish procedural equivalence. Residual confounding and incomplete 30-day ascertainment limit inference.",
+      "journalIssns": [
+        "1097-6809",
+        "0741-5214"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-10",
+      "journal": "Journal of vascular surgery",
+      "journalMetrics": {
+        "journalId": "jvs",
+        "impactFactor": {
+          "value": 3.9,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": {
+          "zone": 2,
+          "year": 2025,
+          "scope": "major",
+          "verified": true,
+          "sourceId": "pvd-2025",
+          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+        }
+      },
+      "topicTags": [
+        "Carotid Disease",
+        "Open Surgery"
+      ],
+      "studyTypeTags": [
+        "Registry"
+      ],
+      "relevance": "high",
+      "score": 6,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。",
+      "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166842/",
+      "doi": "10.1016/j.jvs.2026.11.050"
+    },
+    {
       "pmid": "43152202",
       "title": "Long-Term Quality of Life in Patients With Postthrombotic Syndrome Following Endovascular Iliac Vein Stent Placement: A Multicenter Randomized Trial.",
       "abstract": "BACKGROUND: Postthrombotic syndrome (PTS) impairs many patients' quality of life (QOL) after deep vein thrombosis. In this prespecified analysis of the C-TRACT Trial (Chronic Venous Thrombosis: Relief With Adjunctive Catheter-Directed Therapy), the effects of endovascular therapy (EVT) on patient-reported QOL, symptoms, and safety outcomes through 24 months of follow-up were assessed.\n\nMETHODS: Patients with moderate or severe PTS and iliac vein obstruction were randomized 1:1 to receive EVT (iliac vein stent placement and enhanced antithrombotic therapy for 6 months) plus standard PTS care or No-EVT (standard PTS care alone) in 29 US centers. The first 197 patients randomized (July 2018-February 2024) self-reported their QOL at baseline and 6, 12, 18, and 24 months using the validated Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey questionnaire (venous disease-specific QOL) and the Medical Outcomes Study 36-Item Short Form Health Status Survey (generic QOL). Linear mixed model-derived mean scores on these scales were compared between the 2 groups, as were 24-month rates of bleeding, recurrent venous thromboembolism, and death.\n\nRESULTS: The mean±SD age of the patients analyzed was 55.1±13.3 years, and 88 of 196 (44.9%) were female. In the no-EVT group, 11 of 99 patients (11.1%) crossed over to receive EVT during follow-up; in the EVT group, 16 of 97 patients (16.5%) underwent reintervention after initial stenting. At 24 months, QOL scores were higher (better) in the EVT group than in the No-EVT group (Venous Insufficiency Epidemiological and Economic Study Quality of Life Survey points: EVT, 63.5 [SE, 3.0] versus No-EVT, 53.0 [SE, 2.8]; adjusted difference, 10.5 [95% CI, 4.6-16.4]; P<0.001; Medical Outcomes Study 36-Item Short Form Health Status Survey Physical Component Summary points: EVT, 56.3 [SE, 1.8] versus No-EVT, 51.2 [SE, 1.7]; adjusted difference, 5.2 [95% CI, 1.5-8.9]; P=0.006). EVT also improved venous symptoms (24-month Venous Insufficiency Epidemiological and Economic Study Symptoms Subscale points: EVT, 61.4 [SE, 3.1] versus No-EVT, 54.1 [SE, 3.0]; adjusted difference, 7.3 [95% CI, 1.0-13.6]; P=0.02). Rates of symptomatic recurrent venous thromboembolism (EVT, 2/97 [2.1%]; No-EVT, 7/99 [7.1%]), any bleeding (EVT, 15/97 [15.5%]; No-EVT, 8/99 [8.1%]), major bleeding (EVT, 4/97 [4.1%]; No-EVT, 2/99 [2.0%]), and death (EVT, 2/97 [2.1%]; No-EVT, 3/99 [3.0%]) did not differ between groups.\n\nCONCLUSIONS: In patients with moderate or severe PTS and iliac vein obstruction, EVT led to improved venous disease-specific and generic physical QOL through 24 months without significantly increasing major safety events.\n\nREGISTRATION: URL: https://www.clinicaltrials.gov; Unique identifier: NCT03250247.",
@@ -547,6 +840,63 @@
       "summaryZh": "这篇文献聚焦支架或腔内移植物。",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43152202/",
       "doi": "10.1161/CIRCULATIONAHA.126.083155"
+    },
+    {
+      "pmid": "43166840",
+      "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
+      "abstract": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion.\n\nMETHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024. Clinical characteristics, endoleak types, additional endovascular interventions, reasons for treatment selection, and outcomes of open conversion were evaluated.\n\nRESULTS: Of 86 patients, 36 underwent open conversion and 50 were managed without open conversion. Patients who underwent open conversion were younger than those managed without open conversion (median age, 76 vs 86 years; P < .001). The median interval from initial EVAR to the first documented ≥10 mm sac enlargement was 4.9 years. Additional endovascular reintervention was performed in 47 patients. Among 44 Type II endoleak embolization procedures, 34 (77%) were technically successful, but Type II endoleak was subsequently detected after 19 of these successful procedures (56%). Among 10 patients with a preoperative diagnosis of suspected Type V endoleak who underwent open conversion, previously undetected endoleaks were identified intraoperatively in seven, including Type IIIb in five. No in-hospital deaths or major postoperative complications (Clavien-Dindo grades III-V) occurred after open conversion, although nine patients (25%) developed KDIGO Stage 1 acute kidney injury. Eight deaths from confirmed aneurysm rupture and four unexplained sudden deaths occurred among patients managed without open conversion.\n\nCONCLUSIONS: Patients who developed ≥10 mm aneurysm sac enlargement after EVAR typically showed progressive sac growth over several years, often with Type II endoleak, recurrent endoleak after embolization, or occult Type IIIb endoleak identified only at open conversion. Clinical courses ranged from persistent enlargement to rupture, particularly among older patients managed without surgery. Open conversion remains an important diagnostic and therapeutic option when anatomical limitations or recurrent endoleaks prevent durable endovascular control.",
+      "journalIssns": [
+        "1097-6809",
+        "0741-5214"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-10",
+      "journal": "Journal of vascular surgery",
+      "journalMetrics": {
+        "journalId": "jvs",
+        "impactFactor": {
+          "value": 3.9,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 129,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": {
+          "zone": 2,
+          "year": 2025,
+          "scope": "major",
+          "verified": true,
+          "sourceId": "pvd-2025",
+          "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+          "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+        }
+      },
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Imaging / Diagnosis"
+      ],
+      "studyTypeTags": [],
+      "relevance": "high",
+      "score": 7,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
+      "summaryZh": "主要内容涉及血管腔内修复。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166840/",
+      "doi": "10.1016/j.jvs.2026.11.054"
     },
     {
       "pmid": "43160595",
@@ -718,6 +1068,23 @@
       "url": "https://clinicaltrials.gov/study/NCT02089607"
     },
     {
+      "nctId": "NCT07982754",
+      "title": "A Multi-center, Registry-based Randomized, Double-blinded Parallel Group Study to Compare the Effect of PROlonged VErsus Conventional Balloon Inflation Time in PAD Patients Undergoing Endovascular Revascularization in the Femoropopliteal Segment (PROVE-PAD).",
+      "source": "ClinicalTrials.gov",
+      "date": "2026-12-09",
+      "topicTags": [
+        "PAD / CLTI",
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "studyType": "INTERVENTIONAL",
+      "enrollment": 680,
+      "reason": "尚未开始招募；介入性研究；主题：PAD / CLTI / Aortic Disease / Endovascular；计划入组 680；最近更新 2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07982754"
+    },
+    {
       "nctId": "NCT02050113",
       "title": "Complex Aortic Aneurysm Repair Using Physician Modified Endografts and Custom Made Devices",
       "source": "ClinicalTrials.gov",
@@ -813,22 +1180,6 @@
       "enrollment": 613,
       "reason": "正在招募；介入性研究；主题：Carotid Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 613；最近更新 2026-05-15",
       "url": "https://clinicaltrials.gov/study/NCT07556887"
-    },
-    {
-      "nctId": "NCT06218875",
-      "title": "Assessment of Long Term, Endovascular AAA Intervention Using the GORE® EXCLUDER® Conformable AAA Endoprosthesis or Iliac Branch Endoprosthesis",
-      "source": "ClinicalTrials.gov",
-      "date": "2026-11-12",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device"
-      ],
-      "status": "RECRUITING",
-      "studyType": "OBSERVATIONAL",
-      "enrollment": 2000,
-      "reason": "正在招募；主题：Aortic Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 2000；最近更新 2026-11-12",
-      "url": "https://clinicaltrials.gov/study/NCT06218875"
     }
   ],
   "clinicalTrials": [
@@ -882,6 +1233,23 @@
       "url": "https://clinicaltrials.gov/study/NCT02089607"
     },
     {
+      "nctId": "NCT07982754",
+      "title": "A Multi-center, Registry-based Randomized, Double-blinded Parallel Group Study to Compare the Effect of PROlonged VErsus Conventional Balloon Inflation Time in PAD Patients Undergoing Endovascular Revascularization in the Femoropopliteal Segment (PROVE-PAD).",
+      "source": "ClinicalTrials.gov",
+      "date": "2026-12-09",
+      "topicTags": [
+        "PAD / CLTI",
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device"
+      ],
+      "status": "NOT_YET_RECRUITING",
+      "studyType": "INTERVENTIONAL",
+      "enrollment": 680,
+      "reason": "尚未开始招募；介入性研究；主题：PAD / CLTI / Aortic Disease / Endovascular；计划入组 680；最近更新 2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07982754"
+    },
+    {
       "nctId": "NCT02050113",
       "title": "Complex Aortic Aneurysm Repair Using Physician Modified Endografts and Custom Made Devices",
       "source": "ClinicalTrials.gov",
@@ -977,22 +1345,6 @@
       "enrollment": 613,
       "reason": "正在招募；介入性研究；主题：Carotid Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 613；最近更新 2026-05-15",
       "url": "https://clinicaltrials.gov/study/NCT07556887"
-    },
-    {
-      "nctId": "NCT06218875",
-      "title": "Assessment of Long Term, Endovascular AAA Intervention Using the GORE® EXCLUDER® Conformable AAA Endoprosthesis or Iliac Branch Endoprosthesis",
-      "source": "ClinicalTrials.gov",
-      "date": "2026-11-12",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device"
-      ],
-      "status": "RECRUITING",
-      "studyType": "OBSERVATIONAL",
-      "enrollment": 2000,
-      "reason": "正在招募；主题：Aortic Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 2000；最近更新 2026-11-12",
-      "url": "https://clinicaltrials.gov/study/NCT06218875"
     }
   ],
   "manualReview": [
