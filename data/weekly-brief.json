@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2026-12-11T10:15:05.661Z",
+  "generatedAt": "2026-12-12T10:31:55.588Z",
   "period": {
-    "start": "2026-12-05",
-    "end": "2026-12-11"
+    "start": "2026-12-06",
+    "end": "2026-12-12"
   },
-  "dataUpdatedAt": "2026-12-11T10:15:05.661Z",
+  "dataUpdatedAt": "2026-12-12T10:31:55.588Z",
   "sourceUpdates": [
     {
       "name": "PubMed",
       "status": "success",
-      "count": 985,
-      "updatedAt": "2026-12-11T10:15:05.661Z"
+      "count": 932,
+      "updatedAt": "2026-12-12T10:31:55.588Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
-      "count": 771,
-      "updatedAt": "2026-12-11T10:15:05.661Z"
+      "count": 775,
+      "updatedAt": "2026-12-12T10:31:55.588Z"
     },
     {
       "name": "Guidelines",
       "status": "success",
       "count": 30,
-      "updatedAt": "2026-12-11T10:15:05.661Z"
+      "updatedAt": "2026-12-12T10:31:55.588Z"
     },
     {
       "name": "Devices / Regulatory",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-11T10:15:05.661Z"
+      "updatedAt": "2026-12-12T10:31:55.588Z"
     },
     {
       "name": "Safety",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-11T10:15:05.661Z"
+      "updatedAt": "2026-12-12T10:31:55.588Z"
     },
     {
       "name": "Weekly Brief",
       "status": "success",
       "count": 28,
-      "updatedAt": "2026-12-11T10:15:05.661Z"
+      "updatedAt": "2026-12-12T10:31:55.588Z"
     }
   ],
   "counts": {
-    "latestResearch": 985,
-    "highImpact": 422,
-    "chinaResearch": 187,
-    "clinicalTrials": 771,
+    "latestResearch": 932,
+    "highImpact": 391,
+    "chinaResearch": 181,
+    "clinicalTrials": 775,
     "guidelines": 30,
     "devices": 40,
     "safety": 40,
     "manualReview": 10,
     "totalBriefItems": 28
   },
-  "overviewZh": "本周自动汇总 985 篇 PubMed 文献、771 项进行中/招募中临床试验，并筛出 28 条重点简报条目。",
+  "overviewZh": "本周自动汇总 932 篇 PubMed 文献、775 项进行中/招募中临床试验，并筛出 28 条重点简报条目。",
   "topicTrends": [
     {
       "tag": "Endovascular",
-      "count": 419
+      "count": 376
     },
     {
       "tag": "Imaging / Diagnosis",
-      "count": 330
+      "count": 319
     },
     {
-      "tag": "Vascular Graft / Stent / Device",
+      "tag": "Venous Disease",
       "count": 193
     },
     {
       "tag": "China Research",
-      "count": 187
+      "count": 181
     },
     {
-      "tag": "Venous Disease",
-      "count": 182
+      "tag": "Vascular Graft / Stent / Device",
+      "count": 162
     },
     {
       "tag": "Aortic Disease",
-      "count": 175
+      "count": 146
     },
     {
       "tag": "PAD / CLTI",
-      "count": 121
+      "count": 111
     },
     {
       "tag": "Open Surgery",
-      "count": 86
+      "count": 82
     }
   ],
   "priorityReading": [
@@ -1349,19 +1349,6 @@
   ],
   "manualReview": [
     {
-      "title": "Editor's Choice - External Validation of a Prognostic Model for Survival of Patients With Abdominal Aortic Aneurysms Treated by Endovascular Aneurysm Repair.",
-      "source": "Guidelines",
-      "date": "2023-11-22",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device",
-        "Guideline / Consensus"
-      ],
-      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/37995960/"
-    },
-    {
       "title": "Health Literacy and Disease Knowledge of Patients With Peripheral Arterial Disease or Abdominal Aortic Aneurysm: A Scoping Review.",
       "source": "Guidelines",
       "date": "2024-03-27",
@@ -1398,6 +1385,19 @@
       ],
       "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Endovascular",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42811132/"
+    },
+    {
+      "title": "[Management of chronic limb-threatening ischemia in nonagenarian patients].",
+      "source": "Guidelines",
+      "date": "2026-12-01",
+      "topicTags": [
+        "PAD / CLTI",
+        "Endovascular",
+        "Imaging / Diagnosis",
+        "Guideline / Consensus"
+      ],
+      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；PAD / CLTI / Endovascular",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164132/"
     },
     {
       "title": "First in Human Aortic Aneurysm Sac Filling with AneuFix Injectable Polymer during Endovascular Aneurysm Repair.",
@@ -1480,19 +1480,6 @@
   ],
   "reviewQueue": [
     {
-      "title": "Editor's Choice - External Validation of a Prognostic Model for Survival of Patients With Abdominal Aortic Aneurysms Treated by Endovascular Aneurysm Repair.",
-      "source": "Guidelines",
-      "date": "2023-11-22",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device",
-        "Guideline / Consensus"
-      ],
-      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/37995960/"
-    },
-    {
       "title": "Health Literacy and Disease Knowledge of Patients With Peripheral Arterial Disease or Abdominal Aortic Aneurysm: A Scoping Review.",
       "source": "Guidelines",
       "date": "2024-03-27",
@@ -1529,6 +1516,19 @@
       ],
       "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Endovascular",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42811132/"
+    },
+    {
+      "title": "[Management of chronic limb-threatening ischemia in nonagenarian patients].",
+      "source": "Guidelines",
+      "date": "2026-12-01",
+      "topicTags": [
+        "PAD / CLTI",
+        "Endovascular",
+        "Imaging / Diagnosis",
+        "Guideline / Consensus"
+      ],
+      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；PAD / CLTI / Endovascular",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164132/"
     },
     {
       "title": "First in Human Aortic Aneurysm Sac Filling with AneuFix Injectable Polymer during Endovascular Aneurysm Repair.",
