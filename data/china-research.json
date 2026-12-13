@@ -1244,48 +1244,55 @@
     "source": "PubMed"
   },
   {
-    "pmid": "43143475",
-    "title": "Retraction notice to \"Predictive modeling of deep vein thrombosis risk in hospitalized patients: A Q-learning enhanced feature selection model\" [Computers in Biology and Medicine 175 (2024) 108447].",
-    "abstract": "",
-    "englishSummary": "",
-    "journal": "Computers in biology and medicine",
+    "pmid": "43175534",
+    "title": "Prediction of 90-Day Mortality Before and After Endovascular Treatment in Acute Ischemic Stroke: A Multicenter Derivation and External Validation Study.",
+    "abstract": "Background/Objectives: Despite advances in endovascular treatment (EVT), 90-day mortality remains substantial in patients with acute ischemic stroke (AIS) due to large-vessel occlusion (LVO). Existing models do not provide a simple, externally validated scoring framework for estimating mortality risk before EVT and reassessing it using procedural and postprocedural information. We therefore developed and externally validated two complementary point-based scores: the Pre-EVT and Post-EVT Scores. Methods: We retrospectively analyzed consecutive patients with LVO stroke treated with EVT at three centers from 2019 to 2024, using the Nanchang cohort for model development and the Jiujiang and Guangxi cohorts for external validation. Predictors of 90-day mortality were selected using LASSO and multivariable logistic regression. Integer points were assigned according to the regression coefficients to construct the Pre-EVT and Post-EVT Scores. Model performance was evaluated using discrimination and calibration measures, and bootstrap resampling was performed for internal validation. Results: The derivation and external validation cohorts included 1076 and 617 patients, of whom 307 (28.5%) and 154 (25.0%), respectively, died within 90 days. Six and nine predictors were retained for the Pre-EVT and Post-EVT Scores, respectively, yielding total scores ranging from 0 to 7 and 0 to 13 points. In the derivation cohort, the Pre-EVT and Post-EVT Scores achieved Area Under the ROC Curves (AUCs) of 0.756 (95% CI, 0.724-0.787) and 0.820 (95% CI, 0.793-0.847), respectively. Bootstrap internal validation yielded optimism-corrected AUCs of 0.728 and 0.792, respectively. In the external validation cohort, the corresponding AUCs were 0.730 (95% CI, 0.687-0.773) and 0.811 (95% CI, 0.773-0.849), with calibration slopes of 0.863 and 0.949, respectively. The Post-EVT Score demonstrated significantly higher discrimination than the Pre-EVT Score (ΔAUC = 0.081, 95% CI, 0.047-0.115; p < 0.001). Conclusions: In this multicenter study, we developed and externally validated two scores based on information available before EVT and during early postprocedural care. The Pre-EVT Score may support initial mortality risk stratification before treatment, whereas the Post-EVT Score may provide updated risk assessment using early postprocedural information, supporting stage-specific prognostic assessment and communication.",
+    "englishSummary": "Background/Objectives: Despite advances in endovascular treatment (EVT), 90-day mortality remains substantial in patients with acute ischemic stroke (AIS) due to large-vessel occlusion (LVO). Existing models do not provide a simple, externally validated scoring framework for estimating mortality risk before EVT and reassessing it using procedural and postprocedural information. We therefore developed and externally validated two complementary point-based scores: the Pre-EVT and Post-EVT Scores.",
+    "journal": "Journal of clinical medicine",
     "journalIssns": [
-      "1879-0534",
-      "0010-4825"
+      "2077-0383"
     ],
-    "publicationDate": "2026-12-06",
+    "publicationDate": "2026-12-05",
     "publicationDatePrecision": "day",
     "authors": [
-      "Li R",
-      "Chen S",
-      "Xia J",
-      "Zhou H",
-      "Shen Q",
-      "Li Q",
-      "Dong Q"
+      "Chen D",
+      "Lu Z",
+      "Zheng T",
+      "Yu Q",
+      "Li G",
+      "Su Y",
+      "Fang P",
+      "Qin C",
+      "Lin J"
     ],
     "affiliations": [
-      "Department of General Surgery, The Second Affiliated Hospital of Shanghai University (Wenzhou Central Hospital), Wenzhou, Zhejiang, 325000, China.",
-      "Department of Gastrointestinal Surgery, The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, 325000, China.",
-      "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China."
+      "Department of Neurology, The First Affiliated Hospital of Guangxi Medical University, Nanning 530021, China.",
+      "Department of Neurology, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang 330006, China.",
+      "Department of Neurology, The First People's Hospital of Jiujiang, Jiujiang 332000, China."
     ],
-    "doi": "10.1016/j.compbiomed.2026.112120",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43143475/",
+    "doi": "10.3390/jcm15239583",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175534/",
     "publicationTypes": [
-      "Published Erratum"
+      "Journal Article"
     ],
     "topicTags": [
-      "Venous Disease",
+      "Endovascular",
       "China Research"
     ],
-    "studyTypeTags": [],
-    "relevance": "low",
-    "score": 2,
+    "studyTypeTags": [
+      "Cohort"
+    ],
+    "relevance": "high",
+    "score": 11,
     "scoreReasons": [
+      "+3 title vascular surgery topic: endovascular",
+      "+2 clinical evidence design: cohort",
+      "+2 human study: patients",
+      "+2 treatment or prognosis relevance: treatment",
       "+2 China affiliation: China"
     ],
     "isChinaResearch": true,
-    "summaryZh": "这篇文献聚焦深静脉血栓。主要内容涉及风险预测模型或评分。未提供摘要，方法与结果需查阅原文。",
+    "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。主要内容涉及死亡风险或生存结局。",
     "source": "PubMed"
   },
   {
@@ -1434,139 +1441,6 @@
     ],
     "isChinaResearch": true,
     "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。主要内容涉及取栓治疗、风险预测模型或评分、功能恢复。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "43143138",
-    "title": "Constrain First, Expand Later: A Distal Constraining Technique for a Physician Modified Endograft in Distal Post-dissection Aortic Aneurysm Repair.",
-    "abstract": "",
-    "englishSummary": "",
-    "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
-    "journalIssns": [
-      "1532-2165",
-      "1078-5884"
-    ],
-    "publicationDate": "2026-12-05",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Qiu S",
-      "Zhang Y",
-      "Fang H",
-      "Wang L"
-    ],
-    "affiliations": [
-      "Department of Vascular Surgery, Zhongshan Hospital, Fudan University, Shanghai, China; Vascular Surgery Institute of Fudan University, Shanghai, China; National Clinical Research Center for Interventional Medicine, Shanghai, China.",
-      "Department of Vascular Surgery, Zhongshan Hospital, Fudan University, Shanghai, China; Vascular Surgery Institute of Fudan University, Shanghai, China; National Clinical Research Center for Interventional Medicine, Shanghai, China. Electronic address: wang.lixin@zs-hospital.sh.cn."
-    ],
-    "doi": "10.1016/j.ejvs.2026.12.005",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43143138/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Aortic Disease",
-      "Endovascular",
-      "Vascular Graft / Stent / Device",
-      "China Research"
-    ],
-    "studyTypeTags": [],
-    "relevance": "medium",
-    "score": 5,
-    "scoreReasons": [
-      "+3 title vascular surgery topic: aortic aneurysm",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "这篇文献聚焦主动脉夹层与支架或腔内移植物。未提供摘要，方法与结果需查阅原文。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "43142258",
-    "title": "First-in-Man Experience With a Novel False Lumen Occlusion Device for Chronic Aortic Dissection: A Safety and Feasibility Pilot Study.",
-    "abstract": "OBJECTIVE: To evaluate feasibility and safety of a novel morphology-adaptive false lumen (FL) occlusion device in patients with chronic aortic dissection treated with thoracic endovascular aortic repair.\n\nMETHODS: This is a prospective, single-center, non-randomized early feasibility study. This study selectively enrolled patients with chronic aortic dissection at China PLA General Hospital from July 2023 to March 2024. Patients in acute or subacute phase or those without aneurysmal dilation of the aorta were excluded. The novel FL occlusion device consists of a nitinol wire frame integrated with a flow-disrupting membrane to acquire conformable FL sealing and positive aortic remodeling. The primary endpoints were technical success (successful device deployment) and clinical success (complete FL thrombosis). The secondary endpoints included aortic remodeling, 12-month mortality, and 30-day major adverse events. Follow-up assessments were performed before discharge and at 1, 6, and 12 months.\n\nRESULTS: A total of 11 patients were enrolled in this study, 6 patients had type A aortic dissection and 5 patients had type B aortic dissection. The mean age was 50.8 ± 7.8 years. The maximum aortic diameter was 49.5 ± 8.7 mm, and the median time from the index dissection event to study enrollment was 52.3 (range, 3.3-231.8) months. All patients have completed the 12-month follow-up. Technical success was achieved in 10 patients. There was no death at 1 year. Clinical success was achieved in 10 patients at the 12-month follow-up. All patients achieved positive aortic remodeling at 1 year. Patients without true lumen stent-graft implantation also demonstrate true lumen expansion and FL regression at the level of FL occluder implantation.\n\nCONCLUSION: The Endoseal FL occluder demonstrates an acceptable safety and feasibility profile with high technical success and aortic remodeling rates. A large multicenter study is warranted to further validate the safety and effectiveness.Clinical ImpactThis prospective early feasibility study of the novel Endoseal occluder in 11 patients with chronic aortic dissection demonstrated a 90.9% technical success rate, 0% mortality, and 100% aortic remodeling at 1 year. True lumen expansion occurred even without proximal stent-grafting. While the overall maximum aortic diameter did not significantly decrease at 12 months, favorable changes in true lumen and false lumen (FL) diameters were observed. These results indicate that this morphology-adaptive device appears feasible and showed an acceptable early safety profile for achieving complete FL thrombosis and positive remodeling. However, these preliminary findings warrant further investigation in larger studies with longer follow-up.",
-    "englishSummary": "OBJECTIVE: To evaluate feasibility and safety of a novel morphology-adaptive false lumen (FL) occlusion device in patients with chronic aortic dissection treated with thoracic endovascular aortic repair. METHODS: This is a prospective, single-center, non-randomized early feasibility study. This study selectively enrolled patients with chronic aortic dissection at China PLA General Hospital from July 2023 to March 2024.",
-    "journal": "Journal of endovascular therapy : an official journal of the International Society of Endovascular Specialists",
-    "journalIssns": [
-      "1545-1550",
-      "1526-6028"
-    ],
-    "publicationDate": "2026-12-05",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Rong D",
-      "Zhang H",
-      "Zhang T",
-      "Ge Y",
-      "Liu F",
-      "Xiong J",
-      "Guo W"
-    ],
-    "affiliations": [
-      "Department of Vascular and Endovascular Surgery, Chinese PLA General Hospital, Beijing, P.R. China.",
-      "School of Medicine, Nankai University, Tianjin, P.R. China."
-    ],
-    "doi": "10.1177/15266028261509155",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43142258/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Aortic Disease",
-      "Endovascular",
-      "Vascular Graft / Stent / Device",
-      "China Research"
-    ],
-    "studyTypeTags": [],
-    "relevance": "high",
-    "score": 11,
-    "scoreReasons": [
-      "+3 title vascular surgery topic: aortic dissection",
-      "+2 clinical evidence design: randomized",
-      "+2 human study: patients",
-      "+2 treatment or prognosis relevance: device",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "这篇文献聚焦主动脉夹层。主要内容涉及血管通畅性、狭窄或闭塞。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "43140347",
-    "title": "Graphical abstract discrepancies regarding Janus kinase inhibitor safety in atopic dermatitis.",
-    "abstract": "",
-    "englishSummary": "",
-    "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
-    "journalIssns": [
-      "1468-3083",
-      "0926-9959"
-    ],
-    "publicationDate": "2026-12-05",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Lee DD",
-      "Li CY"
-    ],
-    "affiliations": [
-      "Department of Dermatology, Taipei Veterans General Hospital, Taipei, Taiwan.",
-      "Department of Dermatology, School of Medicine, National Yang Ming Chiao Tung University, Taipei, Taiwan.",
-      "Institute of Brain Science, National Yang Ming Chiao Tung University, Taipei, Taiwan."
-    ],
-    "doi": "10.1111/jdv.70900",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43140347/",
-    "publicationTypes": [
-      "Letter"
-    ],
-    "topicTags": [
-      "China Research"
-    ],
-    "studyTypeTags": [],
-    "relevance": "low",
-    "score": 2,
-    "scoreReasons": [
-      "+2 China affiliation: Taiwan"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "目前仅有题名，暂无法可靠概括研究内容。未提供摘要，方法与结果需查阅原文。",
     "source": "PubMed"
   },
   {
@@ -1952,61 +1826,6 @@
     ],
     "isChinaResearch": true,
     "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "43133487",
-    "title": "Development and internal validation of a nomogram for venous thromboembolism risk stratification in critically ill patients with viral pneumonia.",
-    "abstract": "BACKGROUND: Viral pneumonia, including COVID-19, confers a substantially elevated risk of venous thromboembolism (VTE). Existing scores such as Padua and Caprini were not derived in this population and discriminate poorly in critically ill patients, and no tool currently supports rapid identification of patients at higher risk who may require intensified VTE surveillance. We aimed to develop and internally validate a laboratory-based triage model for VTE risk in critically ill patients with viral pneumonia.\n\nMETHODS: In a retrospective cohort from MIMIC-IV, adults (18-89 years) with viral pneumonia admitted to the ICU within 24 h of hospital arrival were included; prior VTE and > 20% missing candidate predictors were excluded. Admission variables were screened by LASSO across five multiply imputed datasets, and variables retained in ≥ 3 imputations entered multivariable logistic regression with coefficients pooled by Rubin's rules. Discrimination (bootstrap optimism-corrected AUC), calibration (slope and Hosmer-Lemeshow test), and clinical utility (decision curve analysis) were assessed, with a complete-case sensitivity analysis.\n\nRESULTS: Among 811 patients, 73 (9.0%) developed VTE. The final model comprised four routinely available admission indices: platelet count, activated partial thromboplastin time (APTT), white blood cell count (WBC) and bicarbonate. The optimism-corrected AUC was 0.656 (apparent AUC 0.672, 95% CI 0.610-0.735), with a calibration slope of 0.839 and adequate fit (Hosmer-Lemeshow P = 0.463). At the Youden-optimal threshold (0.079), the model achieved a sensitivity of 0.712 and a negative predictive value of 0.951; it demonstrated utility as a risk stratification tool. Decision curve analysis showed net benefit at low threshold probabilities, and complete-case analysis yielded similar results (AUC 0.682).\n\nCONCLUSION: A nomogram built from four routine admission laboratory values offers a practical tool for early VTE risk stratification in critically ill patients with viral pneumonia, which may help identify individuals who warrant closer surveillance. Prospective multicenter validation is warranted before clinical adoption.",
-    "englishSummary": "BACKGROUND: Viral pneumonia, including COVID-19, confers a substantially elevated risk of venous thromboembolism (VTE). Existing scores such as Padua and Caprini were not derived in this population and discriminate poorly in critically ill patients, and no tool currently supports rapid identification of patients at higher risk who may require intensified VTE surveillance. We aimed to develop and internally validate a laboratory-based triage model for VTE risk in critically ill patients with viral pneumonia.",
-    "journal": "Thrombosis journal",
-    "journalIssns": [
-      "1477-9560"
-    ],
-    "publicationDate": "2026-12-02",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Liu D",
-      "Wang X",
-      "Zhang X",
-      "Jiang F",
-      "Zhang J",
-      "Yang B",
-      "Li X",
-      "Fan X",
-      "Li H",
-      "Sun Y",
-      "Gou R",
-      "Tan D",
-      "Wu Y"
-    ],
-    "affiliations": [
-      "Clinical Pharmacy Office, Baoji Central Hospital, Baoji, Shaanxi, China.",
-      "Clinical Pharmacy Office, Baoji Central Hospital, Baoji, Shaanxi, China. 13759779257@163.com."
-    ],
-    "doi": "10.1186/s12959-026-00949-3",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43133487/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Venous Disease",
-      "Imaging / Diagnosis",
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "Cohort",
-      "Basic Research"
-    ],
-    "relevance": "high",
-    "score": 6,
-    "scoreReasons": [
-      "+2 clinical evidence design: cohort",
-      "+2 human study: patients",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "这篇文献聚焦静脉血栓栓塞。主要内容涉及风险预测模型或评分。",
     "source": "PubMed"
   },
   {
@@ -2479,52 +2298,6 @@
       "+2 human study: patients",
       "+2 treatment or prognosis relevance: treatment",
       "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "43098007",
-    "title": "Radiation dose perturbations associated with plastic and metallic tracheostomy tubes: a phantom study.",
-    "abstract": "OBJECTIVE: To evaluate mucosal dose perturbations from Polyvinyl Chloride (PVC) and metallic tracheostomy tubes during radiotherapy, and Treatment Planning System (TPS) calculation accuracy against Thermoluminescent Dosimeter (TLD) measurements.\n\nMETHODS: A customized head-and-neck PMMA phantom evaluated mucosal doses across three conditions (no tube, PVC tube, metallic tube) using 6-MV photon beams under Anterior-Posterior (AP), Parallel-opposed (AP‒PA), and central-block configurations. Doses were measured at five paired points above (A1-E1) and below (A2-E2) the tube using ultrathin TLDs and compared with TPS (Eclipse AAA algorithm) calculations. Pairwise comparisons utilized paired Student'st-tests with Bonferroni correction (padj < 0.05).\n\nRESULTS: TLD measurements revealed marked dose escalation with metallic tubes. Under AP delivery, upper mucosal dose was significantly higher for metallic than PVC tubes (227.82 ± 11.45 vs. 203.04 ± 8.17 cGy; padj < 0.01). Under AP/PA delivery, metallic tubes induced substantial bilateral dose enhancements on upper (258.12 ± 9.68 vs. 204.68 ± 6.94 cGy; padj < 0.01; peak +38.79%) and lower surfaces (255.66 ± 20.31 vs. 199.82 ± 5.15 cGy; padj < 0.05). Central block delivery effectively suppressed surface doses (<12 cGy) without differences. The TPS with AAA algorithm predicted deterministic variations within only 1%-3%, severely underestimating the empirical interface hyperdosage.\n\nCONCLUSION: Metallic tracheostomy tubes induce substantial mucosal dose perturbations underestimated by the AAA algorithm, indicating they are ill-suited for radiotherapy. When clinically feasible, substituting metallic tubes with plastic alternatives is recommended prior to irradiation. If exchange is contraindicated, clinicians must remain vigilant regarding unmodeled mucosal hyperdosage.",
-    "englishSummary": "OBJECTIVE: To evaluate mucosal dose perturbations from Polyvinyl Chloride (PVC) and metallic tracheostomy tubes during radiotherapy, and Treatment Planning System (TPS) calculation accuracy against Thermoluminescent Dosimeter (TLD) measurements. METHODS: A customized head-and-neck PMMA phantom evaluated mucosal doses across three conditions (no tube, PVC tube, metallic tube) using 6-MV photon beams under Anterior-Posterior (AP), Parallel-opposed (AP‒PA), and central-block configurations. Doses were measured at five paired points above (A1-E1) and below (A2-E2) the tube using ultrathin TLDs and compared with TPS (Eclipse AAA algorithm) calculations.",
-    "journal": "Brazilian journal of otorhinolaryngology",
-    "journalIssns": [
-      "1808-8686"
-    ],
-    "publicationDate": "2026-11-26",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Yen TY",
-      "Lien KY",
-      "Fu HM",
-      "Lin CF",
-      "Lee JC",
-      "Hsu SM"
-    ],
-    "affiliations": [
-      "MacKay Memorial Hospital, Department of Radiation Oncology, Taipei, Taiwan; MacKay Memorial Hospital, Hospice and Palliative Care Center, Taipei, Taiwan; MacKay Medical University, Department of Medicine, Taipei, Taiwan; MacKay Junior College of Nursing, Medicine and Management, Department of Death Care Service, Taipei, Taiwan; National Yang Ming Chiao Tung University, Department of Biomedical Imaging and Radiological Sciences, Taipei, Taiwan.",
-      "National Yang Ming Chiao Tung University, Department of Biomedical Imaging and Radiological Sciences, Taipei, Taiwan; Koo Foundation Sun Yat-Sen Cancer Center, Department of Radiation Oncology, Taipei, Taiwan.",
-      "MacKay Memorial Hospital, Department of Radiation Oncology, Taipei, Taiwan; National Yang Ming Chiao Tung University, Department of Biomedical Imaging and Radiological Sciences, Taipei, Taiwan.",
-      "Mackay Memorial Hospital, Department of Otolaryngology and Head & Neck Surgery, Taipei, Taiwan.",
-      "National Yang Ming Chiao Tung University, Department of Biomedical Imaging and Radiological Sciences, Taipei, Taiwan. Electronic address: smhsu@nycu.edu.tw."
-    ],
-    "doi": "10.1016/j.bjorl.2026.101958",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43098007/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Imaging / Diagnosis",
-      "China Research"
-    ],
-    "studyTypeTags": [],
-    "relevance": "medium",
-    "score": 4,
-    "scoreReasons": [
-      "+2 treatment or prognosis relevance: treatment",
-      "+2 China affiliation: Taiwan"
     ],
     "isChinaResearch": true,
     "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
@@ -3214,57 +2987,6 @@
     "source": "PubMed"
   },
   {
-    "pmid": "43135532",
-    "title": "Short- and mid-term outcomes of the off-the-shelf G-Branch endograft for chronic post-dissection thoracoabdominal aortic aneurysm: a single-center retrospective study.",
-    "abstract": "BACKGROUND: Fenestrated and branched endovascular repair has been used to treat chronic post-dissection thoracoabdominal aortic aneurysm (PD-TAAA), but outcomes with the off-the-shelf G-Branch endograft remain uncertain. This study evaluated short- and medium-term outcomes after repair with this endograft.\n\nMETHODS: Data for patients with chronic PD-TAAA treated using the G-Branch endograft system at a high-volume Chinese centre between August 2022 and June 2025 were retrospectively analysed. Data collection covered baseline clinical and anatomical features, procedural details, and outcomes during follow-up. The primary objective was to determine the intraoperative technical success rate during the index procedure and the incidence of major adverse events (MAEs) within 30 days. Secondary endpoints comprised all-cause mortality, secondary re-intervention rate, endoleak occurrence, and target vessel patency rate.\n\nRESULTS: Twenty-five patients were treated with the G-Branch endograft system for chronic PD-TAAA during the study period. The mean patient age was 59.3±8.5 years, and 20/25 patients (80.0%) were male. The technical success rate was in all 25 patients (100%). Thirty-day mortality was 1/25 (4.0%), and spinal cord ischaemia (SCI) occurred at a rate of 2/25 (8.0%). The mean follow-up duration was 29.5±13.7 months, with estimated 12- and 36-month survival rates of 92.0% and 87.8%, respectively. The estimated target vessel patency rate was 98.9% at 12 months and 96.5% at 36 months. The unplanned secondary re-intervention rate was 4/25 (16.0%).\n\nCONCLUSIONS: The G-Branch technique is a feasible option for endovascular repair of PD-TAAA. This study demonstrates that this novel endograft system has a high technical success rate with low perioperative mortality, and favourable early and mid-term outcomes. Large-scale, multicentre studies with long-term follow-up are required to confirm the durability of this device and its clinical outcomes.",
-    "englishSummary": "BACKGROUND: Fenestrated and branched endovascular repair has been used to treat chronic post-dissection thoracoabdominal aortic aneurysm (PD-TAAA), but outcomes with the off-the-shelf G-Branch endograft remain uncertain. This study evaluated short- and medium-term outcomes after repair with this endograft. METHODS: Data for patients with chronic PD-TAAA treated using the G-Branch endograft system at a high-volume Chinese centre between August 2022 and June 2025 were retrospectively analysed.",
-    "journal": "Annals of cardiothoracic surgery",
-    "journalIssns": [
-      "2225-319X"
-    ],
-    "publicationDate": "2026-11-23",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Zhang H",
-      "Zhu Y",
-      "Ge Y",
-      "Wei R",
-      "Rong D",
-      "Xu Y",
-      "Jia X",
-      "Xiong J",
-      "Zhang M",
-      "Guo W"
-    ],
-    "affiliations": [
-      "Department of Vascular Surgery, The First Medical Center, Chinese PLA General Hospital, Beijing, China.",
-      "Medical School of Chinese PLA, Beijing, China."
-    ],
-    "doi": "10.21037/acs-2026-0411",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43135532/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Aortic Disease",
-      "Endovascular",
-      "Vascular Graft / Stent / Device",
-      "China Research"
-    ],
-    "studyTypeTags": [],
-    "relevance": "high",
-    "score": 9,
-    "scoreReasons": [
-      "+3 title vascular surgery topic: aortic aneurysm",
-      "+2 human study: patients",
-      "+2 treatment or prognosis relevance: intervention",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "这篇文献聚焦主动脉夹层与支架或腔内移植物。",
-    "source": "PubMed"
-  },
-  {
     "pmid": "43169692",
     "title": "Plug-based versus suture-based vascular closure devices in large-bore femoral access for endovascular repair: a systematic review and meta-analysis.",
     "abstract": "OBJECTIVE: The optimal choice between plug-based (MANTA) and suture-based (ProGlide/ProStyle) vascular closure devices for large-bore femoral access in endovascular repair remains unclear. This systematic review and meta-analysis compared the safety and efficacy of the two devices specifically in this population.\n\nMETHODS: We systematically searched PubMed, Embase, and the Cochrane Library from inception to August 1, 2026, for relevant studies. The primary outcome was technical success. Secondary outcomes included vascular complications, post-procedural bleeding or hematoma, pseudoaneurysm, and surgical intervention. Pooled odds ratios (OR) with 95% confidence intervals (CI) were calculated using random-effects models.\n\nRESULTS: Six retrospective cohort studies involving 1,691 access sites were included. Patient numbers were reported in only three studies (445 patients in total), whereas the remaining studies reported access-site numbers only or did not provide procedure-specific patient data. Technical success was assessed in 1,630 sites (936 MANTA, 694 ProGlide/ProStyle): 91.9% (860/936) vs. 90.9% (631/694), with no statistically significant difference (OR 1.01, 95% CI 0.55-1.88, p = 0.96). Moderate heterogeneity was observed (I 2 = 54%). No statistically significant differences were detected between the two groups in terms of vascular complications (1,519 sites; OR 0.91, 95% CI 0.46-1.79), post-procedural bleeding or hematoma (1,167 sites; OR 0.70, 95% CI 0.40-1.22), pseudoaneurysm (1,630 sites; OR 1.07, 95% CI 0.47-2.42), or surgical intervention (1,630 sites; OR 1.08, 95% CI 0.69-1.68). No heterogeneity was detected for any secondary outcome (I 2 = 0%).\n\nCONCLUSION: No statistically significant difference in efficacy or safety was detected between MANTA and ProGlide/ProStyle for large-bore transfemoral endovascular repair. Given the retrospective design, limited studies, and very low certainty of evidence, the results should be considered exploratory and warrant prospective confirmatison.\n\nSYSTEMATIC REVIEW REGISTRATION: www.crd.york.ac.uk/PROSPERO, identifier CRD420261463536.",
@@ -3749,103 +3471,96 @@
     "source": "PubMed"
   },
   {
-    "pmid": "43134805",
-    "title": "Predictors of endovascular treatment failure in heavily calcified lower extremity arterial disease: a vascular surgery perspective.",
-    "abstract": "Heavily calcified infrainguinal peripheral artery disease remains a major challenge for endovascular therapy, particularly in patients with chronic limb-threatening ischemia. Despite ongoing advances in endovascular techniques and devices, severe arterial calcification continues to drive procedural failure, early loss of patency, repeated reinterventions, and suboptimal limb outcomes. Accumulating evidence indicates that calcification phenotype-especially circumferential, long-segment, and multilevel involvement-plays a central role in guidewire crossing difficulty, inadequate luminal expansion, recoil, stent underexpansion, and accelerated restenosis, with these risks being most pronounced in infrapopliteal interventions and in patients with diabetes or chronic kidney disease. Although emerging vessel preparation technologies and intravascular imaging guidance have improved procedural performance, angiographic success frequently fails to translate into durable clinical benefit in severely calcified disease. Here, we review recent evidence on the assessment of arterial calcification, its mechanistic links to endovascular treatment failure, and its impact on limb-based outcomes, and we propose a vascular surgery-oriented, calcification-aware framework to support strategy selection, escalation, and timely conversion to hybrid or bypass revascularization to improve durability and limb salvage.",
-    "englishSummary": "Heavily calcified infrainguinal peripheral artery disease remains a major challenge for endovascular therapy, particularly in patients with chronic limb-threatening ischemia. Despite ongoing advances in endovascular techniques and devices, severe arterial calcification continues to drive procedural failure, early loss of patency, repeated reinterventions, and suboptimal limb outcomes. Accumulating evidence indicates that calcification phenotype-especially circumferential, long-segment, and multilevel involvement-plays a central role in guidewire crossing difficulty, inadequate luminal expansion, recoil, stent underexpansion, and accelerated restenosis, with these risks being most pronounced in infrapopliteal interventions and in patients with diabetes or chronic kidney disease.",
-    "journal": "Frontiers in cardiovascular medicine",
+    "pmid": "43175963",
+    "title": "Single-Cell Profiling Identifies FABP5+ Macrophages in Hyperlipidemia-Associated Abdominal Aortic Aneurysm.",
+    "abstract": "Abdominal aortic aneurysm (AAA) is a progressive vascular disease for which effective pharmacological therapies remain limited. Hyperlipidemia is an important risk factor for AAA; however, the cellular heterogeneity of hyperlipidemia-related aneurysmal disease, particularly the roles of distinct macrophage populations, remains incompletely understood. Here, we investigated aortic cellular heterogeneity in a murine AAA model established by adeno-associated virus serotype 8 (AAV8)-mediated PCSK9D377Y overexpression, Western diet feeding, and angiotensin II infusion. We integrated single-cell RNA sequencing with publicly available murine and human datasets and tissue immunofluorescence to characterize cell populations associated with aneurysmal disease. Single-cell profiling revealed extensive immune and stromal remodeling and identified a distinct FABP5+ macrophage population in aneurysmal aortas. FABP5+ macrophages exhibited transcriptional features associated with inflammatory responses and extracellular matrix remodeling. Trajectory analysis suggested a transcriptional continuum from monocytes toward FABP5+ macrophages, whereas NicheNet analysis predicted potential interactions between FABP5+ macrophages and vascular smooth muscle cells, fibroblasts, and endothelial cells. FABP5+ macrophages were also detected in independent murine AAA datasets and human AAA tissues. To explore the therapeutic relevance of FABP5, we evaluated systemic treatment with the FABP5 inhibitor SBFI-26. SBFI-26 treatment was associated with reduced aneurysm formation and aortic dilation, preservation of elastic lamellar integrity, and decreased expression of genes related to inflammation and matrix remodeling. Collectively, these findings identify FABP5+ macrophages as a macrophage population associated with hyperlipidemia-related AAA and support further investigation of FABP5 inhibition as a potential therapeutic strategy for aneurysmal disease.",
+    "englishSummary": "Abdominal aortic aneurysm (AAA) is a progressive vascular disease for which effective pharmacological therapies remain limited. Hyperlipidemia is an important risk factor for AAA; however, the cellular heterogeneity of hyperlipidemia-related aneurysmal disease, particularly the roles of distinct macrophage populations, remains incompletely understood. Here, we investigated aortic cellular heterogeneity in a murine AAA model established by adeno-associated virus serotype 8 (AAV8)-mediated PCSK9D377Y overexpression, Western diet feeding, and angiotensin II infusion.",
+    "journal": "International journal of molecular sciences",
     "journalIssns": [
-      "2297-055X"
+      "1422-0067"
     ],
-    "publicationDate": "2026-11-19",
+    "publicationDate": "2026-11-21",
     "publicationDatePrecision": "day",
     "authors": [
-      "Liu J",
-      "Chen Z",
-      "Sun H",
-      "Cui Z",
-      "Lin R"
+      "Yang W",
+      "Liu G",
+      "Li F",
+      "Xiang W",
+      "Zheng Y",
+      "Wang L"
     ],
     "affiliations": [
-      "Department of Vascular Surgery, Beijing Haidian Hospital, Beijing, China."
+      "Department of Vascular Surgery, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100730, China.",
+      "Department of Cardiology, Xuanwu Hospital, Capital Medical University, Beijing 100053, China.",
+      "Department of Vascular Surgery, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital, Chinese Academy of Medical Science and Peking Union Medical College, Beijing 100730, China.",
+      "Department of Nutrition and Food Hygiene, Beijing Key Laboratory of Environment and Aging, School of Public Health, Capital Medical University, Beijing 100069, China."
     ],
-    "doi": "10.3389/fcvm.2026.1857180",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43134805/",
+    "doi": "10.3390/ijms272310520",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175963/",
+    "publicationTypes": [
+      "Journal Article"
+    ],
+    "topicTags": [
+      "Aortic Disease",
+      "China Research"
+    ],
+    "studyTypeTags": [
+      "Basic Research"
+    ],
+    "relevance": "high",
+    "score": 9,
+    "scoreReasons": [
+      "+3 title vascular surgery topic: aortic aneurysm",
+      "+2 human study: human",
+      "+2 treatment or prognosis relevance: treatment",
+      "+2 China affiliation: China"
+    ],
+    "isChinaResearch": true,
+    "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及单细胞或空间转录组分析。",
+    "source": "PubMed"
+  },
+  {
+    "pmid": "43175102",
+    "title": "Accessible Biomarkers Beyond Conventional Lipids in Peripheral Artery Disease and Carotid Atherosclerosis: A Critical Narrative Review.",
+    "abstract": "Indices derived from routine blood tests, together with high-sensitivity C-reactive protein and lipoprotein(a), are increasingly studied as accessible markers for risk prediction in peripheral artery disease (PAD). Their purpose is to identify patients at higher cardiovascular and limb risk beyond conventional lipid measurements; measuring them does not itself reduce that risk. Drawing on PubMed/MEDLINE searches and reference lists (2014-2026), we critically reviewed blood count-derived ratios, the C-reactive protein-to-albumin ratio, nutritional-inflammatory scores, the triglyceride-glucose index, and lipoprotein(a) in PAD, chronic limb-threatening ischemia, and, briefly, carotid disease. Most markers are associated with mortality, amputation, or major adverse events, and several have been pooled in meta-analyses. The evidence is nonetheless weaker than the number of publications suggests. Endpoints and cut-offs vary, many cohorts are small and retrospective, and some pooled estimates rest on arterial stiffness or only two cohorts. Added predictive value has been tested mainly outside PAD, e.g., by adding the neutrophil-to-lymphocyte ratio to the Framingham Risk Score or lipoprotein(a) to primary-prevention algorithms, and the gains were small. None of the reviewed studies showed that an index improves on limb-specific staging or that biomarker-guided care changes outcomes. For now, these indices are candidates for prognostic research, not tools for treatment decisions.",
+    "englishSummary": "Indices derived from routine blood tests, together with high-sensitivity C-reactive protein and lipoprotein(a), are increasingly studied as accessible markers for risk prediction in peripheral artery disease (PAD). Their purpose is to identify patients at higher cardiovascular and limb risk beyond conventional lipid measurements; measuring them does not itself reduce that risk. Drawing on PubMed/MEDLINE searches and reference lists (2014-2026), we critically reviewed blood count-derived ratios, the C-reactive protein-to-albumin ratio, nutritional-inflammatory scores, the triglyceride-glucose index, and lipoprotein(a) in PAD, chronic limb-threatening ischemia, and, briefly, carotid disease.",
+    "journal": "Journal of clinical medicine",
+    "journalIssns": [
+      "2077-0383"
+    ],
+    "publicationDate": "2026-11-21",
+    "publicationDatePrecision": "day",
+    "authors": [
+      "Urcun YS",
+      "Guo F",
+      "Keese M"
+    ],
+    "affiliations": [
+      "Department of Vascular Surgery, SLK-Kliniken Heilbronn, 74078 Heilbronn, Germany.",
+      "Thyroid and Galactophore and Vascular Surgery Department, Ba'nan Hospital Affiliated to Chongqing Medical University, Chongqing 401320, China."
+    ],
+    "doi": "10.3390/jcm15239146",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175102/",
     "publicationTypes": [
       "Journal Article",
       "Review"
     ],
     "topicTags": [
       "PAD / CLTI",
-      "Endovascular",
-      "Open Surgery",
-      "Vascular Graft / Stent / Device",
-      "Imaging / Diagnosis",
       "China Research"
     ],
     "studyTypeTags": [
       "Review"
     ],
     "relevance": "high",
-    "score": 9,
+    "score": 6,
     "scoreReasons": [
-      "+3 title vascular surgery topic: vascular surgery",
       "+2 human study: patients",
       "+2 treatment or prognosis relevance: treatment",
       "+2 China affiliation: China"
     ],
     "isChinaResearch": true,
-    "summaryZh": "这篇综述聚焦血管疾病及其治疗。主要内容涉及风险预测模型或评分。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "43134505",
-    "title": "Case Report: New-onset type B aortic dissection after chemoimmunotherapy and lung resection for small-cell lung cancer.",
-    "abstract": "BACKGROUND: Aortic dissection can emerge during multimodal cancer treatment without typical symptoms or preceding aortic dilatation. We report a new-onset type B dissection detected during postoperative reassessment after chemoimmunotherapy and lung resection for small-cell lung cancer.\n\nCASE DESCRIPTION: A 56-year-old woman with cT4N1M0 small-cell lung cancer and radiologically assessed left pulmonary artery involvement received two cycles of adebrelimab, etoposide, and cisplatin, followed by video-assisted thoracoscopic left upper lobectomy. The outside pathology report described a major pathological response, negative margins, and no tumor in 24 examined lymph nodes. Contrast-enhanced computed tomography (CT) 28 days after surgery revealed a Stanford type B aortic dissection with focal adventitial discontinuity, without documented chest or back pain. Neither pretreatment nor preoperative imaging showed a definite dissection. Concern for rupture prompted thoracic endovascular aortic repair. The intimal entry tear was excluded, and the patient was discharged three days later. Adebrelimab was administered on September 13, 2026, followed by etoposide and cisplatin beginning on September 14. Follow-up contrast-enhanced CT of the thoracic, abdominal, and pelvic vessels was obtained on October 10, 2026.\n\nCONCLUSION: This case documents new-onset type B aortic dissection during multimodal treatment for small-cell lung cancer, despite a marked tumor response and no typical aortic symptoms. The focal adventitial discontinuity near the reported operative field makes local perioperative injury a leading consideration. Direct comparison of the aorta on serial oncologic computed tomography should form part of postoperative reassessment; new structural abnormalities warrant prompt vascular evaluation.",
-    "englishSummary": "BACKGROUND: Aortic dissection can emerge during multimodal cancer treatment without typical symptoms or preceding aortic dilatation. We report a new-onset type B dissection detected during postoperative reassessment after chemoimmunotherapy and lung resection for small-cell lung cancer. CASE DESCRIPTION: A 56-year-old woman with cT4N1M0 small-cell lung cancer and radiologically assessed left pulmonary artery involvement received two cycles of adebrelimab, etoposide, and cisplatin, followed by video-assisted thoracoscopic left upper lobectomy.",
-    "journal": "Frontiers in oncology",
-    "journalIssns": [
-      "2234-943X"
-    ],
-    "publicationDate": "2026-11-19",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Lu F",
-      "Liu J",
-      "Zhang Y",
-      "Deng L",
-      "Ma H",
-      "Feng W"
-    ],
-    "affiliations": [
-      "Department of Thoracic Surgery, The Fourth Affiliated Hospital of Soochow University, Suzhou,&#xa0;China."
-    ],
-    "doi": "10.3389/fonc.2026.2024707",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43134505/",
-    "publicationTypes": [
-      "Case Reports",
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Aortic Disease",
-      "Endovascular",
-      "Imaging / Diagnosis",
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "Case Report",
-      "Basic Research"
-    ],
-    "relevance": "high",
-    "score": 6,
-    "scoreReasons": [
-      "+3 title vascular surgery topic: aortic dissection",
-      "+2 treatment or prognosis relevance: treatment",
-      "+2 China affiliation: China",
-      "-1 case report: case report"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "这篇病例报告聚焦主动脉夹层。",
+    "summaryZh": "这篇综述聚焦下肢外周动脉疾病。",
     "source": "PubMed"
   },
   {
@@ -3891,50 +3606,6 @@
     "scoreReasons": [
       "+2 human study: patients",
       "+2 treatment or prognosis relevance: intervention",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "43134451",
-    "title": "Transforming refractory cancer treatment-induced thrombocytopenia management: a real-world retrospective cohort study of fixed-dose romiplostim.",
-    "abstract": "BACKGROUND: Treatment options for refractory cancer therapy-induced thrombocytopenia (R-CTIT) are limited. This real-world retrospective cohort study evaluated the effectiveness and safety of fixed-dose romiplostim in patients with R-CTIT.\n\nMETHODS: In this retrospective analysis, 28 patients with R-CTIT received romiplostim (250 μg/week) at our center (2023-2024). Outcomes included time to response, platelet increase, bleeding score, transfusion independence, and safety.\n\nRESULTS: Median time to platelet response was 7 days. By week 3, platelet counts rose from 19 × 109/L to 136 × 109/L (P < 0.001), with an objective response rate (ORR) of 92.9% (26/28; 75% complete response). At week 8, responses were sustained (ORR 92.9%; platelets 108 × 109/L, P < 0.001). Bleeding scores improved; 93.3% achieved platelet transfusion independence. Hemoglobin increased (90 g/L to 112 g/L, P = 0.029), with a trend toward higher neutrophils. Twenty responders resumed anticancer therapy. After romiplostim discontinuation (n = 7), 71.4% experienced recurrent grade IV thrombocytopenia. Three patients (10.7%) developed deep vein thrombosis.\n\nCONCLUSION: Fixed-dose romiplostim (250 μg/week) induces rapid and durable platelet responses, improves bleeding and hematologic parameters, and facilitates continued anticancer therapy in R-CTIT in this real-world retrospective cohort. Thrombocytopenia commonly recurs after stopping, and thrombotic risk warrants monitoring. Prospective studies with larger samples and a control group are needed to confirm these findings.",
-    "englishSummary": "BACKGROUND: Treatment options for refractory cancer therapy-induced thrombocytopenia (R-CTIT) are limited. This real-world retrospective cohort study evaluated the effectiveness and safety of fixed-dose romiplostim in patients with R-CTIT. METHODS: In this retrospective analysis, 28 patients with R-CTIT received romiplostim (250 μg/week) at our center (2023-2024).",
-    "journal": "Frontiers in pharmacology",
-    "journalIssns": [
-      "1663-9812"
-    ],
-    "publicationDate": "2026-11-19",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Wang R",
-      "Zhu Z",
-      "Zhang W"
-    ],
-    "affiliations": [
-      "Department of Hematology and Oncology, China-Japan Union Hospital of Jilin University, Changchun, China."
-    ],
-    "doi": "10.3389/fphar.2026.1963885",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43134451/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Venous Disease",
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "Cohort",
-      "Real-world Evidence"
-    ],
-    "relevance": "high",
-    "score": 8,
-    "scoreReasons": [
-      "+2 clinical evidence design: cohort",
-      "+2 human study: patients",
-      "+2 treatment or prognosis relevance: treatment",
       "+2 China affiliation: China"
     ],
     "isChinaResearch": true,
@@ -4519,6 +4190,57 @@
     "scoreReasons": [
       "+2 clinical evidence design: meta-analysis",
       "+2 human study: patients",
+      "+2 China affiliation: China"
+    ],
+    "isChinaResearch": true,
+    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
+    "source": "PubMed"
+  },
+  {
+    "pmid": "42951699",
+    "title": "Reducing Central Line-Associated Bloodstream Infections in ICUs: A Systematic Review of Barriers and Facilitators and Intervention Measures.",
+    "abstract": "BACKGROUND: Despite established guidelines, central line-associated bloodstream infection (CLABSI) remains a severe ICU complication due to cognitive and resource barriers hindering healthcare worker compliance. A systematic evaluation of these barriers and facilitators is currently lacking but is important for informing targeted implementation strategies for CLABSI prevention.\n\nAIMS: To explore the barriers and facilitators to implementing CLABSI prevention in ICUs using the Consolidated Framework for Implementation Research (CFIR) to provide evidence-based strategies for improvement.\n\nSTUDY DESIGN: A PRISMA-guided systematic review was performed using PubMed, Embase, CINAHL, Web of Science, Cochrane Library, CNKI, VIP, Wan fang, and CBM databases, up to August 2026. Eligible studies included qualitative, quantitative, or mixed-methods research on the barriers and facilitators to CLABSI prevention implementation among ICU healthcare workers. Two researchers independently screened studies, extracted data, and assessed quality using the Mixed Methods Appraisal Tool (MMAT). Data synthesis and intervention development were guided by the CFIR, with targeted strategies mapped using the CFIR-ERIC (Expert Recommendations for Implementing Change) matching tool.\n\nRESULTS: The literature search identified 1,780 records, of which 28 studies were ultimately included. The review identified 28 barriers and facilitators, which were synthesized into four major themes and mapped to 16 CFIR constructs across the catheter-care continuum. The most prominent barriers involved staff knowledge gaps, inconsistent adherence to recommended practices, limited resources, and insufficient leadership support. CFIR-ERIC mapping identified 11 Level 1 expert-endorsed implementation strategies, of which four were represented in the included literature and seven were identified as potential implementation gaps.\n\nCONCLUSIONS: CLABSI prevention in ICUs is influenced by multilevel implementation determinants spanning individual, organizational, and practice-related factors. A structured implementation-science approach may help healthcare organizations identify context-specific barriers and prioritize targeted strategies to support more consistent implementation of evidence-based CLABSI prevention practices.\n\nRELEVANCE TO CLINICAL PRACTICE: Improving CLABSI prevention may require multilevel strategies that combine targeted education and training, adequate resource allocation, leadership engagement, standardized clinical procedures, and ongoing audit and feedback. These strategies may help strengthen adherence to evidence-based practices, improve quality of care, and enhance patient safety in ICUs.",
+    "englishSummary": "BACKGROUND: Despite established guidelines, central line-associated bloodstream infection (CLABSI) remains a severe ICU complication due to cognitive and resource barriers hindering healthcare worker compliance. A systematic evaluation of these barriers and facilitators is currently lacking but is important for informing targeted implementation strategies for CLABSI prevention. AIMS: To explore the barriers and facilitators to implementing CLABSI prevention in ICUs using the Consolidated Framework for Implementation Research (CFIR) to provide evidence-based strategies for improvement.",
+    "journal": "Nursing in critical care",
+    "journalIssns": [
+      "1478-5153",
+      "1362-1017"
+    ],
+    "publicationDate": "2026-11-01",
+    "publicationDatePrecision": "month",
+    "authors": [
+      "Shi H",
+      "Huang J",
+      "Gu K",
+      "Yang J"
+    ],
+    "affiliations": [
+      "Nursing Department, Sir Run Run Shaw Hospital, Zhejiang University School of Medicine, Hangzhou, China.",
+      "Nursing College, Zhejiang Chinese Medical University, Hangzhou, China."
+    ],
+    "doi": "10.1111/nicc.70723",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42951699/",
+    "publicationTypes": [
+      "Journal Article",
+      "Systematic Review",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "topicTags": [
+      "Guideline / Consensus",
+      "China Research"
+    ],
+    "studyTypeTags": [
+      "Systematic Review",
+      "Guideline",
+      "Review"
+    ],
+    "relevance": "high",
+    "score": 11,
+    "scoreReasons": [
+      "+2 clinical evidence design: systematic review",
+      "+3 high-value publication type: systematic review",
+      "+2 human study: clinical",
+      "+2 treatment or prognosis relevance: intervention",
       "+2 China affiliation: China"
     ],
     "isChinaResearch": true,
@@ -5127,6 +4849,55 @@
     "source": "PubMed"
   },
   {
+    "pmid": "43173509",
+    "title": "Tocilizumab treatment for high-altitude antisynthetase syndrome-associated interstitial lung disease complicated by rectus sheath hematoma: interaction between hypofibrinogenemia and anticoagulation-a case report.",
+    "abstract": "INTRODUCTION: Anti-Jo-1 antibody-positive antisynthetase syndrome (ASS) is frequently complicated by interstitial lung disease (ILD), and some patients respond poorly to glucocorticoids. The impact of chronic high-altitude hypoxia on the progression of ASS-ILD remains poorly documented and is currently only a hypothesis. Tocilizumab (TCZ) has shown efficacy in refractory ASS-ILD; however, TCZ-associated hypofibrinogenemia may contribute to bleeding risk in the setting of anticoagulation. Moreover, persistent elevation of creatine kinase (CK) after treatment is often attributed to ongoing myositis activity, but local tissue injury can also cause marked CK elevation and may influence therapeutic decisions. To the best of our knowledge, this is the first report of TCZ treatment for ASS-ILD in a patient residing at high altitude, documenting a life-threatening rectus sheath hematoma (RSH) associated with hypofibrinogenemia and concurrent anticoagulation.\n\nCASE PRESENTATION: A 54-year-old Tibetan woman living at high altitude (3650 m) presented with a 7-day history of dry cough, dyspnea, and fatigue. Initial methylprednisolone treatment was effective; however, after discontinuation, she rapidly developed acute respiratory distress syndrome requiring endotracheal intubation. Anti-Jo-1 antibody positivity confirmed the diagnosis of ASS-ILD. Re-administration of methylprednisolone was ineffective. On day 15, due to a diagnosis of deep vein thrombosis (DVT), enoxaparin anticoagulation was initiated. On day 17, a single intravenous dose of TCZ was given, after which pulmonary lesions improved markedly, but fibrinogen (FIB) levels continued to decline. Six days after the start of anticoagulation (day 21), she developed large bilateral RSH with hemorrhagic shock. Following intensive treatment, her condition stabilized. Although interleukin-6 and C-reactive protein levels normalized, CK remained persistently elevated. Subsequent surgery revealed rectus sheath necrosis, and CK levels decreased significantly after surgery.\n\nCONCLUSION: TCZ may be an effective treatment option for glucocorticoid-refractory ASS-ILD at high altitudes; however, TCZ-associated hypofibrinogenemia may contribute to bleeding risk in the setting of anticoagulation. During TCZ therapy, regular monitoring of fibrinogen levels and individualized anticoagulation management are essential. The potential influence of high-altitude hypoxia on ASS-ILD progression remains a hypothesis and requires further investigation. In addition, elevated CK levels in patients with ASS should be carefully evaluated to distinguish active myositis from other causes, as this may directly affect treatment decisions.",
+    "englishSummary": "INTRODUCTION: Anti-Jo-1 antibody-positive antisynthetase syndrome (ASS) is frequently complicated by interstitial lung disease (ILD), and some patients respond poorly to glucocorticoids. The impact of chronic high-altitude hypoxia on the progression of ASS-ILD remains poorly documented and is currently only a hypothesis. Tocilizumab (TCZ) has shown efficacy in refractory ASS-ILD; however, TCZ-associated hypofibrinogenemia may contribute to bleeding risk in the setting of anticoagulation.",
+    "journal": "Journal of medical case reports",
+    "journalIssns": [
+      "1752-1947"
+    ],
+    "publicationDate": "2026-10-08",
+    "publicationDatePrecision": "day",
+    "authors": [
+      "Yang L",
+      "Ci Z",
+      "Shi D",
+      "Yang J",
+      "Shi X",
+      "Zhang Y"
+    ],
+    "affiliations": [
+      "Department of Respiratory and Critical Care Medicine, Tibet Autonomous Region, Lhasa People's Hospital, Lhasa, 850000, China.",
+      "Department of Respiratory and Critical Care Medicine, Tibet Autonomous Region, Lhasa People's Hospital, Lhasa, 850000, China. 412814726@qq.com."
+    ],
+    "doi": "10.1186/s13256-026-06644-1",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43173509/",
+    "publicationTypes": [
+      "Journal Article"
+    ],
+    "topicTags": [
+      "Venous Disease",
+      "Antithrombotic Therapy",
+      "Imaging / Diagnosis",
+      "China Research"
+    ],
+    "studyTypeTags": [
+      "Case Report"
+    ],
+    "relevance": "medium",
+    "score": 5,
+    "scoreReasons": [
+      "+2 human study: patients",
+      "+2 treatment or prognosis relevance: treatment",
+      "+2 China affiliation: China",
+      "-1 case report: case report"
+    ],
+    "isChinaResearch": true,
+    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
+    "source": "PubMed"
+  },
+  {
     "pmid": "42863399",
     "title": "Delayed diagnosis of a traumatic gluteal pseudoaneurysm with arteriovenous fistula and dual arterial supply mimicking a buttock abscess after a stab wound: a case report.",
     "abstract": "BACKGROUND: Traumatic arteriovenous fistulas (AVFs), with or without associated pseudoaneurysms, are uncommon complications of penetrating vascular injuries that may cause substantial morbidity and potentially fatal complications. Evidence is largely derived from case reports and case series, with important contributions from military experience. Delayed gluteal lesions may mimic a hematoma or abscess, creating a diagnostic pitfall.\n\nCASE PRESENTATION: A 51-year-old male presented with a one-month history of a progressively enlarging painful left buttock mass following a stab wound that had been primarily sutured at a local hospital. Initial ultrasound suggested a hematoma, and the patient was admitted with a working diagnosis of \"left buttock mass.\" Physical examination revealed a 7 × 7 cm fluctuant mass with tenderness but without overt signs of infection. Contrast-enhanced pelvic CT demonstrated a 6.8 × 3.2 cm intensely enhancing lesion within the left gluteus maximus with prominent feeding vessels, suggestive of an arteriovenous fistula or vascular malformation. Digital subtraction angiography confirmed a left gluteal pseudoaneurysm with an associated arteriovenous fistula supplied by branches of both the inferior gluteal and internal pudendal arteries, with early venous opacification. The patient underwent successful transcatheter embolization using fibered platinum coils and a cyanoacrylate-lipiodol mixture, with complete occlusion of the fistula confirmed on completion angiography. The patient recovered uneventfully and was discharged on postoperative day 2. At three-month follow-up, the patient reported no specific discomfort, and color Doppler ultrasonography showed a marked reduction in mass size with no detectable flow within the lesion.\n\nCONCLUSION: Penetrating buttock trauma may cause a gluteal pseudoaneurysm with an associated AVF supplied by more than one internal iliac artery branch. Contrast-enhanced CT and selective angiography are important for recognizing the vascular lesion and delineating all feeding arteries. In this patient, embolization of both the inferior gluteal and internal pudendal arterial feeders achieved complete angiographic occlusion and a favorable clinical outcome, with a markedly smaller mass and no detectable intralesional flow on color Doppler ultrasonography at three months.",
@@ -5182,46 +4953,6 @@
     ],
     "isChinaResearch": true,
     "summaryZh": "这篇病例报告聚焦血液透析血管通路。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "43135310",
-    "title": "Endovascular therapy for medium vessel occlusion stroke: What have recent trials really shown?",
-    "abstract": "",
-    "englishSummary": "",
-    "journal": "Brain circulation",
-    "journalIssns": [
-      "2455-4626",
-      "2394-8108"
-    ],
-    "publicationDate": "2026-10-06",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Fan S",
-      "Ji X"
-    ],
-    "affiliations": [
-      "Department of Neurology, National Center for Neurological Disorders, Capital Medical University, Beijing, China.",
-      "Beijing Institute of Brain Disorders, Capital Medical University, Beijing, China."
-    ],
-    "doi": "10.4103/bc.bc_66_26",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43135310/",
-    "publicationTypes": [
-      "Editorial"
-    ],
-    "topicTags": [
-      "Endovascular",
-      "China Research"
-    ],
-    "studyTypeTags": [],
-    "relevance": "medium",
-    "score": 5,
-    "scoreReasons": [
-      "+3 title vascular surgery topic: endovascular",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "主要内容涉及血管通畅性、狭窄或闭塞。未提供摘要，方法与结果需查阅原文。",
     "source": "PubMed"
   },
   {
@@ -5934,54 +5665,6 @@
     ],
     "isChinaResearch": true,
     "summaryZh": "这篇文献聚焦下肢外周动脉疾病。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "43140158",
-    "title": "Study on the synergistic monitoring of thromboelastography and conventional coagulation tests during the perioperative period in fracture patients and optimization of VTE prediction.",
-    "abstract": "PURPOSE: To evaluate the predictive value of synergistic monitoring using thromboelastography (TEG) and conventional coagulation tests (CCTs) for postoperative venous thromboembolism (VTE) in fracture patients.\n\nMETHODS: A total of 596 surgically treated fracture patients were retrospectively analyzed and divided into a VTE group (n = 207) and a non-VTE group (n = 389) based on the occurrence of VTE within 30 days postoperatively. CCTs, including prothrombin time, activated partial thromboplastin time, thrombin time, and fibrinogen (FIB), and TEG parameters (reaction time-R, kinetics-K, alpha angle-α, maximum amplitude-MA) were measured preoperatively and on postoperative days 1, 3, and 7.\n\nRESULTS: The VTE group had significantly older age (60.45 vs. 56.18 years), higher body mass index (26.03 vs. 25.16 kg/m²), higher prevalence of diabetes mellitus (25.60% vs. 16.71%), longer operation time (135.29 vs. 122.58 min), greater intraoperative blood loss (334.13 vs. 315.72 mL), and higher rate of intraoperative blood transfusion (36.23% vs. 25.19%). They also exhibited consistently higher FIB levels, α angle, and MA values at multiple perioperative time points (all P < 0.05), and a greater proportion were in a TEG-defined hypercoagulable state (e.g., 63.29% vs. 34.70% on day 1). Multivariate analysis identified postoperative day 1 FIB, α angle, and MA as independent risk factors. A combined predictive model integrating these factors achieved an area under the curve of 0.852, superior to any single parameter.\n\nCONCLUSION: Synergistic perioperative monitoring with TEG and CCTs provides optimized prediction of VTE in fracture patients, with a combined model offering discriminatory power.\n\nCLINICAL TRIAL NUMBER: Not applicable.",
-    "englishSummary": "PURPOSE: To evaluate the predictive value of synergistic monitoring using thromboelastography (TEG) and conventional coagulation tests (CCTs) for postoperative venous thromboembolism (VTE) in fracture patients. METHODS: A total of 596 surgically treated fracture patients were retrospectively analyzed and divided into a VTE group (n = 207) and a non-VTE group (n = 389) based on the occurrence of VTE within 30 days postoperatively. CCTs, including prothrombin time, activated partial thromboplastin time, thrombin time, and fibrinogen (FIB), and TEG parameters (reaction time-R, kinetics-K, alpha angle-α, maximum amplitude-MA) were measured preoperatively and on postoperative days 1, 3, and 7.",
-    "journal": "Thrombosis journal",
-    "journalIssns": [
-      "1477-9560"
-    ],
-    "publicationDate": "2026-09-15",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Huang L",
-      "Lin T",
-      "Chen Z",
-      "Du T",
-      "Wang D"
-    ],
-    "affiliations": [
-      "Laboratory Department, The Second People's Hospital of Pingyang, No. 2 Middle Section of Huancheng North Road, Shuitou Town, Pingyang County, Wenzhou, Zhejiang Province, 325405, China.",
-      "Laboratory Department, The People's Hospital of Pingyang, Wenzhou, Zhejiang, 325401, China.",
-      "Laboratory Department, Liandu District Center for Disease Control and Prevention, Lishui, Zhejiang, 323000, China.",
-      "Department of Orthopedics, The Second People's Hospital of Pingyang, Wenzhou, Zhejiang, 325405, China.",
-      "Laboratory Department, The Second People's Hospital of Pingyang, No. 2 Middle Section of Huancheng North Road, Shuitou Town, Pingyang County, Wenzhou, Zhejiang Province, 325405, China. pyey_wdh@163.com."
-    ],
-    "doi": "10.1186/s12959-026-00926-w",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43140158/",
-    "publicationTypes": [
-      "Journal Article"
-    ],
-    "topicTags": [
-      "Venous Disease",
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "Clinical Trial"
-    ],
-    "relevance": "high",
-    "score": 6,
-    "scoreReasons": [
-      "+2 clinical evidence design: trial",
-      "+2 human study: patients",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "这篇文献聚焦静脉血栓栓塞。",
     "source": "PubMed"
   },
   {
@@ -7458,66 +7141,6 @@
     "source": "PubMed"
   },
   {
-    "pmid": "40633893",
-    "title": "Efficacy of 6-mm and 8-mm Transjugular Intrahepatic Portosystemic Shunt for Variceal Bleeding: A Randomized Controlled Trial.",
-    "abstract": "BACKGROUND & AIMS: Transjugular intrahepatic portosystemic shunt (TIPS) is associated with an increased incidence of hepatic encephalopathy (HE). We aimed to compare the clinical effectiveness of 6-mm and 8-mm TIPS for secondary prophylaxis of variceal bleeding in patients with cirrhosis who were at risk for HE.\n\nMETHODS: This was an investigator-initiated, open-label, single-center, parallel, randomized controlled trial. Patients with cirrhosis and variceal bleeding were randomly assigned to the 6- or 8-mm covered TIPS groups. The primary endpoint was all-cause rebleeding after 2 years.\n\nRESULTS: Between September 20, 2017 and September 17, 2021, 144 patients were enrolled and randomly assigned to either the 6-mm (n = 72) or 8-mm (n = 72) TIPS group. Overall, 24 (33.3%) and 16 (22.2%) patients in the 6-mm and 8-mm groups, respectively, experienced rebleeding. In the 6-mm and 8-mm groups, the cumulative rates of rebleeding were 35.2% and 24.1%, respectively (P = .187). The 2-year cumulative incidence of overt HE was significantly higher in the 8-mm group than in the 6-mm group (42.0% vs 20.3%; P = .009). The 2-year actuarial survival rates were 84.6% in the 6-mm group and 83.0% in the 8-mm group.\n\nCONCLUSIONS: Among this cohort of patients with cirrhosis who are receiving TIPS for the secondary prevention of variceal bleeding, the use of 6-mm stents results in a higher rate of rebleeding but has similar survival and a significantly lower risk of overt HE compared with 8-mm stents. Chinese Clinical Trial Registry, No. ChiCTR-INR-17012479.",
-    "englishSummary": "BACKGROUND & AIMS: Transjugular intrahepatic portosystemic shunt (TIPS) is associated with an increased incidence of hepatic encephalopathy (HE). We aimed to compare the clinical effectiveness of 6-mm and 8-mm TIPS for secondary prophylaxis of variceal bleeding in patients with cirrhosis who were at risk for HE. METHODS: This was an investigator-initiated, open-label, single-center, parallel, randomized controlled trial.",
-    "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
-    "journalIssns": [
-      "1542-7714",
-      "1542-3565"
-    ],
-    "publicationDate": "2025-07-07",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Zhang W",
-      "Zhang M",
-      "Xiao J",
-      "Li R",
-      "Chen Y",
-      "Zhang X",
-      "Yu Z",
-      "Yin Q",
-      "Li T",
-      "Wang L",
-      "Zhuge Y",
-      "Zhang F"
-    ],
-    "affiliations": [
-      "Department of Gastroenterology, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Nanjing University, Nanjing, China.",
-      "Medical Statistical Analysis Center, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Nanjing University, Nanjing, China.",
-      "Department of Gastroenterology, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Nanjing University, Nanjing, China. Electronic address: yuzheng9111963@aliyun.com.",
-      "Department of Gastroenterology, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Nanjing University, Nanjing, China. Electronic address: fzdndx@126.com."
-    ],
-    "doi": "10.1016/j.cgh.2025.06.023",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40633893/",
-    "publicationTypes": [
-      "Journal Article",
-      "Randomized Controlled Trial",
-      "Research Support, Non-U.S. Gov't"
-    ],
-    "topicTags": [
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "RCT",
-      "Clinical Trial",
-      "Cohort",
-      "Registry"
-    ],
-    "relevance": "high",
-    "score": 9,
-    "scoreReasons": [
-      "+2 clinical evidence design: randomized",
-      "+3 high-value publication type: randomized controlled trial",
-      "+2 human study: patients",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
-    "source": "PubMed"
-  },
-  {
     "pmid": "40481838",
     "title": "Efficacy and safety of excimer laser atherectomy plus drug-coated balloon for infrapopliteal occlusive disease: a retrospective analysis.",
     "abstract": "PURPOSE: Critical limb ischemia (CLI) due to infrapopliteal artery disease is a major cause of limb loss, prompting a shift toward endovascular therapy. This study compares the efficacy and safety of excimer laser atherectomy (ELA) combined with drug-coated balloon (DCB) angioplasty versus percutaneous transluminal angioplasty (PTA) with DCB in treating infrapopliteal lesions. METHODS: In this retrospective analysis of 112 patients treated from 2019 to 2021, 59 received ELA + DCB and 53 underwent PTA + DCB. The primary endpoints were 1-year primary vessel patency and freedom from target lesion revascularization (FTLR). Secondary endpoints included changes in Rutherford classification, ankle-brachial index (ABI), and adverse events. Kaplan-Meier analysis and chi-square tests were employed. RESULTS: Baseline characteristics were comparable (p > 0.05). At 12 months, primary patency was 79.7% in the ELA + DCB group versus 60.6% in the PTA + DCB group (p = 0.018). At 12 months, FTLR was significantly higher in the ELA + DCB group (88.1% vs. 73.6%, p = 0.049); at 6 months, FTLR rates were 93.2% vs. 79.3% (p = 0.303) for the ELA + DCB and PTA + DCB groups, respectively. Moreover, 88.1% of patients in the ELA + DCB group achieved ≥ 1 Rutherford category improvement versus 71.7% in the PTA + DCB group (p = 0.029) by 12 months. ABI values were significantly higher in the ELA + DCB group at both 6 months (0.80 ± 0.10 vs. 0.71 ± 0.14, p < 0.001) and 12 months (0.69 ± 0.21 vs. 0.61 ± 0.21, p = 0.044). CONCLUSION: ELA + DCB angioplasty provides superior mid-term vessel patency and reduces reintervention compared with PTA + DCB, supporting its role as a promising, minimally invasive treatment for infrapopliteal disease in patients with advanced symptomatic infrapopliteal disease, including those with CLTI. These findings contribute robust evidence to the evolving literature, though larger, multicenter studies with extended follow-up are warranted. CLINICAL TRIAL NUMBER: Not applicable.",
@@ -7769,55 +7392,6 @@
     ],
     "isChinaResearch": true,
     "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "39790454",
-    "title": "A novel nomogram based on the patient's clinical data and CT signs to predict poor outcomes in AIS patients.",
-    "abstract": "BACKGROUND: The 2019 American Heart Association/American Stroke Association (AHA/ASA) guidelines strongly advise using non-contrast CT (NCCT) of the head as a mandatory test for all patients with suspected acute ischemic stroke (AIS) due to CT's advantages of affordability and speed of imaging. Therefore, our objective was to combine patient clinical data with head CT signs to create a nomogram to predict poor outcomes in AIS patients.\n\nMETHODS: A retrospective analysis was conducted on 161 patients with acute ischemic stroke who underwent mechanical thrombectomy at the Guangzhou Hospital of Integrated Traditional and Western Medicine from January 2019 to June 2023. All patients were randomly assigned to either the training cohort (n = 113) or the validation cohort (n = 48) at a 7:3 ratio. According to the National Institute of Health Stroke Scale (NIHSS) score 7 days after mechanical thrombectomy, the patients were divided into the good outcome group (<15) and the poor outcome group (≥15). Predictive factors were selected through univariate analyses, LASSO regression analysis, and multivariate logistic regression analysis, followed by the construction of a nomogram predictive model. The receiver operating characteristic (ROC) curve was used to evaluate the predictive performance of the model, and bootstrapped ROC area under the curve (AUC) estimates were calculated to provide a more stable evaluation of the model's accuracy. The model's calibration performance was evaluated through the Hosmer-Lemeshow goodness-of-fit test and calibration plot, and the clinical effectiveness of the model was analyzed through decision curve analysis (DCA).\n\nRESULTS: Multivariate logistic regression analysis showed that hyperdense middle cerebral artery sign (HMCAS) (OR 9.113; 95% CI [1.945-42.708]; P = 0.005), the Alberta Stroke Program Early Computed Tomography Score (ASPECTS) > 6 (OR 7.707; 95% CI [2.201-26.991]; P = 0.001), NIHSS score (OR 1.085; 95% CI [1.009-1.166]; P = 0.027), age (OR 1.077; 95% CI [1.020-1.138]; P = 0.008) and white blood cell count (WBC) (OR 1.200; 95% CI [1.008-1.428]; P = 0.040) were independent risk factors for early poor outcomes after mechanical thrombectomy. The nomogram model was constructed based on the above factors. The training set achieved an AUC of 0.894, while the validation set had an AUC of 0.848. The bootstrapped ROC AUC estimates were 0.905 (95% CI [0.842-0.960]) for the training set and 0.848 (95% CI [0.689-0.972]) for the validation set. Results from the Hosmer-Lemeshow goodness-of-fit test and calibration plot indicated consistent performance of the prediction model across both training and validation cohorts. Furthermore, the DCA curve demonstrated the model's favorable clinical practicality.\n\nCONCLUSION: This study introduces a novel practical nomogram based on HMCAS, ASPECTS > 6, NIHSS score, age, and WBC that can well predict the probability of poor outcomes after MT in patients with AIS.",
-    "englishSummary": "BACKGROUND: The 2019 American Heart Association/American Stroke Association (AHA/ASA) guidelines strongly advise using non-contrast CT (NCCT) of the head as a mandatory test for all patients with suspected acute ischemic stroke (AIS) due to CT's advantages of affordability and speed of imaging. Therefore, our objective was to combine patient clinical data with head CT signs to create a nomogram to predict poor outcomes in AIS patients. METHODS: A retrospective analysis was conducted on 161 patients with acute ischemic stroke who underwent mechanical thrombectomy at the Guangzhou Hospital of Integrated Traditional and Western Medicine from January 2019 to June 2023.",
-    "journal": "PeerJ",
-    "journalIssns": [
-      "2167-8359"
-    ],
-    "publicationDate": "2025-01-06",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Yang J",
-      "Deng F",
-      "Zhang Q",
-      "Zhang Z",
-      "Luo Q",
-      "Xiao Y"
-    ],
-    "affiliations": [
-      "Guangzhou University of Chinese Medicine, Guangzhou, China.",
-      "Department of Medical Imaging, Guangzhou Hospital of Integrated Traditional and Western Medicine, Guangzhou, China."
-    ],
-    "doi": "10.7717/peerj.18662",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39790454/",
-    "publicationTypes": [
-      "Journal Article",
-      "Research Support, Non-U.S. Gov't"
-    ],
-    "topicTags": [
-      "Imaging / Diagnosis",
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "Cohort",
-      "Basic Research"
-    ],
-    "relevance": "high",
-    "score": 8,
-    "scoreReasons": [
-      "+2 clinical evidence design: cohort",
-      "+2 human study: patients",
-      "+2 treatment or prognosis relevance: outcome",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "主要内容涉及风险预测模型或评分。",
     "source": "PubMed"
   },
   {
@@ -8646,115 +8220,6 @@
     ],
     "isChinaResearch": true,
     "summaryZh": "这篇文献聚焦深静脉血栓。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "38568209",
-    "title": "Syphilis and cardiovascular risk: a Taiwanese registry.",
-    "abstract": "BACKGROUND AND AIMS: Studies on the impact of syphilis on the cardiovascular system in large populations are limited. This study investigated the effects of syphilis on cardiovascular outcomes.\n\nMETHODS: Medical records from 2010 to 2015 were retrieved from the Taiwan National Health Insurance Research Database, linked to the Notifiable Infectious Diseases database from the Taiwan Centers for Disease Control. Patients with syphilis were identified, excluding those with missing information, under 20 years of age, or with a history of human immunodeficiency virus infection, acute myocardial infarction, heart failure, aortic regurgitation, replacement of the aortic valve, aneurysm and/or dissection of the aorta, atrial fibrillation, ischaemic stroke, haemorrhagic stroke, and venous thromboembolism. Primary outcomes included new-onset acute myocardial infarction, heart failure, aortic regurgitation, aneurysm and dissection of the aorta, atrial fibrillation, ischaemic stroke, haemorrhagic stroke, venous thromboembolism, cardiovascular death, and all-cause mortality.\n\nRESULTS: A total of 28 796 patients with syphilis were identified from 2010 to 2015. After exclusions and frequency matching, 20 601 syphilis patients and 20 601 non-syphilis patients were analysed. The relative rate (RR) was utilized in the analysis, as the competing risk of death was not considered. Compared with patients without syphilis, patients with syphilis had increased risks of acute myocardial infarction (RR 38%, 95% confidence interval [CI] 1.19-1.60, P < .001), heart failure (RR 88%, 95% CI 1.64-2.14, P < .001), aortic regurgitation (RR 81%, 95% CI 1.18-2.75, P = .006), atrial fibrillation (RR 45%, 95% CI 1.20-1.76, P < .001), ischaemic stroke (RR 68%, 95% CI 1.52-1.87, P < .001), haemorrhagic stroke (RR 114%, 95% CI 1.74-2.64, P < .001), venous thromboembolism (RR 67%, 95% CI 1.23-2.26, P = .001), cardiovascular death (RR 155%, 95% CI 2.11-3.08, P < .001), and all-cause death (RR 196%, 95% CI 2.74-3.19, P < .001) but not for aneurysm and dissection of the aorta.\n\nCONCLUSIONS: This study demonstrates that patients with syphilis have a higher risk of cardiovascular events and all-cause mortality compared with those without syphilis.",
-    "englishSummary": "BACKGROUND AND AIMS: Studies on the impact of syphilis on the cardiovascular system in large populations are limited. This study investigated the effects of syphilis on cardiovascular outcomes. METHODS: Medical records from 2010 to 2015 were retrieved from the Taiwan National Health Insurance Research Database, linked to the Notifiable Infectious Diseases database from the Taiwan Centers for Disease Control.",
-    "journal": "European heart journal",
-    "journalIssns": [
-      "1522-9645",
-      "0195-668X"
-    ],
-    "publicationDate": "2024-05-07",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Wu VC",
-      "Yeh JK",
-      "Chen SW",
-      "Wu CL",
-      "Lin YS",
-      "Wu M",
-      "Wei KC",
-      "Chu PH",
-      "Chang SH",
-      "Huang YT"
-    ],
-    "affiliations": [
-      "Division of Cardiology, Chang Gung Memorial Hospital, Linkou Medical Center, No. 5, Fuxing Street, Guishan District, Taoyuan City 33305, Taiwan.",
-      "College of Medicine, Chang Gung University, No. 259, Wenhua 1st Road, Guishan District, Taoyuan City 33302, Taiwan.",
-      "Department of Cardiothoracic and Vascular Surgery, Chang Gung Memorial Hospital, Linkou Medical Center, No. 5, Fuxing Street, Guishan District, Taoyuan City 33305, Taiwan.",
-      "Center for Big Data Analytics and Statistics, Chang Gung Memorial Hospital, Linkou Medical Center, No. 5, Fuxing Street, Guishan District, Taoyuan City 33305, Taiwan.",
-      "Department of Cardiology, Chang Gung Memorial Hospital, No. 6, Sec. West, Jiapu Road, Puzi City, Chiayi County 61363, Taiwan.",
-      "Divison of Cardiovascular Medicine, Arrhythmia Services Section, Rhode Island Hospital, Warren Alpert School of Medicine, Brown University, Providence, RI 02903, USA.",
-      "Department of Dermatology, Kaohsiung Veterans General Hospital, No. 386, Dazhong 1st Road, Zuoying District, Kaohsiung City 813414, Taiwan.",
-      "College of Medicine, National Yang Ming Chiao Tung University, No. 155, Section 2, Li-Nong Street, Beitou District, Taipei 112304, Taiwan.",
-      "Graduate Institute of Nursing, Chang Gung University of Science and Technology, No. 261, Wenhua 1st Road, Guishan District, Taoyuan City 33303, Taiwan."
-    ],
-    "doi": "10.1093/eurheartj/ehae183",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38568209/",
-    "publicationTypes": [
-      "Journal Article",
-      "Research Support, Non-U.S. Gov't"
-    ],
-    "topicTags": [
-      "Venous Disease",
-      "China Research"
-    ],
-    "studyTypeTags": [
-      "Registry"
-    ],
-    "relevance": "medium",
-    "score": 4,
-    "scoreReasons": [
-      "+2 human study: human",
-      "+2 China affiliation: Taiwan"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "暂未提取到可靠的中文研究要点，可展开原文摘要了解具体研究问题。",
-    "source": "PubMed"
-  },
-  {
-    "pmid": "38691912",
-    "title": "Predictive modeling of deep vein thrombosis risk in hospitalized patients: A Q-learning enhanced feature selection model.",
-    "abstract": "Deep vein thrombosis (DVT) represents a critical health concern due to its potential to lead to pulmonary embolism, a life-threatening complication. Early identification and prediction of DVT are crucial to prevent thromboembolic events and implement timely prophylactic measures in high-risk individuals. This study aims to examine the risk determinants associated with acute lower extremity DVT in hospitalized individuals. Additionally, it introduces an innovative approach by integrating Q-learning augmented colony predation search ant colony optimizer (QL-CPSACO) into the analysis. This algorithm, then combined with support vector machines (SVM), forms a bQL-CPSACO-SVM feature selection model dedicated to crafting a clinical risk prognostication model for DVT. The effectiveness of the proposed algorithm's optimization and the model's accuracy are assessed through experiments utilizing the CEC 2017 benchmark functions and predictive analyses on the DVT dataset. The experimental results reveal that the proposed model achieves an outstanding accuracy of 95.90% in predicting DVT. Key parameters such as D-dimer, normal plasma prothrombin time, prothrombin percentage activity, age, previously documented DVT, leukocyte count, and thrombocyte count demonstrate significant value in the prognostication of DVT. The proposed method provides a basis for risk assessment at the time of patient admission and offers substantial guidance to physicians in making therapeutic decisions.",
-    "englishSummary": "Deep vein thrombosis (DVT) represents a critical health concern due to its potential to lead to pulmonary embolism, a life-threatening complication. Early identification and prediction of DVT are crucial to prevent thromboembolic events and implement timely prophylactic measures in high-risk individuals. This study aims to examine the risk determinants associated with acute lower extremity DVT in hospitalized individuals.",
-    "journal": "Computers in biology and medicine",
-    "journalIssns": [
-      "1879-0534",
-      "0010-4825"
-    ],
-    "publicationDate": "2024-04-12",
-    "publicationDatePrecision": "day",
-    "authors": [
-      "Li R",
-      "Chen S",
-      "Xia J",
-      "Zhou H",
-      "Shen Q",
-      "Li Q",
-      "Dong Q"
-    ],
-    "affiliations": [
-      "Department of General Surgery, The Second Affiliated Hospital of Shanghai University (Wenzhou Central Hospital), Wenzhou, Zhejiang, 325000, China. Electronic address: 13857761117@163.com.",
-      "Department of General Surgery, The Second Affiliated Hospital of Shanghai University (Wenzhou Central Hospital), Wenzhou, Zhejiang, 325000, China. Electronic address: Chensunmeng0039@163.com.",
-      "Department of General Surgery, The Second Affiliated Hospital of Shanghai University (Wenzhou Central Hospital), Wenzhou, Zhejiang, 325000, China. Electronic address: xia189687@163.com.",
-      "Department of General Surgery, The Second Affiliated Hospital of Shanghai University (Wenzhou Central Hospital), Wenzhou, Zhejiang, 325000, China. Electronic address: newhope002@163.com.",
-      "Department of Gastrointestinal Surgery, The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, 325000, China. Electronic address: sqz879752@gmail.com.",
-      "School of Computer Science and Technology, Beijing Institute of Technology, Beijing, China. Electronic address: liqiang3235@foxmail.com.",
-      "Department of Gastrointestinal Surgery, The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, 325000, China. Electronic address: dongqt2021@wmu.edu.cn."
-    ],
-    "doi": "10.1016/j.compbiomed.2024.108447",
-    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38691912/",
-    "publicationTypes": [
-      "Journal Article",
-      "Research Support, Non-U.S. Gov't"
-    ],
-    "topicTags": [
-      "Venous Disease",
-      "China Research"
-    ],
-    "studyTypeTags": [],
-    "relevance": "medium",
-    "score": 4,
-    "scoreReasons": [
-      "+2 human study: clinical",
-      "+2 China affiliation: China"
-    ],
-    "isChinaResearch": true,
-    "summaryZh": "这篇文献聚焦深静脉血栓。主要内容涉及风险预测模型或评分。",
     "source": "PubMed"
   },
   {

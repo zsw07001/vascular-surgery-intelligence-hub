@@ -1,52 +1,52 @@
 {
-  "generatedAt": "2026-12-12T10:31:55.588Z",
+  "generatedAt": "2026-12-13T08:34:42.889Z",
   "period": {
-    "start": "2026-12-06",
-    "end": "2026-12-12"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
-  "dataUpdatedAt": "2026-12-12T10:31:55.588Z",
+  "dataUpdatedAt": "2026-12-13T08:34:42.889Z",
   "sourceUpdates": [
     {
       "name": "PubMed",
       "status": "success",
-      "count": 932,
-      "updatedAt": "2026-12-12T10:31:55.588Z"
+      "count": 899,
+      "updatedAt": "2026-12-13T08:34:42.889Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
       "count": 775,
-      "updatedAt": "2026-12-12T10:31:55.588Z"
+      "updatedAt": "2026-12-13T08:34:42.889Z"
     },
     {
       "name": "Guidelines",
       "status": "success",
       "count": 30,
-      "updatedAt": "2026-12-12T10:31:55.588Z"
+      "updatedAt": "2026-12-13T08:34:42.889Z"
     },
     {
       "name": "Devices / Regulatory",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-12T10:31:55.588Z"
+      "updatedAt": "2026-12-13T08:34:42.889Z"
     },
     {
       "name": "Safety",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-12T10:31:55.588Z"
+      "updatedAt": "2026-12-13T08:34:42.889Z"
     },
     {
       "name": "Weekly Brief",
       "status": "success",
       "count": 28,
-      "updatedAt": "2026-12-12T10:31:55.588Z"
+      "updatedAt": "2026-12-13T08:34:42.889Z"
     }
   ],
   "counts": {
-    "latestResearch": 932,
-    "highImpact": 391,
-    "chinaResearch": 181,
+    "latestResearch": 899,
+    "highImpact": 376,
+    "chinaResearch": 170,
     "clinicalTrials": 775,
     "guidelines": 30,
     "devices": 40,
@@ -54,39 +54,39 @@
     "manualReview": 10,
     "totalBriefItems": 28
   },
-  "overviewZh": "本周自动汇总 932 篇 PubMed 文献、775 项进行中/招募中临床试验，并筛出 28 条重点简报条目。",
+  "overviewZh": "本周自动汇总 899 篇 PubMed 文献、775 项进行中/招募中临床试验，并筛出 28 条重点简报条目。",
   "topicTrends": [
     {
       "tag": "Endovascular",
-      "count": 376
+      "count": 359
     },
     {
       "tag": "Imaging / Diagnosis",
-      "count": 319
+      "count": 315
     },
     {
       "tag": "Venous Disease",
-      "count": 193
+      "count": 184
     },
     {
       "tag": "China Research",
-      "count": 181
+      "count": 170
     },
     {
       "tag": "Vascular Graft / Stent / Device",
-      "count": 162
+      "count": 158
     },
     {
       "tag": "Aortic Disease",
-      "count": 146
+      "count": 145
     },
     {
       "tag": "PAD / CLTI",
-      "count": 111
+      "count": 106
     },
     {
       "tag": "Open Surgery",
-      "count": 82
+      "count": 75
     }
   ],
   "priorityReading": [
@@ -1426,19 +1426,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43154490/"
     },
     {
-      "title": "First-in-Man Experience With a Novel False Lumen Occlusion Device for Chronic Aortic Dissection: A Safety and Feasibility Pilot Study.",
-      "source": "Devices / Regulatory",
-      "date": "2026-12-05",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device",
-        "China Research"
-      ],
-      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
-    },
-    {
       "title": "Endovascular Therapy for Femoropopliteal Artery Lesions Involving the Popliteal Artery: 1-Year Outcomes from a Real-World Multicenter Registry.",
       "source": "Devices / Regulatory",
       "date": "2026-10-13",
@@ -1450,6 +1437,19 @@
       ],
       "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；PAD / CLTI / Endovascular / Vascular Graft / Stent / Device",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42869965/"
+    },
+    {
+      "title": "Clinical outcomes of type B aortic dissection with ductus arteriosus diverticulum: a comparative study after endovascular repair.",
+      "source": "Devices / Regulatory",
+      "date": "2026-09-18",
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "China Research"
+      ],
+      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161716/"
     },
     {
       "title": "First in Human Aortic Aneurysm Sac Filling with AneuFix Injectable Polymer during Endovascular Aneurysm Repair.",
@@ -1557,19 +1557,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43154490/"
     },
     {
-      "title": "First-in-Man Experience With a Novel False Lumen Occlusion Device for Chronic Aortic Dissection: A Safety and Feasibility Pilot Study.",
-      "source": "Devices / Regulatory",
-      "date": "2026-12-05",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device",
-        "China Research"
-      ],
-      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142258/"
-    },
-    {
       "title": "Endovascular Therapy for Femoropopliteal Artery Lesions Involving the Popliteal Artery: 1-Year Outcomes from a Real-World Multicenter Registry.",
       "source": "Devices / Regulatory",
       "date": "2026-10-13",
@@ -1581,6 +1568,19 @@
       ],
       "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；PAD / CLTI / Endovascular / Vascular Graft / Stent / Device",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42869965/"
+    },
+    {
+      "title": "Clinical outcomes of type B aortic dissection with ductus arteriosus diverticulum: a comparative study after endovascular repair.",
+      "source": "Devices / Regulatory",
+      "date": "2026-09-18",
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "China Research"
+      ],
+      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161716/"
     },
     {
       "title": "First in Human Aortic Aneurysm Sac Filling with AneuFix Injectable Polymer during Endovascular Aneurysm Repair.",

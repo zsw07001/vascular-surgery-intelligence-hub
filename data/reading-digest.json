@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:31:46.777Z",
+  "generatedAt": "2026-12-13T08:34:33.524Z",
   "defaultWindow": 30,
   "rankingSystem": "JCR",
   "jcrYear": 2025,
@@ -22,15 +22,15 @@
       "id": "vascular",
       "title": "血管外科",
       "fileName": "latest-research.json",
-      "libraryCount": 932,
+      "libraryCount": 899,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-12T10:31:46.777Z",
+      "lastSuccessfulUpdate": "2026-12-13T08:34:33.524Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 153,
-            "directHighRelevance": 32,
+            "recentPublications": 148,
+            "directHighRelevance": 33,
             "metricsPending": 12,
             "eligible": 8
           },
@@ -819,10 +819,10 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 415,
-            "directHighRelevance": 77,
-            "metricsPending": 25,
-            "eligible": 23
+            "recentPublications": 418,
+            "directHighRelevance": 78,
+            "metricsPending": 22,
+            "eligible": 27
           },
           "articles": [
             {
@@ -1111,6 +1111,83 @@
                   "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
                   "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
                 }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Registry（标题/方法线索）",
+              "digestRank": 36,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43175457",
+              "title": "Aneurysm Extent and Distribution as Determinants of Survival After Complex Endovascular Aortic Repair.",
+              "abstract": "Objective: The aim of the present investigation was to assess whether the anatomical extent and distribution of aneurysmal disease are associated with long-term survival after complex endovascular aortic repair (EVAR), independently of patient-related risk factors. Methods: This retrospective single-center cohort study included consecutive patients undergoing complex endovascular aortic repair (EVAR) between April 2014 and September 2024. Procedures included EVAR with iliac branched devices (IBD), fenestrated EVAR (FEVAR), and branched EVAR (BEVAR). Mortality follow-up was obtained from the Austrian national death registry. Kaplan-Meier analyses and multivariable Cox regression were used to evaluate long-term survival and predictors of mortality while adjusting for patient-related risk factors. Results: A total of 330 patients were included. Thirty-day survival remained high across groups (100% for EVAR + IBD and BEVAR, 96.1% for FEVAR). Perioperative complications increased with procedural complexity (21.1% of FEVAR vs. 15.4% of BEVAR vs. 0% of EVAR + IBD; p-value: 0.021). Primary technical success rates were 92.0%, 83.2%, and 84.6%, respectively (p-value: 0.62). Endoleaks occurred most frequently after FEVAR (41.9%), predominantly type II. Kaplan-Meier analysis showed no statistically significant association between long-term survival and repair type or treated aortic segment. In multivariable Cox regression, increasing age (HR: 1.04, 95% CI: 1.01-1.07) and ASA class (HR: 1.66, 95% CI: 1.18-2.35) were the only independent predictors of mortality. Conclusions: Although increasing anatomical extent and procedural complexity were associated with higher perioperative burden, we did not find evidence that treatment category independently influenced long-term survival after accounting for patient-related risk factors. Given the limited size of the EVAR + IBD and BEVAR subgroups and the correspondingly wide confidence intervals, this should not be interpreted as excluding a clinically relevant effect of procedural complexity. In this cohort, patient-related risk factors emerged as the strongest identified predictors of long-term outcomes, supporting patient fitness as a key consideration in treatment planning.",
+              "englishSummary": "Objective: The aim of the present investigation was to assess whether the anatomical extent and distribution of aneurysmal disease are associated with long-term survival after complex endovascular aortic repair (EVAR), independently of patient-related risk factors. Methods: This retrospective single-center cohort study included consecutive patients undergoing complex endovascular aortic repair (EVAR) between April 2014 and September 2024. Procedures included EVAR with iliac branched devices (IBD), fenestrated EVAR (FEVAR), and branched EVAR (BEVAR).",
+              "journal": "Journal of clinical medicine",
+              "journalIssns": [
+                "2077-0383"
+              ],
+              "publicationDate": "2026-12-03",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Walter C",
+                "Skoblenko I",
+                "Taher F",
+                "Assadian A",
+                "Hofmann AG"
+              ],
+              "affiliations": [
+                "Department of Vascular and Endovascular Surgery, Klinik Ottakring, 1160 Vienna, Austria."
+              ],
+              "doi": "10.3390/jcm15239509",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175457/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular"
+              ],
+              "studyTypeTags": [
+                "Cohort",
+                "Registry"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: endovascular",
+                "+2 clinical evidence design: cohort",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: treatment"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复。主要内容涉及血管腔内修复。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jcr-2077-0383",
+                "impactFactor": {
+                  "value": 3.3,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 170,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 170,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": null
               },
               "digestGroup": "vascular",
               "digestKind": "Registry（标题/方法线索）",
@@ -2082,6 +2159,87 @@
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
             {
+              "pmid": "43175342",
+              "title": "Beat the Clock: Diagnosis-to-Incision Time and Phase-Specific Mortality in Acute Type A Aortic Dissection.",
+              "abstract": "Background/Objectives: Mortality after surgery for acute Type A aortic dissection is usually reported as a single figure. We examined when deaths occur, their determinants in each phase, and the effect of the interval from diagnosis to operation. Methods: Out of 246 patients operated on for aortic disease in 2015-2025, 212 with acute Type A dissection were analysed from entry to the operating room, including deaths in the operating room before and during surgery. Deaths were classified as intra-operative, early (≤30 days), or late (31-365 days). Results: One-year mortality was 25.9%: intra-operative (in the operating room) mortality was 13.2%, early mortality was 8.5%, and late mortality was 4.2%. Conditional 1-year survival rose to 85.3% after leaving the operating room and 94.6% after 30 days. Lower ejection fraction and older age independently predicted 1-year mortality. Patients operated on ≥6 h after diagnosis had higher intra-operative (28.1% vs. 6.8%) and 1-year mortality (43.8% vs. 18.4%; adjusted hazard ratio 2.29, 95% confidence interval 1.33-3.97), whereas outcomes were similar at <3 and 3-6 h; each additional hour was associated with 18% higher odds of operative death. EuroSCORE II under-predicted 30-day mortality (4.6% vs. 21.7%). Conclusions: Half of 1-year mortality occurs in the operating room. Surgery should begin as soon as possible; in this single-centre cohort, an interval of 6 h or more was associated with higher mortality-a threshold that requires external validation. Organised direct-transfer pathways are needed to shorten this interval.",
+              "englishSummary": "Background/Objectives: Mortality after surgery for acute Type A aortic dissection is usually reported as a single figure. We examined when deaths occur, their determinants in each phase, and the effect of the interval from diagnosis to operation. Methods: Out of 246 patients operated on for aortic disease in 2015-2025, 212 with acute Type A dissection were analysed from entry to the operating room, including deaths in the operating room before and during surgery.",
+              "journal": "Journal of clinical medicine",
+              "journalIssns": [
+                "2077-0383"
+              ],
+              "publicationDate": "2026-11-30",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Stanitsa N",
+                "Tempelis E",
+                "Rorris FP",
+                "Chaidogianni E",
+                "Anagnostou E",
+                "Kokotsakis I",
+                "Dedeilias P"
+              ],
+              "affiliations": [
+                "Department of Thoracic and Cardiovascular Surgery, Evangelismos General Hospital, 106 76 Athens, Greece.",
+                "Department of Pediatric and Adult Congenital Heart Surgery, Onassis Hospital, 176 74 Kallithea, Greece.",
+                "Department of Cardiac Surgery, Hygeia Hospital, 151 23 Marousi, Greece.",
+                "Department of Cardiac Surgery, Metropolitan Hospital, 185 47 Pireas, Greece."
+              ],
+              "doi": "10.3390/jcm15239390",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175342/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [
+                "Cohort"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: aortic dissection",
+                "+2 clinical evidence design: cohort",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: surgery"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦急性A型主动脉夹层。主要内容涉及死亡风险或生存结局。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jcr-2077-0383",
+                "impactFactor": {
+                  "value": 3.3,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 170,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 170,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": null
+              },
+              "digestGroup": "vascular",
+              "digestKind": "研究论文",
+              "digestRank": 32,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            },
+            {
               "pmid": "40279372",
               "title": "Global, regional, and national perspectives on aortic aneurysm burden from 1992 to 2021: temporal patterns and age-period-cohort analyses.",
               "abstract": "AIMS: To assess the global, regional, and country-specific trends in the burden of Aortic aneurysm (AA) from 1992 to 2021, with a focus on mortality rates, disability-adjusted life-years (DALYs), and socio-demographic inequalities.\n\nMETHODS AND RESULTS: The Global Burden of Disease (GBD) 2021 study data were utilized to calculate the age-standardized mortality rates (ASMR) and disability-adjusted life-year rates (ASDR) for AA in 204 countries. Temporal patterns were assessed using Joinpoint regression and age-period-cohort modelling. Cross-country inequalities were evaluated using the slope index of inequality (SII) and concentration index. Globally, the disease burden of AA showed a downward trend. The ASMR for AA decreased from 2.57 per 100 000 (95% uncertainty interval (UI): 2.37, 2.72) in 1992 to 1.86 per 100 000 (95% UI: 1.67, 2.00) in 2021 (EAPC: -1.36%). The age effect indicated that the age-specific mortality rate sharply escalates with age, but opposite trends exist in period and cohort effects. The gender-specific analysis confirmed a consistently higher burden in males, with more pronounced reductions in high socio-demographic index (SDI) regions. Cross-country analyses highlighted widening absolute inequalities (SII: 74.4 to 84.1) but reduced relative inequalities (concentration index: 0.48 to 0.28) over time.\n\nCONCLUSION: There is a downward trend in the global burden of AA from 1992 to 2021, with significant disparities observed across genders, age groups, and SDI regions. These findings emphasize the need for prevention through base healthcare services, risk factor management, and equitable access to interventions to effectively address the disproportionate AA burden.",
@@ -2265,6 +2423,86 @@
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             },
             {
+              "pmid": "43175963",
+              "title": "Single-Cell Profiling Identifies FABP5+ Macrophages in Hyperlipidemia-Associated Abdominal Aortic Aneurysm.",
+              "abstract": "Abdominal aortic aneurysm (AAA) is a progressive vascular disease for which effective pharmacological therapies remain limited. Hyperlipidemia is an important risk factor for AAA; however, the cellular heterogeneity of hyperlipidemia-related aneurysmal disease, particularly the roles of distinct macrophage populations, remains incompletely understood. Here, we investigated aortic cellular heterogeneity in a murine AAA model established by adeno-associated virus serotype 8 (AAV8)-mediated PCSK9D377Y overexpression, Western diet feeding, and angiotensin II infusion. We integrated single-cell RNA sequencing with publicly available murine and human datasets and tissue immunofluorescence to characterize cell populations associated with aneurysmal disease. Single-cell profiling revealed extensive immune and stromal remodeling and identified a distinct FABP5+ macrophage population in aneurysmal aortas. FABP5+ macrophages exhibited transcriptional features associated with inflammatory responses and extracellular matrix remodeling. Trajectory analysis suggested a transcriptional continuum from monocytes toward FABP5+ macrophages, whereas NicheNet analysis predicted potential interactions between FABP5+ macrophages and vascular smooth muscle cells, fibroblasts, and endothelial cells. FABP5+ macrophages were also detected in independent murine AAA datasets and human AAA tissues. To explore the therapeutic relevance of FABP5, we evaluated systemic treatment with the FABP5 inhibitor SBFI-26. SBFI-26 treatment was associated with reduced aneurysm formation and aortic dilation, preservation of elastic lamellar integrity, and decreased expression of genes related to inflammation and matrix remodeling. Collectively, these findings identify FABP5+ macrophages as a macrophage population associated with hyperlipidemia-related AAA and support further investigation of FABP5 inhibition as a potential therapeutic strategy for aneurysmal disease.",
+              "englishSummary": "Abdominal aortic aneurysm (AAA) is a progressive vascular disease for which effective pharmacological therapies remain limited. Hyperlipidemia is an important risk factor for AAA; however, the cellular heterogeneity of hyperlipidemia-related aneurysmal disease, particularly the roles of distinct macrophage populations, remains incompletely understood. Here, we investigated aortic cellular heterogeneity in a murine AAA model established by adeno-associated virus serotype 8 (AAV8)-mediated PCSK9D377Y overexpression, Western diet feeding, and angiotensin II infusion.",
+              "journal": "International journal of molecular sciences",
+              "journalIssns": [
+                "1422-0067"
+              ],
+              "publicationDate": "2026-11-21",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Yang W",
+                "Liu G",
+                "Li F",
+                "Xiang W",
+                "Zheng Y",
+                "Wang L"
+              ],
+              "affiliations": [
+                "Department of Vascular Surgery, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100730, China.",
+                "Department of Cardiology, Xuanwu Hospital, Capital Medical University, Beijing 100053, China.",
+                "Department of Vascular Surgery, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital, Chinese Academy of Medical Science and Peking Union Medical College, Beijing 100730, China.",
+                "Department of Nutrition and Food Hygiene, Beijing Key Laboratory of Environment and Aging, School of Public Health, Capital Medical University, Beijing 100069, China."
+              ],
+              "doi": "10.3390/ijms272310520",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175963/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "China Research"
+              ],
+              "studyTypeTags": [
+                "Basic Research"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: aortic aneurysm",
+                "+2 human study: human",
+                "+2 treatment or prognosis relevance: treatment",
+                "+2 China affiliation: China"
+              ],
+              "isChinaResearch": true,
+              "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及单细胞或空间转录组分析。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jcr-1422-0067",
+                "impactFactor": {
+                  "value": 5.6,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 71,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 71,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": null
+              },
+              "digestGroup": "vascular",
+              "digestKind": "研究论文",
+              "digestRank": 32,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            },
+            {
               "pmid": "43044871",
               "title": "Zero Iodine Contrast Endovascular Aortic Repair Using Carbon Dioxide Angiography is Associated with Lower Rates of Renal Deterioration: A Multicentre, Prospective, Propensity Matched Study.",
               "abstract": "OBJECTIVE: This prospective, multicentre, non-randomised, observational cohort study evaluated the association between a carbon dioxide (CO2) only angiography strategy during endovascular aortic repair (EVAR) and midterm renal outcomes compared with procedures requiring adjunctive iodinated contrast media (ICM).\n\nMETHODS: Consecutive patients undergoing EVAR with a standardised CO2 only protocol were included. Patients were stratified according to intra-operative contrast use (CO2 only vs. CO2 + ICM). The primary endpoint was renal deterioration, defined as a persistent increase of one or more chronic kidney disease (CKD) stage(s) confirmed on two consecutive follow up assessments. Secondary endpoints included mortality, re-intervention, and aneurysm related outcomes. Propensity score matching (PSM) was performed to adjust for baseline differences. Multivariable regression and time to event analyses were conducted.\n\nRESULTS: Of 291 patients (median age 78 years), 239 (82%) underwent CO2 only EVAR and 52 (18%) required adjunctive ICM. At midterm follow up (up to 24 months; mean follow up 18 months), renal deterioration was less frequent in the CO2 only group than in the CO2 + ICM group (5% vs. 23%; p < .001). Patients treated with CO2 only angiography had a significantly lower serum creatinine and higher estimated glomerular filtration rate at follow up (p < .001 for both). These findings were confirmed after PSM, with renal deterioration occurring in 6% vs. 23% of patients (p = .023). In the matched cohort, CO2 only angiography remained independently associated with lower odds of CKD stage progression (odds ratio 0.14, 95% confidence interval 0.03 - 0.45; p < .001). Thirty day and midterm mortality and endoleak rates were similar between groups, whereas re-interventions were more frequent in the CO2 + ICM group.\n\nCONCLUSION: A zero iodine contrast, CO2 only angiography strategy during EVAR was associated with a lower rate of renal deterioration. Because patients requiring adjunctive ICM were identified intra-operatively rather than randomly allocated, residual confounding by indication cannot be excluded, despite propensity score matching. These findings support the feasibility of a CO2 first strategy and justify confirmation in randomised studies.",
@@ -2364,225 +2602,54 @@
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             },
             {
-              "pmid": "43166840",
-              "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
-              "abstract": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion.\n\nMETHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024. Clinical characteristics, endoleak types, additional endovascular interventions, reasons for treatment selection, and outcomes of open conversion were evaluated.\n\nRESULTS: Of 86 patients, 36 underwent open conversion and 50 were managed without open conversion. Patients who underwent open conversion were younger than those managed without open conversion (median age, 76 vs 86 years; P < .001). The median interval from initial EVAR to the first documented ≥10 mm sac enlargement was 4.9 years. Additional endovascular reintervention was performed in 47 patients. Among 44 Type II endoleak embolization procedures, 34 (77%) were technically successful, but Type II endoleak was subsequently detected after 19 of these successful procedures (56%). Among 10 patients with a preoperative diagnosis of suspected Type V endoleak who underwent open conversion, previously undetected endoleaks were identified intraoperatively in seven, including Type IIIb in five. No in-hospital deaths or major postoperative complications (Clavien-Dindo grades III-V) occurred after open conversion, although nine patients (25%) developed KDIGO Stage 1 acute kidney injury. Eight deaths from confirmed aneurysm rupture and four unexplained sudden deaths occurred among patients managed without open conversion.\n\nCONCLUSIONS: Patients who developed ≥10 mm aneurysm sac enlargement after EVAR typically showed progressive sac growth over several years, often with Type II endoleak, recurrent endoleak after embolization, or occult Type IIIb endoleak identified only at open conversion. Clinical courses ranged from persistent enlargement to rupture, particularly among older patients managed without surgery. Open conversion remains an important diagnostic and therapeutic option when anatomical limitations or recurrent endoleaks prevent durable endovascular control.",
-              "englishSummary": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion. METHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024.",
-              "journal": "Journal of vascular surgery",
-              "journalIssns": [
-                "1097-6809",
-                "0741-5214"
-              ],
-              "publicationDate": "2026-12-10",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Yoshida K",
-                "Seike Y",
-                "Miyatani K",
-                "Shijo T",
-                "Inoue Y",
-                "Horinouchi H",
-                "Fukuda T",
-                "Matsuda H"
-              ],
-              "affiliations": [
-                "Department of Cardiovascular Surgery, National Cerebral and Cardiovascular Center.",
-                "Department of Cardiovascular Surgery, National Cerebral and Cardiovascular Center. Electronic address: ys46421g@ncvc.go.jp.",
-                "Department of Radiology, National Cerebral and Cardiovascular Center."
-              ],
-              "doi": "10.1016/j.jvs.2026.11.054",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166840/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Aortic Disease",
-                "Endovascular",
-                "Imaging / Diagnosis"
-              ],
-              "studyTypeTags": [],
-              "relevance": "high",
-              "score": 7,
-              "scoreReasons": [
-                "+3 title vascular surgery topic: endovascular",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: treatment"
-              ],
-              "isChinaResearch": false,
-              "summaryZh": "主要内容涉及血管腔内修复。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jvs",
-                "impactFactor": {
-                  "value": 3.9,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 129,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 129,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": {
-                  "zone": 2,
-                  "year": 2025,
-                  "scope": "major",
-                  "verified": true,
-                  "sourceId": "pvd-2025",
-                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-                }
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 30,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43160595",
-              "title": "Ascending Aortic Endovascular Versus Surgical Repair: Assessment of Aortic Stiffness in an Ex Vivo Porcine Study.",
-              "abstract": "OBJECTIVE: Open surgical interposition grafting is the standard treatment for disease of the ascending aorta and proximal aortic arch. Nevertheless, endovascular stent grafting is increasingly applied off label in selected patients. The immediate effects of these repair strategies on ascending aortic stiffness and haemodynamics are currently unknown and can be evaluated under controlled experimental conditions.\n\nMETHODS: A controlled ex vivo porcine model was used to compare ascending aortic repair strategies. Reconstructed porcine thoracic aortae (from pigs aged 10 - 12 months, 160 - 180 kg; mean reconstructed ascending aortic diameter 28.2 ± 3.0 mm) underwent sequential testing under baseline conditions, after deployment of a 10 cm thoracic stent graft, and after replacement with a 10 cm polyethylene terephthalate surgical interposition graft. The primary outcome was pulse wave velocity (PWV). Secondary outcomes included blood pressure components, centreline length at 80, 100, and 120 mmHg, and diameter derived radial distensibility at predefined aortic sites. Haemodynamic conditions were matched across experimental stages. Paired statistical analyses were performed.\n\nRESULTS: Surgical grafting resulted in significantly higher PWV than stent grafting (+8.9%, p = .044). PWV increased from 2.62 ± 0.24 m/s at baseline to 2.91 ± 0.45 m/s after stent grafting (+11%, p = .007) and to 3.17 ± 0.51 m/s after surgical grafting (+21%, p = .001). Systolic pressure increased progressively across conditions, diastolic pressure decreased after surgical grafting, and pulse pressure widened significantly across all comparisons (all p < .001), while mean arterial pressure remained unchanged. Centreline length increased with pressure and repair modality, with the greatest elongation after surgical grafting. Diameter derived radial distensibility at the mid-ascending aorta was progressively reduced with each repair modality, becoming near zero after surgical grafting, whereas distal distensibility was preserved.\n\nCONCLUSION: In this ex vivo porcine model, both endovascular and surgical repair increased aortic stiffening. Surgical interposition grafting of the ascending aorta resulted in greater aortic stiffening and haemodynamic changes than deployment of the endovascular stent graft evaluated in this study.",
-              "englishSummary": "OBJECTIVE: Open surgical interposition grafting is the standard treatment for disease of the ascending aorta and proximal aortic arch. Nevertheless, endovascular stent grafting is increasingly applied off label in selected patients. The immediate effects of these repair strategies on ascending aortic stiffness and haemodynamics are currently unknown and can be evaluated under controlled experimental conditions.",
-              "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
-              "journalIssns": [
-                "1532-2165",
-                "1078-5884"
-              ],
-              "publicationDate": "2026-12-09",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "de Kort JF",
-                "Hasami NA",
-                "Been MG",
-                "Schembri M",
-                "Foresti L",
-                "Caimi A",
-                "Hazenberg CEVB",
-                "Conti M",
-                "Auricchio F",
-                "van Herwaarden JA",
-                "Trimarchi S"
-              ],
-              "affiliations": [
-                "Section of Vascular Surgery, Cardio Thoracic Vascular Department, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Milan, Italy. Electronic address: jasperdkort@gmail.com.",
-                "Section of Vascular Surgery, Cardio Thoracic Vascular Department, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Milan, Italy.",
-                "Department of Vascular Surgery, University Medical Centre Utrecht, Utrecht, The Netherlands.",
-                "Civil Engineering and Architecture Department, Universit&#xe0; degli Studi di Pavia, Pavia, Italy.",
-                "Section of Vascular Surgery, Cardio Thoracic Vascular Department, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Milan, Italy; Dipartimento di Scienze Cliniche e di Comunit&#xe0;, Dipartimento di Eccellenza 2023-2027, Universit&#xe0; degli Studi di Milano, Milan, Italy."
-              ],
-              "doi": "10.1016/j.ejvs.2026.12.007",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43160595/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Endovascular",
-                "Open Surgery",
-                "Vascular Graft / Stent / Device"
-              ],
-              "studyTypeTags": [],
-              "relevance": "high",
-              "score": 7,
-              "scoreReasons": [
-                "+3 title vascular surgery topic: endovascular",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: treatment"
-              ],
-              "isChinaResearch": false,
-              "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复与血管支架。主要内容涉及体外实验或血流模型。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "ejves",
-                "impactFactor": {
-                  "value": 8.5,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 31,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 31,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": {
-                  "zone": 1,
-                  "year": 2025,
-                  "scope": "major",
-                  "verified": true,
-                  "sourceId": "pvd-2025",
-                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-                }
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 30,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43091127",
-              "title": "Sex-Related Differences in Presentation and Outcomes After Surgery for Acute Type A Aortic Dissection.",
-              "abstract": "Background/Objectives: Sex-specific differences are recognized in cardiovascular medicine but remain poorly defined in acute aortic syndromes. We examined the association of sex with early and late outcomes after surgery for acute type A aortic dissection, considering presentation, dissection morphology and operative management. Methods: We retrospectively analyzed 357 consecutive patients (34.2% female) treated between January 2017 and December 2025. Characteristics, dissection morphology, operative strategies and outcomes were compared by sex. Multivariable logistic regression, inverse probability weighting and Cox regression were used. Results: Women were older (median 66 vs. 60 years, p < 0.001) and more often had pericardial tamponade (40.2% vs. 24.3%, p = 0.002) and catecholamine support (45.1% vs. 31.1%, p = 0.009). Thirty-day mortality was 16.4% in women and 14.0% in men (adjusted odds ratio [aOR] 0.85; 95% confidence interval [CI] 0.43-1.63). Results were similar after inverse probability weighting (odds ratio 0.85; 95% CI 0.44-1.63). Five-year survival was 78.6% vs. 81.0% (hazard ratio 0.87; 95% CI 0.53-1.45). New permanent neurologic deficits occurred in 10.7% vs. 7.2% (aOR 1.55; 95% CI 0.68-3.49). Conclusions: Women presented older and more often hemodynamically unstable. After risk adjustment, early mortality, late survival and new permanent neurologic deficits did not differ significantly between sexes. Early mortality was associated with age, malperfusion and hemodynamic instability, but not with female sex.",
-              "englishSummary": "Background/Objectives: Sex-specific differences are recognized in cardiovascular medicine but remain poorly defined in acute aortic syndromes. We examined the association of sex with early and late outcomes after surgery for acute type A aortic dissection, considering presentation, dissection morphology and operative management. Methods: We retrospectively analyzed 357 consecutive patients (34.2% female) treated between January 2017 and December 2025.",
+              "pmid": "43175309",
+              "title": "Balloon Dilatation Strategy, Stent Cell Design and One-Year Outcomes After Carotid Artery Stenting for Symptomatic Stenosis: A Retrospective Cohort Study.",
+              "abstract": "Background/Objectives: Carotid artery stenting (CAS) is an alternative to endarterectomy for selected patients with symptomatic carotid stenosis, but it is unclear whether technical choices made during the procedure influence outcome beyond the periprocedural period. We examined balloon dilatation strategy and stent cell design in relation to one-year major adverse cardiac and cerebrovascular events (MACE). Methods: This retrospective single-centre cohort study included 523 consecutive patients who underwent transfemoral CAS with distal filter protection for symptomatic atherosclerotic stenosis between January 2010 and January 2025. Balloon strategy was classified as predilatation only, direct stenting with post-dilatation, or combined pre- and post-dilatation, and stents as open-cell or closed-cell. The primary outcome was the composite of death from any cause, stroke or myocardial infarction within one year, analysed with multivariable logistic regression. Results: One-year outcome status was available for all 523 patients, and MACE occurred in 143 (27.3%). The 30-day stroke or death rate was 11.5% (60/523). In the clinically adjusted multivariable model, direct stenting followed by post-dilatation was associated with lower odds of one-year MACE compared with predilatation alone (adjusted odds ratio [OR] 0.38, 95% confidence interval [CI] 0.20-0.72). Combined pre- and post-dilatation was also associated with lower odds of MACE (OR 0.50, 95% CI 0.27-0.92). Open-cell stent design (OR 1.88, 95% CI 1.07-3.30) and atrial fibrillation (OR 2.57, 95% CI 1.14-5.82) were associated with higher odds of MACE. Conclusions: In symptomatic patients undergoing protected transfemoral CAS, balloon dilatation strategy and stent cell design were associated with one-year clinical outcomes after adjustment for relevant clinical factors and treatment year. Strategies involving post-dilatation were associated with lower odds of MACE than predilatation alone, whereas open-cell stent design was associated with higher odds. Given the potential for confounding by indication, these findings should be interpreted as exploratory and warrant prospective evaluation.",
+              "englishSummary": "Background/Objectives: Carotid artery stenting (CAS) is an alternative to endarterectomy for selected patients with symptomatic carotid stenosis, but it is unclear whether technical choices made during the procedure influence outcome beyond the periprocedural period. We examined balloon dilatation strategy and stent cell design in relation to one-year major adverse cardiac and cerebrovascular events (MACE). Methods: This retrospective single-centre cohort study included 523 consecutive patients who underwent transfemoral CAS with distal filter protection for symptomatic atherosclerotic stenosis between January 2010 and January 2025.",
               "journal": "Journal of clinical medicine",
               "journalIssns": [
                 "2077-0383"
               ],
-              "publicationDate": "2026-11-20",
+              "publicationDate": "2026-11-28",
               "publicationDatePrecision": "day",
               "authors": [
-                "Gottsberger J",
-                "Huber F",
-                "Szalkiewicz P",
-                "Schachner B",
-                "Zierer AF"
+                "Akt&#xfc;rk S",
+                "Karag&#xf6;z U",
+                "Ball&#x131; &#xd6;",
+                "Yo&#x11f;urt&#xe7;u M",
+                "Nazl&#x131; C",
+                "Karaca M",
+                "Emren SV"
               ],
               "affiliations": [
-                "Department for Cardiothoracic and Vascular Surgery, Johannes Kepler University Linz, Kepler University Hospital GmbH, 4020 Linz, Austria."
+                "Department of Cardiology, &#x130;zmir K&#xe2;tip &#xc7;elebi University Atat&#xfc;rk Training and Research Hospital, &#x130;zmir 35360, T&#xfc;rkiye.",
+                "Department of Interventional Radiology, &#x130;zmir K&#xe2;tip &#xc7;elebi University Atat&#xfc;rk Training and Research Hospital, &#x130;zmir 35360, T&#xfc;rkiye.",
+                "Department of Interventional Radiology, Tire State Hospital, &#x130;zmir 35900, T&#xfc;rkiye."
               ],
-              "doi": "10.3390/jcm15229096",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43091127/",
+              "doi": "10.3390/jcm15239357",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175309/",
               "publicationTypes": [
                 "Journal Article"
               ],
               "topicTags": [
-                "Aortic Disease"
+                "Carotid Disease",
+                "Endovascular",
+                "Open Surgery",
+                "Vascular Graft / Stent / Device"
               ],
-              "studyTypeTags": [],
+              "studyTypeTags": [
+                "Cohort",
+                "Basic Research"
+              ],
               "relevance": "high",
-              "score": 7,
+              "score": 6,
               "scoreReasons": [
-                "+3 title vascular surgery topic: aortic dissection",
+                "+2 clinical evidence design: cohort",
                 "+2 human study: patients",
-                "+2 treatment or prognosis relevance: surgery"
+                "+2 treatment or prognosis relevance: treatment"
               ],
               "isChinaResearch": false,
-              "summaryZh": "这篇文献聚焦急性A型主动脉夹层。",
+              "summaryZh": "这项队列研究聚焦颈动脉狭窄及其治疗与支架或腔内移植物。",
               "source": "PubMed",
               "summaryBasis": "title-and-objective-rules",
               "journalMetrics": {
@@ -2611,99 +2678,10 @@
                 "cas": null
               },
               "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 30,
+              "digestKind": "Cohort（标题/方法线索）",
+              "digestRank": 31,
               "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43048814",
-              "title": "Longitudinal Trends of Intact and Ruptured Abdominal Aortic Aneurysm Repairs in the United States: A Cross-Sectional Study.",
-              "abstract": "BACKGROUND: The COVID-19 pandemic disrupted access to elective procedures and routine care. Given the risk of abdominal aortic aneurysm (AAA) rupture, understanding repair trends is important to assess the impact of the pandemic on vascular outcomes.\n\nMETHODS: This repeated cross-sectional analysis used the TriNetX network, a multicenter US electronic health records database. We included 423 874 patients diagnosed with AAA from 2016 to 2024. Patients were categorized by clinical presentation-intact AAA and ruptured AAA-and stratified by surgical approach: endovascular aneurysm repair or open aneurysm repair. Annual trends in AAA repair rates were assessed using joinpoint regression to calculate annual percentage change.\n\nRESULTS: Among 19 330 AAA repairs, 3791 (19.6%) were open aneurysm repair, and 15 539 (80.4%) were endovascular aneurysm repair. From 2018 to 2024, 1623 repairs (9.9%) were for ruptured AAA and 14 835 (90.1%) were for intact AAA. The rate of intact AAA repairs initially remained stable from 2018 to 2022 but significantly decreased after the pandemic from 2022 to 2024 (annual percentage change, -2.87% [95% CI, -10.95 to -1.00]). In contrast, ruptured AAA repairs rates shifted sharply during the pandemic, with an established prepandemic decline in ruptured repairs from 2018 to 2020 (annual percentage change, -11.48%) reversed, with an increase from 2020 to 2022 (annual percentage change +12.01%), before declining from 2022 to 2024 (annual percentage change, -11.00%).\n\nCONCLUSIONS: In this retrospective cross-sectional study, repairs for intact AAA declined, while repairs for ruptured AAA increased during the pandemic period. These trends suggest that potential delays in routine surveillance and elective surgery during the pandemic may have increased acute presentations.",
-              "englishSummary": "BACKGROUND: The COVID-19 pandemic disrupted access to elective procedures and routine care. Given the risk of abdominal aortic aneurysm (AAA) rupture, understanding repair trends is important to assess the impact of the pandemic on vascular outcomes. METHODS: This repeated cross-sectional analysis used the TriNetX network, a multicenter US electronic health records database.",
-              "journal": "Journal of the American Heart Association",
-              "journalIssns": [
-                "2047-9980"
-              ],
-              "publicationDate": "2026-11-18",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Luu IY",
-                "Hong AT",
-                "Lin F",
-                "Han SM",
-                "Pyun AJ",
-                "Miranda E",
-                "Zenilman A",
-                "Tan TW"
-              ],
-              "affiliations": [
-                "Division of Vascular Surgery and Endovascular Therapy, Department of Surgery, Keck School of Medicine University of Southern California Los Angeles CA USA.",
-                "University of South Florida Morsani College of Medicine Tampa FL USA.",
-                "Department of Surgery New York University Grossman School of Medicine New York NY USA."
-              ],
-              "doi": "10.1161/JAHA.125.045275",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43048814/",
-              "publicationTypes": [
-                "Journal Article",
-                "Multicenter Study",
-                "Observational Study"
-              ],
-              "topicTags": [
-                "Aortic Disease",
-                "Endovascular",
-                "Imaging / Diagnosis"
-              ],
-              "studyTypeTags": [],
-              "relevance": "high",
-              "score": 7,
-              "scoreReasons": [
-                "+3 title vascular surgery topic: aortic aneurysm",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: surgery"
-              ],
-              "isChinaResearch": false,
-              "summaryZh": "这篇文献聚焦腹主动脉瘤。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jaha",
-                "impactFactor": {
-                  "value": 6,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 62,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=62",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 62,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=62",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": {
-                  "zone": 1,
-                  "year": 2025,
-                  "scope": "major",
-                  "verified": true,
-                  "sourceId": "cardio-2025",
-                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/10061332-1719-4850-8894-ec27d6e3f531.pdf",
-                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·心血管系统（JIF 2024 / 中科院大类2025）"
-                }
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 30,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             }
           ],
           "chinaArticles": [
@@ -2870,6 +2848,86 @@
               "digestRank": 32,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43175963",
+              "title": "Single-Cell Profiling Identifies FABP5+ Macrophages in Hyperlipidemia-Associated Abdominal Aortic Aneurysm.",
+              "abstract": "Abdominal aortic aneurysm (AAA) is a progressive vascular disease for which effective pharmacological therapies remain limited. Hyperlipidemia is an important risk factor for AAA; however, the cellular heterogeneity of hyperlipidemia-related aneurysmal disease, particularly the roles of distinct macrophage populations, remains incompletely understood. Here, we investigated aortic cellular heterogeneity in a murine AAA model established by adeno-associated virus serotype 8 (AAV8)-mediated PCSK9D377Y overexpression, Western diet feeding, and angiotensin II infusion. We integrated single-cell RNA sequencing with publicly available murine and human datasets and tissue immunofluorescence to characterize cell populations associated with aneurysmal disease. Single-cell profiling revealed extensive immune and stromal remodeling and identified a distinct FABP5+ macrophage population in aneurysmal aortas. FABP5+ macrophages exhibited transcriptional features associated with inflammatory responses and extracellular matrix remodeling. Trajectory analysis suggested a transcriptional continuum from monocytes toward FABP5+ macrophages, whereas NicheNet analysis predicted potential interactions between FABP5+ macrophages and vascular smooth muscle cells, fibroblasts, and endothelial cells. FABP5+ macrophages were also detected in independent murine AAA datasets and human AAA tissues. To explore the therapeutic relevance of FABP5, we evaluated systemic treatment with the FABP5 inhibitor SBFI-26. SBFI-26 treatment was associated with reduced aneurysm formation and aortic dilation, preservation of elastic lamellar integrity, and decreased expression of genes related to inflammation and matrix remodeling. Collectively, these findings identify FABP5+ macrophages as a macrophage population associated with hyperlipidemia-related AAA and support further investigation of FABP5 inhibition as a potential therapeutic strategy for aneurysmal disease.",
+              "englishSummary": "Abdominal aortic aneurysm (AAA) is a progressive vascular disease for which effective pharmacological therapies remain limited. Hyperlipidemia is an important risk factor for AAA; however, the cellular heterogeneity of hyperlipidemia-related aneurysmal disease, particularly the roles of distinct macrophage populations, remains incompletely understood. Here, we investigated aortic cellular heterogeneity in a murine AAA model established by adeno-associated virus serotype 8 (AAV8)-mediated PCSK9D377Y overexpression, Western diet feeding, and angiotensin II infusion.",
+              "journal": "International journal of molecular sciences",
+              "journalIssns": [
+                "1422-0067"
+              ],
+              "publicationDate": "2026-11-21",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Yang W",
+                "Liu G",
+                "Li F",
+                "Xiang W",
+                "Zheng Y",
+                "Wang L"
+              ],
+              "affiliations": [
+                "Department of Vascular Surgery, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100730, China.",
+                "Department of Cardiology, Xuanwu Hospital, Capital Medical University, Beijing 100053, China.",
+                "Department of Vascular Surgery, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital, Chinese Academy of Medical Science and Peking Union Medical College, Beijing 100730, China.",
+                "Department of Nutrition and Food Hygiene, Beijing Key Laboratory of Environment and Aging, School of Public Health, Capital Medical University, Beijing 100069, China."
+              ],
+              "doi": "10.3390/ijms272310520",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175963/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "China Research"
+              ],
+              "studyTypeTags": [
+                "Basic Research"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: aortic aneurysm",
+                "+2 human study: human",
+                "+2 treatment or prognosis relevance: treatment",
+                "+2 China affiliation: China"
+              ],
+              "isChinaResearch": true,
+              "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及单细胞或空间转录组分析。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jcr-1422-0067",
+                "impactFactor": {
+                  "value": 5.6,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 71,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 71,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": null
+              },
+              "digestGroup": "vascular",
+              "digestKind": "研究论文",
+              "digestRank": 32,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             }
           ]
         }
@@ -2879,15 +2937,15 @@
       "id": "hydrogen-brain-iri",
       "title": "氢气治疗与脑缺血再灌注",
       "fileName": "topic-hydrogen-brain-iri.json",
-      "libraryCount": 567,
+      "libraryCount": 523,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-12T10:31:46.777Z",
+      "lastSuccessfulUpdate": "2026-12-13T08:34:33.524Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 26,
-            "directHighRelevance": 14,
+            "recentPublications": 25,
+            "directHighRelevance": 13,
             "metricsPending": 7,
             "eligible": 3
           },
@@ -3467,10 +3525,10 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 131,
-            "directHighRelevance": 68,
-            "metricsPending": 38,
-            "eligible": 8
+            "recentPublications": 129,
+            "directHighRelevance": 67,
+            "metricsPending": 36,
+            "eligible": 11
           },
           "articles": [
             {
@@ -3570,6 +3628,82 @@
               "digestRank": 37,
               "digestIsReview": false,
               "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。RCT；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43174437",
+              "title": "Admission Glucose-to-Lymphocyte Ratio and Outcomes in Critically Ill Patients with Acute Ischemic Stroke: A Retrospective Single-Center Cohort Study.",
+              "abstract": "Background/Objectives: The glucose-to-lymphocyte ratio (GLR) combines two routinely available parameters reflecting the systemic response to acute cerebral ischemia. We investigated its association with intensive care unit (ICU) mortality and 3-month functional outcome in critically ill patients with acute ischemic stroke (AIS). Methods: This retrospective single-center cohort study included 308 adults with AIS who remained in a neurological ICU for at least 24 h (January 2024-May 2025). GLR was calculated from the first blood sample on ICU admission, collected after treatment in patients receiving reperfusion therapy (79.9%). Associations with ICU mortality and poor 3-month outcome (modified Rankin Scale score ≥ 3) were assessed by multivariable logistic regression using log2-transformed GLR. Results: Forty-nine patients (15.9%) died in the ICU. Each doubling of GLR was associated with ICU mortality (adjusted OR, 1.75; 95% CI, 1.18-2.58) and poor functional outcome (adjusted OR, 1.49; 95% CI, 1.06-2.08). Adding GLR to clinical models did not significantly improve discrimination (ICU mortality: AUC, 0.816 without vs. 0.837 with GLR; p = 0.149), and entering glucose and lymphocyte count separately performed similarly. Among the ICU survivors and patients alive at 3 months, associations with functional outcome were attenuated, with confidence intervals including 1. Conclusions: In patients with AIS who remained in the ICU for at least 24 h, higher GLR on ICU admission was independently associated with ICU mortality and poor 3-month outcome. Measured mostly after reperfusion therapy, GLR is not a pretreatment biomarker and did not meaningfully improve risk stratification beyond established severity scores. Subgroup and sensitivity analyses are exploratory and hypothesis-generating, and external validation is required.",
+              "englishSummary": "Background/Objectives: The glucose-to-lymphocyte ratio (GLR) combines two routinely available parameters reflecting the systemic response to acute cerebral ischemia. We investigated its association with intensive care unit (ICU) mortality and 3-month functional outcome in critically ill patients with acute ischemic stroke (AIS). Methods: This retrospective single-center cohort study included 308 adults with AIS who remained in a neurological ICU for at least 24 h (January 2024-May 2025).",
+              "journal": "Diagnostics (Basel, Switzerland)",
+              "journalIssns": [
+                "2075-4418"
+              ],
+              "publicationDate": "2026-12-01",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Koc Yamanyar G",
+                "Haki C",
+                "Kamisli O",
+                "Aydin Kul S",
+                "Cetin N",
+                "Kamisli S"
+              ],
+              "affiliations": [
+                "Neurocritical Care Unit, Department of Neurology, Bursa City Hospital, Bursa 16250, T&#xfc;rkiye.",
+                "Department of Neurology, Bursa City Hospital, Faculty of Medicine, University of Health Sciences, Bursa 16250, T&#xfc;rkiye."
+              ],
+              "doi": "10.3390/diagnostics16234041",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43174437/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Brain Ischemia / Reperfusion"
+              ],
+              "studyTypeTags": [
+                "Cohort"
+              ],
+              "relevance": "high",
+              "score": 5,
+              "scoreReasons": [
+                "+2 专题匹配: Brain Ischemia / Reperfusion",
+                "+3 标题命中专题词"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这项队列研究聚焦缺血性卒中或脑缺血。主要内容涉及死亡风险或生存结局、功能恢复。",
+              "source": "PubMed",
+              "researchDirection": "hydrogen-brain-iri",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jcr-2075-4418",
+                "impactFactor": {
+                  "value": 3.8,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 137,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=137",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 137,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=137",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": null
+              },
+              "digestGroup": "hydrogen-brain-iri",
+              "digestKind": "Cohort（标题/方法线索）",
+              "digestRank": 30,
+              "digestIsReview": false,
+              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
             {
               "pmid": "43160286",
@@ -3758,6 +3892,80 @@
               "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             },
             {
+              "pmid": "43175210",
+              "title": "Clinical Outcomes of Acute Ischemic Stroke Treatment in Patients with Cancer: A Retrospective Study.",
+              "abstract": "Objectives: Cancer is a known risk factor for stroke development. Advances in treatment increase the number of long-term survivors yet concurrently raise cerebrovascular disease risk. The interplay of cancer-related factors complicates acute ischemic stroke prognosis. The uncertainty often causes clinicians to hesitate when selecting reperfusion therapies for this specific group. This study aims to investigate the short-term 3-month functional outcomes and the 6-month mortality rate after ischemic stroke in patients with cancer to identify related risk factors. Methods: A retrospective analysis was conducted on 1790 ischemic stroke cases from January 2018 to June 2023. Basic information, stroke risk factors, and reperfusion therapy were recorded to determine whether any of them would affect the functional status 3 months after stroke and the 6-month mortality rate. Results: Among 1790 patients with acute ischemic stroke, 14.6% had a history of cancer. Patients with cancer showed poor 3-month functional outcomes (mRS 4-6) and a higher mortality rate at 6 months (both p < 0.001). Older age, female sex, and active cancer were factors associated with poor 3-month outcomes, while active cancer was associated with the 6-month mortality. Lung cancer was the most common individual cancer type, accounting for the largest proportion of patients with poor 3-month functional outcomes (23.7%) and 6-month deaths (42.3%). Neither EVT nor rt-PA showed a significant association with 3-month functional outcome. Conclusions: In our study, acute reperfusion therapies were not significantly associated with 3-month functional outcomes in patients with cancer. These findings suggest that a considerable proportion of ischemic stroke patients with cancer has a favorable outcome at 3 months, underscoring the importance of appropriate patient selection and optimal cancer treatment.",
+              "englishSummary": "Objectives: Cancer is a known risk factor for stroke development. Advances in treatment increase the number of long-term survivors yet concurrently raise cerebrovascular disease risk. The interplay of cancer-related factors complicates acute ischemic stroke prognosis.",
+              "journal": "Journal of clinical medicine",
+              "journalIssns": [
+                "2077-0383"
+              ],
+              "publicationDate": "2026-11-25",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Chen KW",
+                "Lin XH",
+                "Hsu CF",
+                "Yu CW",
+                "Chi HY"
+              ],
+              "affiliations": [
+                "Department of Neurology, Chung Shan Medical University Hospital, Taichung 40201, Taiwan.",
+                "Department of Neurology, Chung Shan Medical University, Taichung 40201, Taiwan."
+              ],
+              "doi": "10.3390/jcm15239255",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175210/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Brain Ischemia / Reperfusion",
+                "China Research"
+              ],
+              "studyTypeTags": [],
+              "relevance": "high",
+              "score": 5,
+              "scoreReasons": [
+                "+2 专题匹配: Brain Ischemia / Reperfusion",
+                "+3 标题命中专题词"
+              ],
+              "isChinaResearch": true,
+              "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。主要内容涉及死亡风险或生存结局、功能恢复。",
+              "source": "PubMed",
+              "researchDirection": "hydrogen-brain-iri",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jcr-2077-0383",
+                "impactFactor": {
+                  "value": 3.3,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 170,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 170,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": null
+              },
+              "digestGroup": "hydrogen-brain-iri",
+              "digestKind": "研究论文",
+              "digestRank": 28,
+              "digestIsReview": false,
+              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            },
+            {
               "pmid": "43097958",
               "title": "Transcriptional activation of PFKL by NUCKS1 promotes neuronal glycolysis and injury after cerebral ischemia-reperfusion.",
               "abstract": "Cerebral ischemia-reperfusion (I/R) injury is a major determinant of poor outcomes in ischemic stroke, and its pathogenesis is closely linked to neuronal glycolytic activation. Here, we identified nuclear casein kinase and cyclin-dependent kinase substrate 1 (NUCKS1) as a transcription factor that is markedly upregulated in neurons after cerebral I/R. Neuron-specific NUCKS1 deletion in mice suppressed apoptosis, reduced infarct volume, and improved neurological function. Mechanistically, NUCKS1 transcriptionally activated the glycolytic enzyme phosphofructokinase liver-type (PFKL), enhancing neuronal glycolytic flux and leading to lactate accumulation and excessive reactive oxygen species production. This metabolic shift activated the B-cell lymphoma 2/BAX/caspase-3 apoptotic pathway. Targeted modulation of the NUCKS1-PFKL axis using an engineered adeno-associated viral vector (AAV-PHP.eB-hSyn) significantly mitigated cerebral I/R injury, and this axis was recapitulated in human induced pluripotent stem cell-derived cortical neurons. These findings establish the NUCKS1-PFKL axis as a key regulator of neuronal glycolysis and highlight it as a potential preventive intervention target for ischemic stroke.",
@@ -3855,6 +4063,88 @@
                   "scope": "source-listed",
                   "categories": [],
                   "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": null
+              },
+              "digestGroup": "hydrogen-brain-iri",
+              "digestKind": "研究论文",
+              "digestRank": 28,
+              "digestIsReview": false,
+              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43176021",
+              "title": "Multi-Omic Analysis Prioritizes an R-Loop-Associated Gene Program with Prominent Microglial Signals in Focal Cerebral Ischemia-Reperfusion Injury.",
+              "abstract": "Cerebral ischemia-reperfusion injury triggers excitotoxic, oxidative, and inflammatory cascades whose epigenetic and transcriptional underpinnings remain incompletely understood. The possible contribution of R-loops, three-stranded structures comprising an RNA-DNA hybrid and a displaced DNA strand, to this pathology has not been systematically examined. We integrated five bulk transcriptomic datasets, two single-cell RNA-seq cohorts (101,602 cells in total), a single-nucleus ATAC-seq time series, and microglial H3K27ac HiChIP to profile a curated set of 32 R-loop-associated genes across species, cell types, and molecular layers. These genes exhibited partially overlapping yet heterogeneous alterations, with one of the most prominent cell-type-specific signatures observed in microglia; single-cell analyses localized directional expression changes within cell types and characterized shifts in recovered immune-cell composition. An eight-dimensional evidence score prioritized a candidate network centered on Dhx9, Brca1, Pif1, Rnaseh1, and Parp1, whereas a transcription-accessibility-based R-loop susceptibility proxy ranked Ddx21 highest among the evaluated candidates (Δ = +0.275), an uncalibrated ranking that did not correlate significantly with the multi-omic evidence score. These data are consistent with, but do not prove, a model whereby ischemia-reperfusion engages a microglia-enriched R-loop-associated program spanning RNA-DNA hybrid metabolism, DNA damage response, RNA processing, and inflammation. These computational findings are hypothesis-generating and do not establish R-loop accumulation or causality; the framework nonetheless prioritizes testable candidate genes in focal ischemic brain injury for subsequent, independently validated investigation.",
+              "englishSummary": "Cerebral ischemia-reperfusion injury triggers excitotoxic, oxidative, and inflammatory cascades whose epigenetic and transcriptional underpinnings remain incompletely understood. The possible contribution of R-loops, three-stranded structures comprising an RNA-DNA hybrid and a displaced DNA strand, to this pathology has not been systematically examined. We integrated five bulk transcriptomic datasets, two single-cell RNA-seq cohorts (101,602 cells in total), a single-nucleus ATAC-seq time series, and microglial H3K27ac HiChIP to profile a curated set of 32 R-loop-associated genes across species, cell types, and molecular layers.",
+              "journal": "International journal of molecular sciences",
+              "journalIssns": [
+                "1422-0067"
+              ],
+              "publicationDate": "2026-11-23",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Jiang ZH",
+                "Wang XS",
+                "Shao R",
+                "Cheng WJ",
+                "Shan ZY",
+                "Hang CC",
+                "Zhao X",
+                "Li H",
+                "Tang ZR",
+                "An L"
+              ],
+              "affiliations": [
+                "Department of Emergency Medicine, Beijing Chaoyang Hospital, Capital Medical University, Beijing Key Laboratory of Cardiopulmonary-Cerebral Resuscitation Innovation and Translation, Beijing 100020, China.",
+                "Department of Cardiovascular Surgery, Beijing Anzhen Hospital, Capital Medical University, Beijing 100029, China.",
+                "Department of Cardiology, Beijing Chaoyang Hospital, Capital Medical University, Beijing 100020, China."
+              ],
+              "doi": "10.3390/ijms272310580",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43176021/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Brain Ischemia / Reperfusion",
+                "China Research"
+              ],
+              "studyTypeTags": [
+                "Basic Research"
+              ],
+              "relevance": "high",
+              "score": 5,
+              "scoreReasons": [
+                "+2 专题匹配: Brain Ischemia / Reperfusion",
+                "+3 标题命中专题词"
+              ],
+              "isChinaResearch": true,
+              "summaryZh": "这篇文献聚焦脑缺血再灌注损伤。",
+              "source": "PubMed",
+              "researchDirection": "hydrogen-brain-iri",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jcr-1422-0067",
+                "impactFactor": {
+                  "value": 5.6,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 71,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 71,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
                   "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
                 },
                 "cas": null
@@ -4496,6 +4786,80 @@
               "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             },
             {
+              "pmid": "43175210",
+              "title": "Clinical Outcomes of Acute Ischemic Stroke Treatment in Patients with Cancer: A Retrospective Study.",
+              "abstract": "Objectives: Cancer is a known risk factor for stroke development. Advances in treatment increase the number of long-term survivors yet concurrently raise cerebrovascular disease risk. The interplay of cancer-related factors complicates acute ischemic stroke prognosis. The uncertainty often causes clinicians to hesitate when selecting reperfusion therapies for this specific group. This study aims to investigate the short-term 3-month functional outcomes and the 6-month mortality rate after ischemic stroke in patients with cancer to identify related risk factors. Methods: A retrospective analysis was conducted on 1790 ischemic stroke cases from January 2018 to June 2023. Basic information, stroke risk factors, and reperfusion therapy were recorded to determine whether any of them would affect the functional status 3 months after stroke and the 6-month mortality rate. Results: Among 1790 patients with acute ischemic stroke, 14.6% had a history of cancer. Patients with cancer showed poor 3-month functional outcomes (mRS 4-6) and a higher mortality rate at 6 months (both p < 0.001). Older age, female sex, and active cancer were factors associated with poor 3-month outcomes, while active cancer was associated with the 6-month mortality. Lung cancer was the most common individual cancer type, accounting for the largest proportion of patients with poor 3-month functional outcomes (23.7%) and 6-month deaths (42.3%). Neither EVT nor rt-PA showed a significant association with 3-month functional outcome. Conclusions: In our study, acute reperfusion therapies were not significantly associated with 3-month functional outcomes in patients with cancer. These findings suggest that a considerable proportion of ischemic stroke patients with cancer has a favorable outcome at 3 months, underscoring the importance of appropriate patient selection and optimal cancer treatment.",
+              "englishSummary": "Objectives: Cancer is a known risk factor for stroke development. Advances in treatment increase the number of long-term survivors yet concurrently raise cerebrovascular disease risk. The interplay of cancer-related factors complicates acute ischemic stroke prognosis.",
+              "journal": "Journal of clinical medicine",
+              "journalIssns": [
+                "2077-0383"
+              ],
+              "publicationDate": "2026-11-25",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Chen KW",
+                "Lin XH",
+                "Hsu CF",
+                "Yu CW",
+                "Chi HY"
+              ],
+              "affiliations": [
+                "Department of Neurology, Chung Shan Medical University Hospital, Taichung 40201, Taiwan.",
+                "Department of Neurology, Chung Shan Medical University, Taichung 40201, Taiwan."
+              ],
+              "doi": "10.3390/jcm15239255",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175210/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Brain Ischemia / Reperfusion",
+                "China Research"
+              ],
+              "studyTypeTags": [],
+              "relevance": "high",
+              "score": 5,
+              "scoreReasons": [
+                "+2 专题匹配: Brain Ischemia / Reperfusion",
+                "+3 标题命中专题词"
+              ],
+              "isChinaResearch": true,
+              "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。主要内容涉及死亡风险或生存结局、功能恢复。",
+              "source": "PubMed",
+              "researchDirection": "hydrogen-brain-iri",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jcr-2077-0383",
+                "impactFactor": {
+                  "value": 3.3,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 170,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 170,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": null
+              },
+              "digestGroup": "hydrogen-brain-iri",
+              "digestKind": "研究论文",
+              "digestRank": 28,
+              "digestIsReview": false,
+              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            },
+            {
               "pmid": "43097958",
               "title": "Transcriptional activation of PFKL by NUCKS1 promotes neuronal glycolysis and injury after cerebral ischemia-reperfusion.",
               "abstract": "Cerebral ischemia-reperfusion (I/R) injury is a major determinant of poor outcomes in ischemic stroke, and its pathogenesis is closely linked to neuronal glycolytic activation. Here, we identified nuclear casein kinase and cyclin-dependent kinase substrate 1 (NUCKS1) as a transcription factor that is markedly upregulated in neurons after cerebral I/R. Neuron-specific NUCKS1 deletion in mice suppressed apoptosis, reduced infarct volume, and improved neurological function. Mechanistically, NUCKS1 transcriptionally activated the glycolytic enzyme phosphofructokinase liver-type (PFKL), enhancing neuronal glycolytic flux and leading to lactate accumulation and excessive reactive oxygen species production. This metabolic shift activated the B-cell lymphoma 2/BAX/caspase-3 apoptotic pathway. Targeted modulation of the NUCKS1-PFKL axis using an engineered adeno-associated viral vector (AAV-PHP.eB-hSyn) significantly mitigated cerebral I/R injury, and this axis was recapitulated in human induced pluripotent stem cell-derived cortical neurons. These findings establish the NUCKS1-PFKL axis as a key regulator of neuronal glycolysis and highlight it as a potential preventive intervention target for ischemic stroke.",
@@ -4593,6 +4957,88 @@
                   "scope": "source-listed",
                   "categories": [],
                   "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=10",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": null
+              },
+              "digestGroup": "hydrogen-brain-iri",
+              "digestKind": "研究论文",
+              "digestRank": 28,
+              "digestIsReview": false,
+              "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43176021",
+              "title": "Multi-Omic Analysis Prioritizes an R-Loop-Associated Gene Program with Prominent Microglial Signals in Focal Cerebral Ischemia-Reperfusion Injury.",
+              "abstract": "Cerebral ischemia-reperfusion injury triggers excitotoxic, oxidative, and inflammatory cascades whose epigenetic and transcriptional underpinnings remain incompletely understood. The possible contribution of R-loops, three-stranded structures comprising an RNA-DNA hybrid and a displaced DNA strand, to this pathology has not been systematically examined. We integrated five bulk transcriptomic datasets, two single-cell RNA-seq cohorts (101,602 cells in total), a single-nucleus ATAC-seq time series, and microglial H3K27ac HiChIP to profile a curated set of 32 R-loop-associated genes across species, cell types, and molecular layers. These genes exhibited partially overlapping yet heterogeneous alterations, with one of the most prominent cell-type-specific signatures observed in microglia; single-cell analyses localized directional expression changes within cell types and characterized shifts in recovered immune-cell composition. An eight-dimensional evidence score prioritized a candidate network centered on Dhx9, Brca1, Pif1, Rnaseh1, and Parp1, whereas a transcription-accessibility-based R-loop susceptibility proxy ranked Ddx21 highest among the evaluated candidates (Δ = +0.275), an uncalibrated ranking that did not correlate significantly with the multi-omic evidence score. These data are consistent with, but do not prove, a model whereby ischemia-reperfusion engages a microglia-enriched R-loop-associated program spanning RNA-DNA hybrid metabolism, DNA damage response, RNA processing, and inflammation. These computational findings are hypothesis-generating and do not establish R-loop accumulation or causality; the framework nonetheless prioritizes testable candidate genes in focal ischemic brain injury for subsequent, independently validated investigation.",
+              "englishSummary": "Cerebral ischemia-reperfusion injury triggers excitotoxic, oxidative, and inflammatory cascades whose epigenetic and transcriptional underpinnings remain incompletely understood. The possible contribution of R-loops, three-stranded structures comprising an RNA-DNA hybrid and a displaced DNA strand, to this pathology has not been systematically examined. We integrated five bulk transcriptomic datasets, two single-cell RNA-seq cohorts (101,602 cells in total), a single-nucleus ATAC-seq time series, and microglial H3K27ac HiChIP to profile a curated set of 32 R-loop-associated genes across species, cell types, and molecular layers.",
+              "journal": "International journal of molecular sciences",
+              "journalIssns": [
+                "1422-0067"
+              ],
+              "publicationDate": "2026-11-23",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Jiang ZH",
+                "Wang XS",
+                "Shao R",
+                "Cheng WJ",
+                "Shan ZY",
+                "Hang CC",
+                "Zhao X",
+                "Li H",
+                "Tang ZR",
+                "An L"
+              ],
+              "affiliations": [
+                "Department of Emergency Medicine, Beijing Chaoyang Hospital, Capital Medical University, Beijing Key Laboratory of Cardiopulmonary-Cerebral Resuscitation Innovation and Translation, Beijing 100020, China.",
+                "Department of Cardiovascular Surgery, Beijing Anzhen Hospital, Capital Medical University, Beijing 100029, China.",
+                "Department of Cardiology, Beijing Chaoyang Hospital, Capital Medical University, Beijing 100020, China."
+              ],
+              "doi": "10.3390/ijms272310580",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43176021/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Brain Ischemia / Reperfusion",
+                "China Research"
+              ],
+              "studyTypeTags": [
+                "Basic Research"
+              ],
+              "relevance": "high",
+              "score": 5,
+              "scoreReasons": [
+                "+2 专题匹配: Brain Ischemia / Reperfusion",
+                "+3 标题命中专题词"
+              ],
+              "isChinaResearch": true,
+              "summaryZh": "这篇文献聚焦脑缺血再灌注损伤。",
+              "source": "PubMed",
+              "researchDirection": "hydrogen-brain-iri",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jcr-1422-0067",
+                "impactFactor": {
+                  "value": 5.6,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 71,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 71,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
                   "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
                 },
                 "cas": null
@@ -4955,9 +5401,9 @@
       "id": "vascular-flow-vibration",
       "title": "血流震颤与血管功能检测",
       "fileName": "topic-vascular-flow-vibration.json",
-      "libraryCount": 76,
+      "libraryCount": 75,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-12T10:31:46.777Z",
+      "lastSuccessfulUpdate": "2026-12-13T08:34:33.524Z",
       "periods": {
         "7": {
           "days": 7,
@@ -4973,7 +5419,7 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 9,
+            "recentPublications": 10,
             "directHighRelevance": 1,
             "metricsPending": 1,
             "eligible": 0
@@ -4987,9 +5433,9 @@
       "id": "biodegradable-stents",
       "title": "可降解支架",
       "fileName": "topic-biodegradable-stents.json",
-      "libraryCount": 63,
+      "libraryCount": 60,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-12T10:31:46.777Z",
+      "lastSuccessfulUpdate": "2026-12-13T08:34:33.524Z",
       "periods": {
         "7": {
           "days": 7,
@@ -5181,9 +5627,9 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 15,
-            "directHighRelevance": 12,
-            "metricsPending": 7,
+            "recentPublications": 16,
+            "directHighRelevance": 11,
+            "metricsPending": 6,
             "eligible": 2
           },
           "articles": [
@@ -5565,12 +6011,12 @@
       "fileName": "topic-neurovascular-bioelectric.json",
       "libraryCount": 60,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-12T10:31:46.777Z",
+      "lastSuccessfulUpdate": "2026-12-13T08:34:33.524Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 1,
+            "recentPublications": 2,
             "directHighRelevance": 0,
             "metricsPending": 0,
             "eligible": 0
@@ -5581,7 +6027,7 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 10,
+            "recentPublications": 11,
             "directHighRelevance": 0,
             "metricsPending": 0,
             "eligible": 0
@@ -7140,6 +7586,83 @@
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
+          "pmid": "43175457",
+          "title": "Aneurysm Extent and Distribution as Determinants of Survival After Complex Endovascular Aortic Repair.",
+          "abstract": "Objective: The aim of the present investigation was to assess whether the anatomical extent and distribution of aneurysmal disease are associated with long-term survival after complex endovascular aortic repair (EVAR), independently of patient-related risk factors. Methods: This retrospective single-center cohort study included consecutive patients undergoing complex endovascular aortic repair (EVAR) between April 2014 and September 2024. Procedures included EVAR with iliac branched devices (IBD), fenestrated EVAR (FEVAR), and branched EVAR (BEVAR). Mortality follow-up was obtained from the Austrian national death registry. Kaplan-Meier analyses and multivariable Cox regression were used to evaluate long-term survival and predictors of mortality while adjusting for patient-related risk factors. Results: A total of 330 patients were included. Thirty-day survival remained high across groups (100% for EVAR + IBD and BEVAR, 96.1% for FEVAR). Perioperative complications increased with procedural complexity (21.1% of FEVAR vs. 15.4% of BEVAR vs. 0% of EVAR + IBD; p-value: 0.021). Primary technical success rates were 92.0%, 83.2%, and 84.6%, respectively (p-value: 0.62). Endoleaks occurred most frequently after FEVAR (41.9%), predominantly type II. Kaplan-Meier analysis showed no statistically significant association between long-term survival and repair type or treated aortic segment. In multivariable Cox regression, increasing age (HR: 1.04, 95% CI: 1.01-1.07) and ASA class (HR: 1.66, 95% CI: 1.18-2.35) were the only independent predictors of mortality. Conclusions: Although increasing anatomical extent and procedural complexity were associated with higher perioperative burden, we did not find evidence that treatment category independently influenced long-term survival after accounting for patient-related risk factors. Given the limited size of the EVAR + IBD and BEVAR subgroups and the correspondingly wide confidence intervals, this should not be interpreted as excluding a clinically relevant effect of procedural complexity. In this cohort, patient-related risk factors emerged as the strongest identified predictors of long-term outcomes, supporting patient fitness as a key consideration in treatment planning.",
+          "englishSummary": "Objective: The aim of the present investigation was to assess whether the anatomical extent and distribution of aneurysmal disease are associated with long-term survival after complex endovascular aortic repair (EVAR), independently of patient-related risk factors. Methods: This retrospective single-center cohort study included consecutive patients undergoing complex endovascular aortic repair (EVAR) between April 2014 and September 2024. Procedures included EVAR with iliac branched devices (IBD), fenestrated EVAR (FEVAR), and branched EVAR (BEVAR).",
+          "journal": "Journal of clinical medicine",
+          "journalIssns": [
+            "2077-0383"
+          ],
+          "publicationDate": "2026-12-03",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Walter C",
+            "Skoblenko I",
+            "Taher F",
+            "Assadian A",
+            "Hofmann AG"
+          ],
+          "affiliations": [
+            "Department of Vascular and Endovascular Surgery, Klinik Ottakring, 1160 Vienna, Austria."
+          ],
+          "doi": "10.3390/jcm15239509",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175457/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Aortic Disease",
+            "Endovascular"
+          ],
+          "studyTypeTags": [
+            "Cohort",
+            "Registry"
+          ],
+          "relevance": "high",
+          "score": 9,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: endovascular",
+            "+2 clinical evidence design: cohort",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: treatment"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复。主要内容涉及血管腔内修复。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jcr-2077-0383",
+            "impactFactor": {
+              "value": 3.3,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 170,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 170,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": null
+          },
+          "digestGroup": "vascular",
+          "digestKind": "Registry（标题/方法线索）",
+          "digestRank": 36,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
           "pmid": "43039119",
           "title": "Society for Vascular Surgery Vascular Quality Initiative contemporary benchmarks: Thoracic endovascular aortic repair.",
           "abstract": "OBJECTIVE: To describe contemporary outcomes as well as temporal trends of in-hospital mortality and complication rates for patients undergoing thoracic endovascular aortic repair (TEVAR) across indications and levels of urgency, establishing a benchmark for future analytic efforts.\n\nMETHODS: The Vascular Quality Initiative TEVAR and Complex Endovascular Aortic Repair Registry was queried for procedures performed between January 2014 and December 2024. Primary outcomes included in-hospital mortality and major complications. Analyses were stratified by indication to include descending thoracic aortic aneurysms (DTAA), dissections, and trauma. Aneurysms involving the aortic arch (ie, landing zone < 2) or extending to the visceral segment and distally (ie, landing zone > 5) were excluded. Linear regression and the Cochran-Armitage test for trend were used to analyze yearly mortality and complication rates over time. Mortality and complication end points were further analyzed using logistic regression with and without risk-adjustment.\n\nRESULTS: Over the 10-year study period, 4632 TEVARs were performed for DTAA, 6701 for dissection, and 2321 for trauma. For patients undergoing TEVAR for DTAA, in-hospital mortality declined significantly for both elective (2014, 3.9% vs 2024, 1.0%; -0.26-percentage points/year; P = .01) and nonelective cases (2014, 16.7% vs 2024, 8.7%; -0.63-percentage points/year; P = .04). There was also a decline in in-hospital mortality among elective patients with dissection (2014, 3.7% vs 2024, 0.5%; -0.17-percentage points/year; P = .03). Elective TEVAR overall is associated with a mortality rate of less than 2% per year. The in-hospital complication trends declined significantly for patients undergoing TEVAR for DTAA - elective patients experienced a decline in complication rates by -1.13-percentage points/year (2014, 24.8% vs 2024, 11.5%; P < .001) and nonelective patients experienced a decline in complication rates by -2.0-percentage points/year (2014, 40.5% vs 2024, 25.2%; P < .001). Patients with dissection undergoing elective repair had a decrease of -0.8-percentage points/year (2014, 16.9% vs 2024, 9.2%; P < .001). Nonelective dissection repairs had complication rates of 36.4% in 2014 vs 34.1% in 2024 (P = .874). Patients with trauma tended toward higher complication rates over time, with a rate of 21.6% in 2014 and 32.2% in 2024 (P = .06) Patients with trauma experienced an overall increase in in-hospital mortality of +0.38-percentage points/year (2014, 9.8% vs 2024, 9.4%; P = .01).\n\nCONCLUSIONS: Temporal trends within the Vascular Quality Initiative demonstrate improvements in mortality and complication rates for patients undergoing TEVAR for DTAA and elective dissection repair, with contemporary yearly mortality rates of less than 2%. Patients undergoing nonelective dissection repair and those with traumatic indications represent challenging and complex pathologies requiring further research to identify opportunities to improve outcomes.",
@@ -7708,93 +8231,6 @@
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
-          "pmid": "43166842",
-          "title": "No reproducible age threshold for textbook outcomes after carotid endarterectomy vs. transcarotid artery revascularization.",
-          "abstract": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure.\n\nMETHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status. Prior ipsilateral revascularization was excluded. The registry-harmonized textbook outcome required freedom from in-hospital stroke or transient ischemic attack, myocardial infarction, cranial nerve injury persisting at discharge, severe reperfusion complications, and procedure-specific local complications, together with home discharge by postoperative day 1 and 30-day survival. Complete-outcome cohorts were restricted to center-year strata performing both procedures. Propensity-score overlap weighting and logistic regression with restricted cubic splines evaluated age-by-procedure interactions. Three hundred center-level bootstrap samples, refitting propensity-score and outcome models, assessed uncertainty and curve-intersection stability across ages 55-85 years.\n\nRESULTS: Among 70,657 eligible procedures, 53,482 entered the primary analysis, including 36,866 asymptomatic and 16,616 symptomatic patients. Carotid endarterectomy accounted for 25,429 and 11,543 procedures, respectively. Unadjusted textbook outcome achievement after endarterectomy vs. transcarotid revascularization was 75.1% vs. 74.5% among asymptomatic patients (P=.229) and 55.4% vs. 58.3% among symptomatic patients (P<.001). Failure of the early-discharge criterion occurred in 22.7% vs. 24.4% of asymptomatic patients and 41.7% vs. 39.4% of symptomatic patients. After weighting, absolute standardized differences were below .001 overall and below .10 within age bands. No statistically significant age-by-procedure interaction was detected in asymptomatic (P=.391) or symptomatic (P=.122) patients. Curve intersections were unstable when centers were resampled. Thirty-day vital status was unavailable for 22.9% of eligible procedures. Neither of two assumptions about mortality among patients with missing follow-up identified a single consistent age threshold; opposing extreme assumptions could reverse which procedure appeared more favorable.\n\nCONCLUSIONS: No reproducible age threshold favoring either procedure was identified for registry-harmonized textbook outcome achievement. Apparent curve intersections were unstable, and sensitivity signals depended on discharge definitions. These findings do not support a chronological age-only rule for selecting between carotid endarterectomy and transcarotid artery revascularization, but do not establish procedural equivalence. Residual confounding and incomplete 30-day ascertainment limit inference.",
-          "englishSummary": "OBJECTIVE: To determine whether continuously modeled age modifies textbook outcome achievement after carotid endarterectomy vs. transcarotid artery revascularization and whether a reproducible age threshold favors either procedure. METHODS: We retrospectively analyzed Vascular Quality Initiative procedures performed during 2022-2025 in adults aged 50-89 years with atherosclerotic carotid stenosis, separately by symptom status.",
-          "journal": "Journal of vascular surgery",
-          "journalIssns": [
-            "1097-6809",
-            "0741-5214"
-          ],
-          "publicationDate": "2026-12-10",
-          "publicationDatePrecision": "day",
-          "authors": [
-            "Baghbani A",
-            "Hicks T",
-            "Keyhani K",
-            "Keyhani A",
-            "Martin GH",
-            "Saqib NU",
-            "Wang SK"
-          ],
-          "affiliations": [
-            "Department of Cardiothoracic and Vascular Surgery, McGovern Medical School at UTHealth Houston, Houston, TX, USA.",
-            "Department of Cardiothoracic and Vascular Surgery, McGovern Medical School at UTHealth Houston, Houston, TX, USA. Electronic address: Shihuan.K.Wang@uth.tmc.edu."
-          ],
-          "doi": "10.1016/j.jvs.2026.11.050",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43166842/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "topicTags": [
-            "Carotid Disease",
-            "Open Surgery"
-          ],
-          "studyTypeTags": [
-            "Registry"
-          ],
-          "relevance": "high",
-          "score": 6,
-          "scoreReasons": [
-            "+2 clinical evidence design: registry",
-            "+2 human study: patients",
-            "+2 treatment or prognosis relevance: outcome"
-          ],
-          "isChinaResearch": false,
-          "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗。",
-          "source": "PubMed",
-          "summaryBasis": "title-and-objective-rules",
-          "journalMetrics": {
-            "journalId": "jvs",
-            "impactFactor": {
-              "value": 3.9,
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 129,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "jcr": {
-              "quartile": "Q1",
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 129,
-              "verified": true,
-              "scope": "source-listed",
-              "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "cas": {
-              "zone": 2,
-              "year": 2025,
-              "scope": "major",
-              "verified": true,
-              "sourceId": "pvd-2025",
-              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-            }
-          },
-          "digestGroup": "vascular",
-          "digestKind": "Registry（标题/方法线索）",
-          "digestRank": 33,
-          "digestIsReview": false,
-          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
-        },
-        {
           "pmid": "43172610",
           "title": "A Near-infrared-responsive Multifunctional Coating on Magnesium Sinus Stents Toward Immunomodulation and Anti-fibrosis.",
           "abstract": "Postoperative complications of sinus surgery, including persistent inflammation, infection, oxidative stress, and fibrosis-induced ostial restenosis, remain clinically challenging, while current polymeric stents suffer from insufficient mechanical strength and limited drug release controllability. Herein, a near-infrared (NIR)-responsive multifunctional coating was constructed on biodegradable magnesium alloy sinus stents, integrating silk fibroin, a poly(lipoic acid)/polydopamine network, copper ions, and mometasone furoate. In vitro, under 808 nm NIR irradiation (0.9 W/cm²), the coating achieved 44.95% photothermal conversion efficiency and enabled on-demand drug release, with a 7-day cumulative release of 31.7% versus 20.4% without irradiation. It reduced the corrosion current density of the magnesium substrate by two orders of magnitude, conferred effective protection in both Hank's solution and simulated nasal fluid, and exhibited moderate copper-mediated antibacterial activity against E. coli and S. aureus, as well as antioxidant and nitric oxide-mediated pro-angiogenic effects. Transcriptomic and cellular analyses showed that the coating inherently polarized LPS-stimulated macrophages toward an anti-inflammatory, anti-fibrotic M2c-like phenotype and suppressed fibroblast activation and collagen production in vitro; importantly, NIR irradiation significantly amplified these effects by triggering accelerated drug release. In rabbit sinus models, coated stents maintained partial integrity with only mild interfacial inflammation, whereas bare stents degraded completely and induced severe inflammation. Moreover, Masson staining and immunohistochemistry assays revealed less collagen deposition and reduced fibrotic markers in the coated-stent group. This multifunctional coating endows magnesium stents with superior corrosion resistance, as well as NIR-responsive immunomodulatory and anti-fibrotic capacities validated in vitro, rendering this composite system promising for preventing postoperative complications of sinus surgery. STATEMENT OF SIGNIFICANCE: Postoperative inflammation and fibrosis remain major causes of restenosis following sinus surgery, yet current biodegradable stents primarily provide mechanical support with limited regulation of the postoperative immune microenvironment. Here, we developed a photothermally responsive multifunctional coating on biodegradable magnesium sinus stents that combines on-demand drug delivery with macrophage-mediated immunomodulation to suppress fibrosis while simultaneously providing antibacterial, antioxidant, pro-angiogenic, and corrosion-resistant functions. This work demonstrates a strategy for transforming biodegradable metallic stents into active immunomodulatory platforms capable of coordinating local inflammation, tissue repair, and controlled therapeutic delivery, offering a promising approach for next-generation sinonasal implants.",
@@ -7880,6 +8316,82 @@
           "digestRank": 30,
           "digestIsReview": false,
           "selectionReason": "直接涉及可降解支架及其材料、性能或应用证据。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+        },
+        {
+          "pmid": "43174437",
+          "title": "Admission Glucose-to-Lymphocyte Ratio and Outcomes in Critically Ill Patients with Acute Ischemic Stroke: A Retrospective Single-Center Cohort Study.",
+          "abstract": "Background/Objectives: The glucose-to-lymphocyte ratio (GLR) combines two routinely available parameters reflecting the systemic response to acute cerebral ischemia. We investigated its association with intensive care unit (ICU) mortality and 3-month functional outcome in critically ill patients with acute ischemic stroke (AIS). Methods: This retrospective single-center cohort study included 308 adults with AIS who remained in a neurological ICU for at least 24 h (January 2024-May 2025). GLR was calculated from the first blood sample on ICU admission, collected after treatment in patients receiving reperfusion therapy (79.9%). Associations with ICU mortality and poor 3-month outcome (modified Rankin Scale score ≥ 3) were assessed by multivariable logistic regression using log2-transformed GLR. Results: Forty-nine patients (15.9%) died in the ICU. Each doubling of GLR was associated with ICU mortality (adjusted OR, 1.75; 95% CI, 1.18-2.58) and poor functional outcome (adjusted OR, 1.49; 95% CI, 1.06-2.08). Adding GLR to clinical models did not significantly improve discrimination (ICU mortality: AUC, 0.816 without vs. 0.837 with GLR; p = 0.149), and entering glucose and lymphocyte count separately performed similarly. Among the ICU survivors and patients alive at 3 months, associations with functional outcome were attenuated, with confidence intervals including 1. Conclusions: In patients with AIS who remained in the ICU for at least 24 h, higher GLR on ICU admission was independently associated with ICU mortality and poor 3-month outcome. Measured mostly after reperfusion therapy, GLR is not a pretreatment biomarker and did not meaningfully improve risk stratification beyond established severity scores. Subgroup and sensitivity analyses are exploratory and hypothesis-generating, and external validation is required.",
+          "englishSummary": "Background/Objectives: The glucose-to-lymphocyte ratio (GLR) combines two routinely available parameters reflecting the systemic response to acute cerebral ischemia. We investigated its association with intensive care unit (ICU) mortality and 3-month functional outcome in critically ill patients with acute ischemic stroke (AIS). Methods: This retrospective single-center cohort study included 308 adults with AIS who remained in a neurological ICU for at least 24 h (January 2024-May 2025).",
+          "journal": "Diagnostics (Basel, Switzerland)",
+          "journalIssns": [
+            "2075-4418"
+          ],
+          "publicationDate": "2026-12-01",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Koc Yamanyar G",
+            "Haki C",
+            "Kamisli O",
+            "Aydin Kul S",
+            "Cetin N",
+            "Kamisli S"
+          ],
+          "affiliations": [
+            "Neurocritical Care Unit, Department of Neurology, Bursa City Hospital, Bursa 16250, T&#xfc;rkiye.",
+            "Department of Neurology, Bursa City Hospital, Faculty of Medicine, University of Health Sciences, Bursa 16250, T&#xfc;rkiye."
+          ],
+          "doi": "10.3390/diagnostics16234041",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43174437/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Brain Ischemia / Reperfusion"
+          ],
+          "studyTypeTags": [
+            "Cohort"
+          ],
+          "relevance": "high",
+          "score": 5,
+          "scoreReasons": [
+            "+2 专题匹配: Brain Ischemia / Reperfusion",
+            "+3 标题命中专题词"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "这项队列研究聚焦缺血性卒中或脑缺血。主要内容涉及死亡风险或生存结局、功能恢复。",
+          "source": "PubMed",
+          "researchDirection": "hydrogen-brain-iri",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jcr-2075-4418",
+            "impactFactor": {
+              "value": 3.8,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 137,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=137",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 137,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=137",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": null
+          },
+          "digestGroup": "hydrogen-brain-iri",
+          "digestKind": "Cohort（标题/方法线索）",
+          "digestRank": 30,
+          "digestIsReview": false,
+          "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
           "pmid": "43160286",
@@ -8164,6 +8676,80 @@
           "selectionReason": "直接涉及可降解支架及其材料、性能或应用证据。研究设计与结论仍需原文复核。JCR 2025 Q1。"
         },
         {
+          "pmid": "43175210",
+          "title": "Clinical Outcomes of Acute Ischemic Stroke Treatment in Patients with Cancer: A Retrospective Study.",
+          "abstract": "Objectives: Cancer is a known risk factor for stroke development. Advances in treatment increase the number of long-term survivors yet concurrently raise cerebrovascular disease risk. The interplay of cancer-related factors complicates acute ischemic stroke prognosis. The uncertainty often causes clinicians to hesitate when selecting reperfusion therapies for this specific group. This study aims to investigate the short-term 3-month functional outcomes and the 6-month mortality rate after ischemic stroke in patients with cancer to identify related risk factors. Methods: A retrospective analysis was conducted on 1790 ischemic stroke cases from January 2018 to June 2023. Basic information, stroke risk factors, and reperfusion therapy were recorded to determine whether any of them would affect the functional status 3 months after stroke and the 6-month mortality rate. Results: Among 1790 patients with acute ischemic stroke, 14.6% had a history of cancer. Patients with cancer showed poor 3-month functional outcomes (mRS 4-6) and a higher mortality rate at 6 months (both p < 0.001). Older age, female sex, and active cancer were factors associated with poor 3-month outcomes, while active cancer was associated with the 6-month mortality. Lung cancer was the most common individual cancer type, accounting for the largest proportion of patients with poor 3-month functional outcomes (23.7%) and 6-month deaths (42.3%). Neither EVT nor rt-PA showed a significant association with 3-month functional outcome. Conclusions: In our study, acute reperfusion therapies were not significantly associated with 3-month functional outcomes in patients with cancer. These findings suggest that a considerable proportion of ischemic stroke patients with cancer has a favorable outcome at 3 months, underscoring the importance of appropriate patient selection and optimal cancer treatment.",
+          "englishSummary": "Objectives: Cancer is a known risk factor for stroke development. Advances in treatment increase the number of long-term survivors yet concurrently raise cerebrovascular disease risk. The interplay of cancer-related factors complicates acute ischemic stroke prognosis.",
+          "journal": "Journal of clinical medicine",
+          "journalIssns": [
+            "2077-0383"
+          ],
+          "publicationDate": "2026-11-25",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Chen KW",
+            "Lin XH",
+            "Hsu CF",
+            "Yu CW",
+            "Chi HY"
+          ],
+          "affiliations": [
+            "Department of Neurology, Chung Shan Medical University Hospital, Taichung 40201, Taiwan.",
+            "Department of Neurology, Chung Shan Medical University, Taichung 40201, Taiwan."
+          ],
+          "doi": "10.3390/jcm15239255",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43175210/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Brain Ischemia / Reperfusion",
+            "China Research"
+          ],
+          "studyTypeTags": [],
+          "relevance": "high",
+          "score": 5,
+          "scoreReasons": [
+            "+2 专题匹配: Brain Ischemia / Reperfusion",
+            "+3 标题命中专题词"
+          ],
+          "isChinaResearch": true,
+          "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。主要内容涉及死亡风险或生存结局、功能恢复。",
+          "source": "PubMed",
+          "researchDirection": "hydrogen-brain-iri",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jcr-2077-0383",
+            "impactFactor": {
+              "value": 3.3,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 170,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 170,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=170",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": null
+          },
+          "digestGroup": "hydrogen-brain-iri",
+          "digestKind": "研究论文",
+          "digestRank": 28,
+          "digestIsReview": false,
+          "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+        },
+        {
           "pmid": "43097958",
           "title": "Transcriptional activation of PFKL by NUCKS1 promotes neuronal glycolysis and injury after cerebral ischemia-reperfusion.",
           "abstract": "Cerebral ischemia-reperfusion (I/R) injury is a major determinant of poor outcomes in ischemic stroke, and its pathogenesis is closely linked to neuronal glycolytic activation. Here, we identified nuclear casein kinase and cyclin-dependent kinase substrate 1 (NUCKS1) as a transcription factor that is markedly upregulated in neurons after cerebral I/R. Neuron-specific NUCKS1 deletion in mice suppressed apoptosis, reduced infarct volume, and improved neurological function. Mechanistically, NUCKS1 transcriptionally activated the glycolytic enzyme phosphofructokinase liver-type (PFKL), enhancing neuronal glycolytic flux and leading to lactate accumulation and excessive reactive oxygen species production. This metabolic shift activated the B-cell lymphoma 2/BAX/caspase-3 apoptotic pathway. Targeted modulation of the NUCKS1-PFKL axis using an engineered adeno-associated viral vector (AAV-PHP.eB-hSyn) significantly mitigated cerebral I/R injury, and this axis was recapitulated in human induced pluripotent stem cell-derived cortical neurons. These findings establish the NUCKS1-PFKL axis as a key regulator of neuronal glycolysis and highlight it as a potential preventive intervention target for ischemic stroke.",
@@ -8272,6 +8858,88 @@
           "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
         },
         {
+          "pmid": "43176021",
+          "title": "Multi-Omic Analysis Prioritizes an R-Loop-Associated Gene Program with Prominent Microglial Signals in Focal Cerebral Ischemia-Reperfusion Injury.",
+          "abstract": "Cerebral ischemia-reperfusion injury triggers excitotoxic, oxidative, and inflammatory cascades whose epigenetic and transcriptional underpinnings remain incompletely understood. The possible contribution of R-loops, three-stranded structures comprising an RNA-DNA hybrid and a displaced DNA strand, to this pathology has not been systematically examined. We integrated five bulk transcriptomic datasets, two single-cell RNA-seq cohorts (101,602 cells in total), a single-nucleus ATAC-seq time series, and microglial H3K27ac HiChIP to profile a curated set of 32 R-loop-associated genes across species, cell types, and molecular layers. These genes exhibited partially overlapping yet heterogeneous alterations, with one of the most prominent cell-type-specific signatures observed in microglia; single-cell analyses localized directional expression changes within cell types and characterized shifts in recovered immune-cell composition. An eight-dimensional evidence score prioritized a candidate network centered on Dhx9, Brca1, Pif1, Rnaseh1, and Parp1, whereas a transcription-accessibility-based R-loop susceptibility proxy ranked Ddx21 highest among the evaluated candidates (Δ = +0.275), an uncalibrated ranking that did not correlate significantly with the multi-omic evidence score. These data are consistent with, but do not prove, a model whereby ischemia-reperfusion engages a microglia-enriched R-loop-associated program spanning RNA-DNA hybrid metabolism, DNA damage response, RNA processing, and inflammation. These computational findings are hypothesis-generating and do not establish R-loop accumulation or causality; the framework nonetheless prioritizes testable candidate genes in focal ischemic brain injury for subsequent, independently validated investigation.",
+          "englishSummary": "Cerebral ischemia-reperfusion injury triggers excitotoxic, oxidative, and inflammatory cascades whose epigenetic and transcriptional underpinnings remain incompletely understood. The possible contribution of R-loops, three-stranded structures comprising an RNA-DNA hybrid and a displaced DNA strand, to this pathology has not been systematically examined. We integrated five bulk transcriptomic datasets, two single-cell RNA-seq cohorts (101,602 cells in total), a single-nucleus ATAC-seq time series, and microglial H3K27ac HiChIP to profile a curated set of 32 R-loop-associated genes across species, cell types, and molecular layers.",
+          "journal": "International journal of molecular sciences",
+          "journalIssns": [
+            "1422-0067"
+          ],
+          "publicationDate": "2026-11-23",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Jiang ZH",
+            "Wang XS",
+            "Shao R",
+            "Cheng WJ",
+            "Shan ZY",
+            "Hang CC",
+            "Zhao X",
+            "Li H",
+            "Tang ZR",
+            "An L"
+          ],
+          "affiliations": [
+            "Department of Emergency Medicine, Beijing Chaoyang Hospital, Capital Medical University, Beijing Key Laboratory of Cardiopulmonary-Cerebral Resuscitation Innovation and Translation, Beijing 100020, China.",
+            "Department of Cardiovascular Surgery, Beijing Anzhen Hospital, Capital Medical University, Beijing 100029, China.",
+            "Department of Cardiology, Beijing Chaoyang Hospital, Capital Medical University, Beijing 100020, China."
+          ],
+          "doi": "10.3390/ijms272310580",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43176021/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Brain Ischemia / Reperfusion",
+            "China Research"
+          ],
+          "studyTypeTags": [
+            "Basic Research"
+          ],
+          "relevance": "high",
+          "score": 5,
+          "scoreReasons": [
+            "+2 专题匹配: Brain Ischemia / Reperfusion",
+            "+3 标题命中专题词"
+          ],
+          "isChinaResearch": true,
+          "summaryZh": "这篇文献聚焦脑缺血再灌注损伤。",
+          "source": "PubMed",
+          "researchDirection": "hydrogen-brain-iri",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jcr-1422-0067",
+            "impactFactor": {
+              "value": 5.6,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 71,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 71,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=71",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": null
+          },
+          "digestGroup": "hydrogen-brain-iri",
+          "digestKind": "研究论文",
+          "digestRank": 28,
+          "digestIsReview": false,
+          "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+        },
+        {
           "pmid": "43056037",
           "title": "GRSF1 Ameliorates Neurological Impairment in Cerebral Ischemia/Reperfusion Mice via Regulating Mul1/Mfn2-Mediated Mitochondrial Dynamics and Bioenergetics.",
           "abstract": "Guanine-rich RNA sequence binding factor 1 (GRSF1), a mitochondrial RNA-binding protein, plays a critical role in maintaining mitochondrial homeostasis and mitigating oxidative DNA damage. Whether GRSF1 contributes to cerebral ischemia/reperfusion injury (CIRI) by regulating mitochondrial dynamics remains to be elucidated. Male C57BL/6 J mice underwent middle cerebral artery occlusion/reperfusion (MCAO/R) to induce CIRI. Principal component analysis and enrichment analysis were employed to validate impairment in mitochondrial dynamics in CIRI mice. GRSF1 was then evaluated for its effects on neurological function and histology. The role of GRSF1 on mitochondrial dynamics following CIRI was examined through enrichment analysis, electron microscopy, and respiratory chain complex activity assays. The relationship between GRSF1 and mitofusin 2 (Mfn2) in mitochondrial fusion was further investigated. The regulatory mechanism of mitochondrial E3 ubiquitin protein ligase 1 (Mul1) on Mfn2 was assessed using co-immunoprecipitation and denaturing immunoprecipitation assays. CIRI mice were characterized by disrupted mitochondrial dynamics, and restoring this balance ameliorates pathological progression. GRSF1 improved neurological function in CIRI mice, an effect confirmed to associate with maintenance of neuronal mitochondrial dynamics. Mechanistically, GRSF1 promoted mitochondrial fusion by suppressing the expression or activity of Mul1, thereby reducing Mul1-mediated ubiquitination and degradation of Mfn2. Ultimately, GRSF1 attenuated CIRI by inhibiting neuronal mitochondrial dynamic imbalance via the Mul1/Mfn2 pathway. It uncovers GRSF1 as a novel neuroprotective regulator in CIRI and identifies the Mul1/Mfn2 pathway as a critical mechanistic pathway underlying its protective effects. Targeting GRSF1 may hold therapeutic potential by modulating mitochondrial dynamics in CIRI.",
@@ -8346,265 +9014,6 @@
               "scope": "source-listed",
               "categories": [],
               "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=73",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "cas": null
-          },
-          "digestGroup": "hydrogen-brain-iri",
-          "digestKind": "研究论文",
-          "digestRank": 28,
-          "digestIsReview": false,
-          "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-        },
-        {
-          "pmid": "43134439",
-          "title": "Human amnion epithelial cells modulate early myeloid cell states after ischemic stroke.",
-          "abstract": "BACKGROUND: Inflammation contributes to brain injury and influences recovery after ischemic stroke. Stem cell-based therapies may improve stroke outcomes by regulating inflammatory and immune responses. Human amnion epithelial cells (hAECs) are one such candidate, but their mechanisms of action remain incompletely understood. In this study, we used single-cell RNA sequencing to investigate how intravenous administration of hAECs modulates the post-stroke immune microenvironment in a mouse model.\n\nMETHODS: Male C57BL/6 mice underwent transient middle cerebral artery occlusion and received an intravenous injection of hAECs or vehicle 30 minutes after reperfusion. Therapeutic efficacy was assessed by measuring infarct volume and by neurological and behavioral testing. Ischemic brain tissue collected at 24 hours, 72 hours and 14 days after reperfusion was dissociated into single-cell suspensions for single-cell RNA sequencing and downstream analyses.\n\nRESULTS: Following systemic administration of DiO-labeled hAECs, DiO-associated signals were observed predominantly in the ipsilateral striatum of the ischemic brain. Dose-response analysis indicated that a dose of 1 × 106 hAECs per mouse was the most effective of the doses tested, as it reduced infarct volume and showed trends toward improved neurological outcomes after stroke. Single-cell RNA sequencing showed that hAEC treatment may reshape the post-stroke immune landscape by increasing the proportion of phagocytic microglia and Spp1 + remodeling macrophages at 24 hours. CellChat and NicheNet analyses implicated Spp1-Cd44 as a candidate signaling axis linking phagocytic microglia and Spp1 + remodeling macrophages.\n\nCONCLUSION: Intravenous hAEC treatment reduced infarct volume and may reshape the early post-stroke immune microenvironment by promoting distinct microglial and macrophage states. Spp1-Cd44 was identified as a candidate signaling axis that may contribute to these immunomodulatory effects.",
-          "englishSummary": "BACKGROUND: Inflammation contributes to brain injury and influences recovery after ischemic stroke. Stem cell-based therapies may improve stroke outcomes by regulating inflammatory and immune responses. Human amnion epithelial cells (hAECs) are one such candidate, but their mechanisms of action remain incompletely understood.",
-          "journal": "Frontiers in immunology",
-          "journalIssns": [
-            "1664-3224"
-          ],
-          "publicationDate": "2026-11-19",
-          "publicationDatePrecision": "day",
-          "authors": [
-            "Zhang L",
-            "Ye Y",
-            "Lyu TJ",
-            "Li X",
-            "Zhang C",
-            "Wang Y",
-            "Li Z"
-          ],
-          "affiliations": [
-            "Vascular Neurology, Department of Neurology, Beijing Tiantan Hospital, Capital Medical University, Beijing,&#xa0;China.",
-            "China National Clinical Research Center for Neurological Diseases, Beijing Tiantan Hospital, Capital Medical University, Beijing,&#xa0;China.",
-            "Shanghai iCELL Biotechnology Co., Ltd, Shanghai,&#xa0;China."
-          ],
-          "doi": "10.3389/fimmu.2026.1993058",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43134439/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "topicTags": [
-            "Brain Ischemia / Reperfusion",
-            "China Research"
-          ],
-          "studyTypeTags": [
-            "Basic Research"
-          ],
-          "relevance": "high",
-          "score": 5,
-          "scoreReasons": [
-            "+2 专题匹配: Brain Ischemia / Reperfusion",
-            "+3 标题命中专题词"
-          ],
-          "isChinaResearch": true,
-          "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。",
-          "source": "PubMed",
-          "researchDirection": "hydrogen-brain-iri",
-          "summaryBasis": "title-and-objective-rules",
-          "journalMetrics": {
-            "journalId": "jcr-1664-3224",
-            "impactFactor": {
-              "value": 7,
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 47,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=47",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "jcr": {
-              "quartile": "Q1",
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 47,
-              "verified": true,
-              "scope": "source-listed",
-              "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=47",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "cas": null
-          },
-          "digestGroup": "hydrogen-brain-iri",
-          "digestKind": "研究论文",
-          "digestRank": 28,
-          "digestIsReview": false,
-          "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-        },
-        {
-          "pmid": "43045649",
-          "title": "Disrupting the interaction between T lymphocytes and microglia: Mechanism of Huanglian Jiedu Decoction in the treatment of ischemic stroke.",
-          "abstract": "Our previous studies have shown that Huanglian Jiedu Decoction effectively suppresses central immune-inflammatory responses, modulates peripheral inflammatory mediators, reduces the infiltration of peripheral T lymphocytes into the central nervous system, and promotes the conversion of infiltrated T lymphocytes in the brain into Treg cells. However, whether Huanglian Jiedu Decoction can influence M2 microglial polarization by regulating T-lymphocyte phenotypic transformation and thereby modulate neuroinflammation after ischemic stroke remains unclear. This study focused on Treg-mediated microglial polarization to investigate the potential of Huanglian Jiedu Decoction to modulate interactions between T lymphocytes and microglia in the treatment of ischemic stroke. We established a rat model of middle cerebral artery occlusion, an inflammatory model of Jurkat T cells stimulated with phorbol 12-myristate 13-acetate and ionomycin, and a Transwell co-culture model of T lymphocytes and HMC3 microglia. The results showed that Huanglian Jiedu Decoction effectively alleviated cerebral ischemia-reperfusion injury in a rat model of middle cerebral artery, inhibited central inflammatory responses, and promoted the polarization of microglia toward the M2 phenotype. Huanglian Jiedu Decoction also promoted the conversion of CD4+ T cells in brain tissue into regulatory T cells and regulated regulatory T cells through the interleukin-10/Janus kinase 1/signal transducer and activator of transcription 3 pathway, thereby promoting the activation of M2 microglia. These findings suggest that Huanglian Jiedu Decoction, which has heat-clearing and detoxifying properties, can regulate immune homeostasis, inhibit secondary neuroinflammation associated with ischemic stroke, and exert neuroprotective effects. Huanglian Jiedu Decoction may therefore treat ischemic stroke by modulating the interaction between T lymphocytes and microglia, providing a traditional Chinese medicine-based strategy for the treatment of ischemic stroke.",
-          "englishSummary": "Our previous studies have shown that Huanglian Jiedu Decoction effectively suppresses central immune-inflammatory responses, modulates peripheral inflammatory mediators, reduces the infiltration of peripheral T lymphocytes into the central nervous system, and promotes the conversion of infiltrated T lymphocytes in the brain into Treg cells. However, whether Huanglian Jiedu Decoction can influence M2 microglial polarization by regulating T-lymphocyte phenotypic transformation and thereby modulate neuroinflammation after ischemic stroke remains unclear. This study focused on Treg-mediated microglial polarization to investigate the potential of Huanglian Jiedu Decoction to modulate interactions between T lymphocytes and microglia in the treatment of ischemic stroke.",
-          "journal": "Neural regeneration research",
-          "journalIssns": [
-            "1673-5374"
-          ],
-          "publicationDate": "2026-11-17",
-          "publicationDatePrecision": "day",
-          "authors": [
-            "Cheng J",
-            "Zheng Y",
-            "Wang Y",
-            "Zhao Y",
-            "Han J",
-            "Li J",
-            "Zhang B",
-            "Feng S",
-            "Zhang C",
-            "Lan X",
-            "Chen C",
-            "Cheng F",
-            "Li C",
-            "Wang X"
-          ],
-          "affiliations": [
-            "Beijing University of Chinese Medicine, Beijing, China.",
-            "Beijing Hospital of Traditional Chinese Medicine, Beijing, China."
-          ],
-          "doi": "10.4103/NRR.NRRONLINE-D-26-00894",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43045649/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "topicTags": [
-            "Brain Ischemia / Reperfusion",
-            "China Research"
-          ],
-          "studyTypeTags": [
-            "Basic Research"
-          ],
-          "relevance": "high",
-          "score": 5,
-          "scoreReasons": [
-            "+2 专题匹配: Brain Ischemia / Reperfusion",
-            "+3 标题命中专题词"
-          ],
-          "isChinaResearch": true,
-          "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。",
-          "source": "PubMed",
-          "researchDirection": "hydrogen-brain-iri",
-          "summaryBasis": "title-and-objective-rules",
-          "journalMetrics": {
-            "journalId": "neural-regen",
-            "impactFactor": {
-              "value": 8.5,
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 32,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=32",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "jcr": {
-              "quartile": "Q1",
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 32,
-              "verified": true,
-              "scope": "source-listed",
-              "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=32",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "cas": {
-              "zone": 2,
-              "year": 2025,
-              "scope": "major",
-              "verified": true,
-              "sourceId": "neuro-2025",
-              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/0ae0e718-5b9b-454e-88a7-e54ab48bd6eb.pdf",
-              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·神经科学（JIF 2024 / 中科院大类2025）"
-            }
-          },
-          "digestGroup": "hydrogen-brain-iri",
-          "digestKind": "研究论文",
-          "digestRank": 28,
-          "digestIsReview": false,
-          "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-        },
-        {
-          "pmid": "43036015",
-          "title": "Targeting Fibroblast Foxc2 Promotes Neurovascular Recovery by Suppressing Sdc4 After Ischemic Stroke.",
-          "abstract": "Ischemic stroke remains a leading cause of mortality and long-term disability, with current reperfusion therapies limited by narrow therapeutic windows and inability to promote sustained neurovascular repair. Here, we developed YZD-27, a rationally designed Tanshinone IIA (TSA) derivative with improved druggability, and show that it remains therapeutically effective when administered up to 24 h after ischemic injury in transient and permanent middle cerebral artery occlusion (tMCAO and dMCAO) mouse models. Single-cell RNA sequencing (scRNA-seq) and cell-cell communication analysis revealed broad cellular responses to YZD-27 and identified fibronectin-1 (Fn1)/syndecan-4 (Sdc4) as a predicted endothelia-fibroblast ligand-receptor interaction. Mechanistically, YZD-27 directly binds forkhead box protein C2 (Foxc2), enhances its protein stability by limiting proteasomal degradation, and increases its occupancy at the Sdc4 promoter, thereby repressing Sdc4 transcription in fibroblast. Fibroblast-conditioned medium experiments further supported a role for Foxc2/Sdc4 regulation in modulating endothelial barrier-related protein expression. These findings identify Foxc2/Sdc4 signaling as a regulatory mechanism associated with the therapeutic effects of YZD-27, and establish YZD-27 as a promising neurovascular therapeutic candidate for ischemic stroke.",
-          "englishSummary": "Ischemic stroke remains a leading cause of mortality and long-term disability, with current reperfusion therapies limited by narrow therapeutic windows and inability to promote sustained neurovascular repair. Here, we developed YZD-27, a rationally designed Tanshinone IIA (TSA) derivative with improved druggability, and show that it remains therapeutically effective when administered up to 24 h after ischemic injury in transient and permanent middle cerebral artery occlusion (tMCAO and dMCAO) mouse models. Single-cell RNA sequencing (scRNA-seq) and cell-cell communication analysis revealed broad cellular responses to YZD-27 and identified fibronectin-1 (Fn1)/syndecan-4 (Sdc4) as a predicted endothelia-fibroblast ligand-receptor interaction.",
-          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-          "journalIssns": [
-            "2198-3844"
-          ],
-          "publicationDate": "2026-11-15",
-          "publicationDatePrecision": "day",
-          "authors": [
-            "Jiang Y",
-            "Han B",
-            "Jin J",
-            "Jiang R",
-            "Pang L",
-            "Zhang L",
-            "Lin J",
-            "Chen H",
-            "Luan X",
-            "Yao H",
-            "Zhang W"
-          ],
-          "affiliations": [
-            "State Key Laboratory for Quality Ensurance and Sustainable Use of Dao-di Herbs, Institute of Medicinal Plant Development, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, China.",
-            "Department of Pharmacology, Jiangsu Provincial Key Laboratory of Critical Care Medicine, School of Medicine, Southeast University, Nanjing, Jiangsu, China.",
-            "State Key Laboratory of Discovery and Utilization of Functional Components in Traditional Chinese Medicine, Shanghai Frontiers Science Center of TCM Chemical Biology, Institute of Interdisciplinary Integrative Medicine Research and Shuguang Hospital, Shanghai University of Traditional Chinese Medicine, Shanghai, China.",
-            "School of Pharmacy, Naval Medical University, Shanghai, China.",
-            "Institute of Life Sciences, Key Laboratory of Developmental Genes and Human Disease, Southeast University, Nanjing, Jiangsu, China.",
-            "Nanjing Pukou People's Hospital, Liangjiang Hospital, Southeast University, Nanjing, Jiangsu, China.",
-            "Co-innovation Center of Neuroregeneration, Nantong University, Nantong, Jiangsu, China."
-          ],
-          "doi": "10.1002/advs.78768",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43036015/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "topicTags": [
-            "Brain Ischemia / Reperfusion",
-            "China Research"
-          ],
-          "studyTypeTags": [
-            "Basic Research"
-          ],
-          "relevance": "high",
-          "score": 5,
-          "scoreReasons": [
-            "+2 专题匹配: Brain Ischemia / Reperfusion",
-            "+3 标题命中专题词"
-          ],
-          "isChinaResearch": true,
-          "summaryZh": "这篇文献聚焦缺血性卒中或脑缺血。主要内容涉及功能恢复。",
-          "source": "PubMed",
-          "researchDirection": "hydrogen-brain-iri",
-          "summaryBasis": "title-and-objective-rules",
-          "journalMetrics": {
-            "journalId": "jcr-2198-3844",
-            "impactFactor": {
-              "value": 14.1,
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 12,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=12",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "jcr": {
-              "quartile": "Q1",
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 12,
-              "verified": true,
-              "scope": "source-listed",
-              "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=12",
               "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
             },
             "cas": null
