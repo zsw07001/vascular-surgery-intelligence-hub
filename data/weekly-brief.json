@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2026-12-17T23:38:33.651Z",
+  "generatedAt": "2026-12-18T23:42:49.385Z",
   "period": {
-    "start": "2026-12-11",
-    "end": "2026-12-17"
+    "start": "2026-12-12",
+    "end": "2026-12-18"
   },
-  "dataUpdatedAt": "2026-12-17T23:38:33.651Z",
+  "dataUpdatedAt": "2026-12-18T23:42:49.385Z",
   "sourceUpdates": [
     {
       "name": "PubMed",
       "status": "success",
-      "count": 946,
-      "updatedAt": "2026-12-17T23:38:33.651Z"
+      "count": 1013,
+      "updatedAt": "2026-12-18T23:42:49.385Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
-      "count": 776,
-      "updatedAt": "2026-12-17T23:38:33.651Z"
+      "count": 771,
+      "updatedAt": "2026-12-18T23:42:49.385Z"
     },
     {
       "name": "Guidelines",
       "status": "success",
       "count": 30,
-      "updatedAt": "2026-12-17T23:38:33.651Z"
+      "updatedAt": "2026-12-18T23:42:49.385Z"
     },
     {
       "name": "Devices / Regulatory",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-17T23:38:33.651Z"
+      "updatedAt": "2026-12-18T23:42:49.385Z"
     },
     {
       "name": "Safety",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-17T23:38:33.651Z"
+      "updatedAt": "2026-12-18T23:42:49.385Z"
     },
     {
       "name": "Weekly Brief",
       "status": "success",
       "count": 22,
-      "updatedAt": "2026-12-17T23:38:33.651Z"
+      "updatedAt": "2026-12-18T23:42:49.385Z"
     }
   ],
   "counts": {
-    "latestResearch": 946,
-    "highImpact": 438,
-    "chinaResearch": 162,
-    "clinicalTrials": 776,
+    "latestResearch": 1013,
+    "highImpact": 455,
+    "chinaResearch": 174,
+    "clinicalTrials": 771,
     "guidelines": 30,
     "devices": 40,
     "safety": 40,
     "manualReview": 10,
     "totalBriefItems": 22
   },
-  "overviewZh": "本周自动汇总 946 篇 PubMed 文献、776 项进行中/招募中临床试验，并筛出 22 条重点简报条目。",
+  "overviewZh": "本周自动汇总 1013 篇 PubMed 文献、771 项进行中/招募中临床试验，并筛出 22 条重点简报条目。",
   "topicTrends": [
     {
       "tag": "Endovascular",
-      "count": 366
+      "count": 375
     },
     {
       "tag": "Imaging / Diagnosis",
-      "count": 318
+      "count": 334
     },
     {
       "tag": "Venous Disease",
-      "count": 220
+      "count": 229
     },
     {
       "tag": "Vascular Graft / Stent / Device",
-      "count": 164
+      "count": 182
     },
     {
       "tag": "China Research",
-      "count": 162
+      "count": 174
     },
     {
       "tag": "Aortic Disease",
-      "count": 142
+      "count": 152
     },
     {
       "tag": "PAD / CLTI",
-      "count": 107
+      "count": 112
     },
     {
       "tag": "Open Surgery",
-      "count": 93
+      "count": 100
     }
   ],
   "priorityReading": [
@@ -317,6 +317,23 @@
   "chinaResearch": [],
   "trialHighlights": [
     {
+      "nctId": "NCT07322913",
+      "title": "Post-Market Clinical Follow-up Registry to Evaluate the Safety and Performance of the Intervascular Vascular Grafts and Patches in Patients Undergoing Bypass, Replacement, or Repair of Aortic, Peripheral, or Carotid Arteries",
+      "source": "ClinicalTrials.gov",
+      "date": "2026-09-11",
+      "topicTags": [
+        "PAD / CLTI",
+        "Aortic Disease",
+        "Carotid Disease",
+        "Vascular Graft / Stent / Device"
+      ],
+      "status": "RECRUITING",
+      "studyType": "OBSERVATIONAL",
+      "enrollment": 1200,
+      "reason": "正在招募；主题：PAD / CLTI / Aortic Disease / Carotid Disease；计划入组 1200；最近更新 2026-09-11",
+      "url": "https://clinicaltrials.gov/study/NCT07322913"
+    },
+    {
       "nctId": "NCT04747626",
       "title": "B-SAFER: Branched Stented Anastomosis Frozen Elephant Trunk Repair Embedded Randomized Substudy: B-SAFE-ST: Branched Stented Anastomosis Frozen Elephant Trunk Repair Sub-study for Distal Thoracic Treatment",
       "source": "ClinicalTrials.gov",
@@ -379,23 +396,6 @@
       "enrollment": 600,
       "reason": "正在招募；介入性研究；主题：Aortic Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 600；最近更新 2026-11-30",
       "url": "https://clinicaltrials.gov/study/NCT02050113"
-    },
-    {
-      "nctId": "NCT07510451",
-      "title": "The Hypotension Prediction Index Software Compared With Standard Advanced Haemodynamic Monitoring in Patients Undergoing Major Aortic Surgery: A Prospective Randomized Controlled Trial",
-      "source": "ClinicalTrials.gov",
-      "date": "2026-10-20",
-      "topicTags": [
-        "Aortic Disease",
-        "Venous Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device"
-      ],
-      "status": "RECRUITING",
-      "studyType": "INTERVENTIONAL",
-      "enrollment": 200,
-      "reason": "正在招募；介入性研究；主题：Aortic Disease / Venous Disease / Endovascular；最近更新 2026-10-20",
-      "url": "https://clinicaltrials.gov/study/NCT07510451"
     },
     {
       "nctId": "NCT07841132",
@@ -481,6 +481,23 @@
   ],
   "clinicalTrials": [
     {
+      "nctId": "NCT07322913",
+      "title": "Post-Market Clinical Follow-up Registry to Evaluate the Safety and Performance of the Intervascular Vascular Grafts and Patches in Patients Undergoing Bypass, Replacement, or Repair of Aortic, Peripheral, or Carotid Arteries",
+      "source": "ClinicalTrials.gov",
+      "date": "2026-09-11",
+      "topicTags": [
+        "PAD / CLTI",
+        "Aortic Disease",
+        "Carotid Disease",
+        "Vascular Graft / Stent / Device"
+      ],
+      "status": "RECRUITING",
+      "studyType": "OBSERVATIONAL",
+      "enrollment": 1200,
+      "reason": "正在招募；主题：PAD / CLTI / Aortic Disease / Carotid Disease；计划入组 1200；最近更新 2026-09-11",
+      "url": "https://clinicaltrials.gov/study/NCT07322913"
+    },
+    {
       "nctId": "NCT04747626",
       "title": "B-SAFER: Branched Stented Anastomosis Frozen Elephant Trunk Repair Embedded Randomized Substudy: B-SAFE-ST: Branched Stented Anastomosis Frozen Elephant Trunk Repair Sub-study for Distal Thoracic Treatment",
       "source": "ClinicalTrials.gov",
@@ -543,23 +560,6 @@
       "enrollment": 600,
       "reason": "正在招募；介入性研究；主题：Aortic Disease / Endovascular / Vascular Graft / Stent / Device；计划入组 600；最近更新 2026-11-30",
       "url": "https://clinicaltrials.gov/study/NCT02050113"
-    },
-    {
-      "nctId": "NCT07510451",
-      "title": "The Hypotension Prediction Index Software Compared With Standard Advanced Haemodynamic Monitoring in Patients Undergoing Major Aortic Surgery: A Prospective Randomized Controlled Trial",
-      "source": "ClinicalTrials.gov",
-      "date": "2026-10-20",
-      "topicTags": [
-        "Aortic Disease",
-        "Venous Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device"
-      ],
-      "status": "RECRUITING",
-      "studyType": "INTERVENTIONAL",
-      "enrollment": 200,
-      "reason": "正在招募；介入性研究；主题：Aortic Disease / Venous Disease / Endovascular；最近更新 2026-10-20",
-      "url": "https://clinicaltrials.gov/study/NCT07510451"
     },
     {
       "nctId": "NCT07841132",
@@ -645,6 +645,21 @@
   ],
   "manualReview": [
     {
+      "title": "From Guidelines to Implementation: Integrating Clinical Nutrition into Perioperative Vascular Surgery Pathways.",
+      "source": "Guidelines",
+      "date": "2026-12-17",
+      "topicTags": [
+        "PAD / CLTI",
+        "Aortic Disease",
+        "Endovascular",
+        "Open Surgery",
+        "Imaging / Diagnosis",
+        "Guideline / Consensus"
+      ],
+      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；PAD / CLTI / Aortic Disease / Endovascular",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205499/"
+    },
+    {
       "title": "Current Status of Endovascular Aneurysm Repair for Abdominal Aortic Aneurysm.",
       "source": "Guidelines",
       "date": "2026-12-09",
@@ -659,41 +674,30 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43178577/"
     },
     {
-      "title": "Updated systematic review and meta-analysis comparing Myval versus Sapien 3 transcatheter heart valves in severe aortic stenosis: focus on early and one-year mortality.",
+      "title": "Comparative Patency Outcomes between Stent Configurations in Endovascular Nonmalignant Iliocaval Reconstruction for Chronic Venous Disease: A Systematic Review.",
       "source": "Guidelines",
-      "date": "2026-10-12",
-      "topicTags": [
-        "Vascular Graft / Stent / Device",
-        "Guideline / Consensus",
-        "China Research"
-      ],
-      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42862939/"
-    },
-    {
-      "title": "Carotid plaque morphology vs percentage of stenosis for identifying asymptomatic carotid patients at high risk for stroke: a paradigm shift.",
-      "source": "Guidelines",
-      "date": "2026-12-15",
-      "topicTags": [
-        "Carotid Disease",
-        "Endovascular",
-        "Guideline / Consensus"
-      ],
-      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Carotid Disease / Endovascular",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192991/"
-    },
-    {
-      "title": "Mid-term results of robot-assisted laparoscopic aortobifemoral bypass for aortoiliac occlusive disease: a retrospective cohort study.",
-      "source": "Guidelines",
-      "date": "2026-12-14",
+      "date": "2026-06-03",
       "topicTags": [
         "Endovascular",
-        "Open Surgery",
         "Vascular Graft / Stent / Device",
         "Guideline / Consensus"
       ],
       "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186960/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42242464/"
+    },
+    {
+      "title": "European Stroke Organisation and European Society for Minimally Invasive Neurological Therapy guideline on acute management of basilar artery occlusion.",
+      "source": "Guidelines",
+      "date": "2024-07-22",
+      "topicTags": [
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "Antithrombotic Therapy",
+        "Imaging / Diagnosis",
+        "Guideline / Consensus"
+      ],
+      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38752743/"
     },
     {
       "title": "Preliminary results of one-stage repair of residual aortic dissection using dense mesh stent combined with release and post-processing techniques.",
@@ -777,6 +781,21 @@
   ],
   "reviewQueue": [
     {
+      "title": "From Guidelines to Implementation: Integrating Clinical Nutrition into Perioperative Vascular Surgery Pathways.",
+      "source": "Guidelines",
+      "date": "2026-12-17",
+      "topicTags": [
+        "PAD / CLTI",
+        "Aortic Disease",
+        "Endovascular",
+        "Open Surgery",
+        "Imaging / Diagnosis",
+        "Guideline / Consensus"
+      ],
+      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；PAD / CLTI / Aortic Disease / Endovascular",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205499/"
+    },
+    {
       "title": "Current Status of Endovascular Aneurysm Repair for Abdominal Aortic Aneurysm.",
       "source": "Guidelines",
       "date": "2026-12-09",
@@ -791,41 +810,30 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43178577/"
     },
     {
-      "title": "Updated systematic review and meta-analysis comparing Myval versus Sapien 3 transcatheter heart valves in severe aortic stenosis: focus on early and one-year mortality.",
+      "title": "Comparative Patency Outcomes between Stent Configurations in Endovascular Nonmalignant Iliocaval Reconstruction for Chronic Venous Disease: A Systematic Review.",
       "source": "Guidelines",
-      "date": "2026-10-12",
-      "topicTags": [
-        "Vascular Graft / Stent / Device",
-        "Guideline / Consensus",
-        "China Research"
-      ],
-      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42862939/"
-    },
-    {
-      "title": "Carotid plaque morphology vs percentage of stenosis for identifying asymptomatic carotid patients at high risk for stroke: a paradigm shift.",
-      "source": "Guidelines",
-      "date": "2026-12-15",
-      "topicTags": [
-        "Carotid Disease",
-        "Endovascular",
-        "Guideline / Consensus"
-      ],
-      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Carotid Disease / Endovascular",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192991/"
-    },
-    {
-      "title": "Mid-term results of robot-assisted laparoscopic aortobifemoral bypass for aortoiliac occlusive disease: a retrospective cohort study.",
-      "source": "Guidelines",
-      "date": "2026-12-14",
+      "date": "2026-06-03",
       "topicTags": [
         "Endovascular",
-        "Open Surgery",
         "Vascular Graft / Stent / Device",
         "Guideline / Consensus"
       ],
       "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186960/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42242464/"
+    },
+    {
+      "title": "European Stroke Organisation and European Society for Minimally Invasive Neurological Therapy guideline on acute management of basilar artery occlusion.",
+      "source": "Guidelines",
+      "date": "2024-07-22",
+      "topicTags": [
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "Antithrombotic Therapy",
+        "Imaging / Diagnosis",
+        "Guideline / Consensus"
+      ],
+      "reason": "指南/共识信号，建议人工确认是否为正式指南或专家共识。；high relevance；Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38752743/"
     },
     {
       "title": "Preliminary results of one-stage repair of residual aortic dissection using dense mesh stent combined with release and post-processing techniques.",
