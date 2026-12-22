@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-20T23:34:29.301Z",
+  "lastUpdated": "2026-12-22T02:09:18.276Z",
   "mode": "pubmed",
   "note": "PubMed 已接入真实 ESearch/EFetch；ClinicalTrials.gov 已接入 API v2。",
   "sources": [
     {
       "name": "PubMed ESearch/EFetch",
       "status": "success",
-      "count": 964,
-      "message": "PubMed 近 7 天命中 964 篇，完整入库 964 篇。",
-      "startedAt": "2026-12-20T23:33:45.850Z",
-      "finishedAt": "2026-12-20T23:33:59.744Z",
-      "lastSuccessfulUpdate": "2026-12-20T23:33:59.744Z"
+      "count": 996,
+      "message": "PubMed 近 7 天命中 996 篇，完整入库 996 篇。",
+      "startedAt": "2026-12-22T02:08:38.431Z",
+      "finishedAt": "2026-12-22T02:08:53.523Z",
+      "lastSuccessfulUpdate": "2026-12-22T02:08:53.523Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
-      "count": 771,
-      "activeCount": 771,
-      "message": "Fetched 771 active/recruiting trials from ClinicalTrials.gov API v2.",
+      "count": 778,
+      "activeCount": 778,
+      "message": "Fetched 778 active/recruiting trials from ClinicalTrials.gov API v2.",
       "apiVersion": "2.0.5",
-      "dataTimestamp": "2026-12-18T10:00:05"
+      "dataTimestamp": "2026-12-21T10:00:04"
     },
     {
       "name": "Guidelines and device regulatory",
@@ -42,49 +42,49 @@
       "status": "success",
       "count": 22,
       "message": "Weekly brief generated from current PubMed and ClinicalTrials.gov JSON.",
-      "finishedAt": "2026-12-20T23:34:29.301Z"
+      "finishedAt": "2026-12-22T02:09:18.276Z"
     },
     {
       "name": "Reading Digest / JCR Q1 速览",
       "status": "success",
       "count": 37,
       "message": "按发表日期与已核实JCR Q1生成精选；首页可自由切换精选/全部文献。",
-      "finishedAt": "2026-12-20T23:34:19.478Z"
+      "finishedAt": "2026-12-22T02:09:08.411Z"
     },
     {
       "name": "中文详读整理稿",
       "status": "success",
       "count": 9,
       "message": "可用 9 篇；当前精选待整理 37 篇。AI辅助整理，未经医学审校；新增或原文变化时显示完整英文摘要，不自动翻译。",
-      "finishedAt": "2026-12-20T23:34:29.055Z"
+      "finishedAt": "2026-12-22T02:09:17.963Z"
     },
     {
       "name": "课题组专题 · 氢气治疗与脑缺血再灌注",
       "status": "success",
-      "count": 524,
-      "finishedAt": "2026-12-20T23:34:15.213Z",
-      "message": "近 30 天完整收录 524 篇，不使用血管外科排除规则。"
+      "count": 495,
+      "finishedAt": "2026-12-22T02:09:04.321Z",
+      "message": "近 30 天完整收录 495 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 血流震颤与血管功能检测",
       "status": "success",
-      "count": 68,
-      "finishedAt": "2026-12-20T23:34:16.653Z",
-      "message": "近 30 天完整收录 68 篇，不使用血管外科排除规则。"
+      "count": 60,
+      "finishedAt": "2026-12-22T02:09:05.661Z",
+      "message": "近 30 天完整收录 60 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 可降解支架",
       "status": "success",
-      "count": 58,
-      "finishedAt": "2026-12-20T23:34:17.982Z",
-      "message": "近 30 天完整收录 58 篇，不使用血管外科排除规则。"
+      "count": 56,
+      "finishedAt": "2026-12-22T02:09:06.908Z",
+      "message": "近 30 天完整收录 56 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 神经与血管电信号互调",
       "status": "success",
-      "count": 59,
-      "finishedAt": "2026-12-20T23:34:19.476Z",
-      "message": "近 30 天完整收录 59 篇，不使用血管外科排除规则。"
+      "count": 54,
+      "finishedAt": "2026-12-22T02:09:08.384Z",
+      "message": "近 30 天完整收录 54 篇，不使用血管外科排除规则。"
     }
   ],
   "pubmed": {
@@ -94,40 +94,40 @@
     "fetchBatchSize": 100,
     "query": "(\"vascular surgery\"[Title/Abstract]\nOR \"Vascular Surgical Procedures\"[MeSH Terms]\nOR \"peripheral arterial disease\"[Title/Abstract]\nOR \"peripheral artery disease\"[Title/Abstract]\nOR \"critical limb ischemia\"[Title/Abstract]\nOR \"chronic limb-threatening ischemia\"[Title/Abstract]\nOR \"CLTI\"[Title/Abstract]\nOR \"abdominal aortic aneurysm\"[Title/Abstract]\nOR \"AAA\"[Title/Abstract]\nOR \"EVAR\"[Title/Abstract]\nOR \"TEVAR\"[Title/Abstract]\nOR \"aortic aneurysm\"[Title/Abstract]\nOR \"aortic dissection\"[Title/Abstract]\nOR \"carotid stenosis\"[Title/Abstract]\nOR \"carotid endarterectomy\"[Title/Abstract]\nOR \"carotid artery stenting\"[Title/Abstract]\nOR \"deep vein thrombosis\"[Title/Abstract]\nOR \"venous thromboembolism\"[Title/Abstract]\nOR \"varicose veins\"[Title/Abstract]\nOR \"hemodialysis access\"[Title/Abstract]\nOR \"arteriovenous fistula\"[Title/Abstract]\nOR \"endovascular\"[Title/Abstract])\nNOT (\"coronary\"[Title/Abstract]\nOR \"intracranial\"[Title/Abstract]\nOR \"cerebral aneurysm\"[Title/Abstract]\nOR \"animal model\"[Title/Abstract]\nOR \"mouse\"[Title/Abstract]\nOR \"mice\"[Title/Abstract]\nOR \"rat\"[Title/Abstract])",
     "counts": {
-      "total": 964,
-      "high": 369,
-      "medium": 306,
-      "low": 177,
-      "review": 112,
-      "china": 157,
-      "highImpact": 422
+      "total": 996,
+      "high": 383,
+      "medium": 307,
+      "low": 185,
+      "review": 121,
+      "china": 165,
+      "highImpact": 434
     },
     "retrieval": {
       "contentParserVersion": 3,
-      "matchedCount": 964,
-      "fetchedCount": 964,
+      "matchedCount": 996,
+      "fetchedCount": 996,
       "complete": true,
       "searchPages": 2,
       "fetchBatches": 10
     },
     "changes": {
       "comparable": true,
-      "comparedWith": "2026-12-19T23:01:09.930Z",
-      "added": 65,
-      "updated": 3,
-      "removedFromWindow": 59,
-      "unchanged": 896,
+      "comparedWith": "2026-12-20T23:33:59.744Z",
+      "added": 87,
+      "updated": 9,
+      "removedFromWindow": 55,
+      "unchanged": 900,
       "note": "与上次完整同步比较；新入库指新增到本站的 PMID，内容变更指同一 PMID 的原始文献字段变化。移出窗口不代表论文被撤回。"
     },
-    "lastSuccessfulUpdate": "2026-12-20T23:33:59.744Z",
-    "highImpactCount": 422,
-    "chinaResearchCount": 157
+    "lastSuccessfulUpdate": "2026-12-22T02:08:53.523Z",
+    "highImpactCount": 434,
+    "chinaResearchCount": 165
   },
   "errors": [],
   "manualReview": [
-    "有 112 篇文献被标记为 review，建议人工确认是否纳入。",
-    "有 177 篇文献为低相关，建议抽样检查排除规则是否需要收紧。",
-    "有 157 篇文献命中中国机构 affiliation，建议抽样核对机构字段。",
+    "有 121 篇文献被标记为 review，建议人工确认是否纳入。",
+    "有 185 篇文献为低相关，建议抽样检查排除规则是否需要收紧。",
+    "有 165 篇文献命中中国机构 affiliation，建议抽样核对机构字段。",
     "中文详读未经医学审校；当前精选 37 篇待整理，2 篇旧稿因原文变化已停用。请核对效应量、否定句及动物/临床证据边界。"
   ],
   "configPreview": {
