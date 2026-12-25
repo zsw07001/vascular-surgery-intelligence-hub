@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:15:11.190Z",
+  "generatedAt": "2026-12-25T23:59:24.819Z",
   "defaultWindow": 30,
   "rankingSystem": "JCR",
   "jcrYear": 2025,
@@ -22,17 +22,17 @@
       "id": "vascular",
       "title": "血管外科",
       "fileName": "latest-research.json",
-      "libraryCount": 1046,
+      "libraryCount": 874,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-25T00:15:11.190Z",
+      "lastSuccessfulUpdate": "2026-12-25T23:59:24.819Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 117,
-            "directHighRelevance": 16,
+            "recentPublications": 138,
+            "directHighRelevance": 19,
             "metricsPending": 6,
-            "eligible": 4
+            "eligible": 7
           },
           "articles": [
             {
@@ -144,6 +144,203 @@
               "digestRank": 37,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Guideline；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43240808",
+              "title": "Automated Preoperative Imaging Assessment for Long-Term Risk Stratification After Endovascular Aortic Repair.",
+              "abstract": "OBJECTIVE: Although high-risk anatomic features have traditionally guided patient selection for EVAR, their assessment is often based on manual image interpretation, and their prognostic significance remains uncertain. We used automated image analysis to examine the association between preoperative aortic anatomy and long-term reintervention following primary EVAR.\n\nMETHODS: Demographic, procedural, and outcome-related data from adult patients undergoing primary infrarenal EVAR from 2011 to 2020 was queried from a large multicenter health system's Endovascular Stent Graft Registry. Patients were excluded if they did not have follow up computed tomographic imaging within 1 year of their index procedure, or if they had a maximal preoperative aortic diameter less than 3 cm. The PRAEVAorta®2 computer-vision software was utilized to extract anatomic features from pre-operative scans. Cause-specific Cox proportional hazards models were used to evaluate factors associated with reintervention with death as a competing event.\n\nRESULTS: In a cohort of 1,575 EVAR patients, the 10-year cumulative incidence of reintervention was 13.7% for non-type II endoleak-related reintervention and 22.2% overall. On univariable analyses, anatomic burden demonstrated a dose-response association with reintervention risk, with ≥3 high-risk features associated with a more than twofold higher hazard of major reintervention (HR 2.35, 95% CI 1.56-3.55) compared with no high-risk features. In a multivariable cause-specific Cox proportional hazards model adjusted for patient and procedural factors, preoperative aneurysm diameter ≥70 mm was associated with a higher risk of both major reintervention (HR 1.70, 95% CI 1.29-2.22) and non-type II endoleak reintervention (HR 1.58, 95% CI 1.11-2.26).\n\nCONCLUSION: Automated imaging-derived anatomic features identified large aneurysm size-but not traditional high-risk features such as iliac tortuosity and thrombus burden-as the primary anatomic risk factor for long-term reintervention after EVAR. Current definitions of \"hostile anatomy\" may have limited prognostic value, highlighting the need for more quantitative imaging phenotypes to improve longitudinal risk stratification.",
+              "englishSummary": "OBJECTIVE: Although high-risk anatomic features have traditionally guided patient selection for EVAR, their assessment is often based on manual image interpretation, and their prognostic significance remains uncertain. We used automated image analysis to examine the association between preoperative aortic anatomy and long-term reintervention following primary EVAR. METHODS: Demographic, procedural, and outcome-related data from adult patients undergoing primary infrarenal EVAR from 2011 to 2020 was queried from a large multicenter health system's Endovascular Stent Graft Registry.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-24",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Ho VT",
+                "Flanagan CP",
+                "Prentice HA",
+                "Harris JE",
+                "Lancaster EM",
+                "Chang RW"
+              ],
+              "affiliations": [
+                "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA. Electronic address: Vy.T.Ho@kp.org.",
+                "Department of Vascular Surgery, The Permanente Medical Group, San Leandro, CA.",
+                "Medical Device Surveillance and Assessment, Southern California Permanente Medical Group, San Diego, CA.",
+                "Department of Vascular Surgery, The Permanente Medical Group, San Francisco, CA.",
+                "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA; Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, CA."
+              ],
+              "doi": "10.1016/j.jvs.2026.12.088",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240808/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular",
+                "Vascular Graft / Stent / Device",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [
+                "Cohort",
+                "Registry"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: endovascular",
+                "+2 clinical evidence design: cohort",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: stent"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复。主要内容涉及血管腔内修复、再次干预需求。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Registry（标题/方法线索）",
+              "digestRank": 36,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43240809",
+              "title": "Society for Vascular Surgery Vascular Quality Initiative Contemporary Benchmarks: Carotid Endarterectomy.",
+              "abstract": "OBJECTIVE: Although historical trial-era benchmarks continue to guide patient selection and procedural appropriateness, contemporary real-world data have begun to revisit these standards for carotid endarterectomy (CEA). This study aims to provide updated national benchmarks for in-hospital and one-year outcomes after CEA.\n\nMETHODS: This retrospective cohort study included all CEA procedures in the Vascular Quality Initiative (VQI) registry from 2013 to 2024. Patients were stratified by symptom status and operative technique: primary closure, patch angioplasty, or eversion endarterectomy. Descriptive analyses assessed trends in patient characteristics, surgical practice, and in-hospital outcomes. Logistic regression with center-clustered robust standard errors evaluated changes in postoperative in-hospital stroke, myocardial infarction (MI), major adverse cardiovascular events (MACE), mortality, composite adverse events, and complications. One-year cumulative incidence of outcomes was estimated using Kaplan-Meier methods in a contemporary cohort (2021 to 2024).\n\nRESULTS: A total of 204,743 CEAs were included: 58,988 (28.8%) for symptomatic and 145,755 (71.2%) for asymptomatic disease. Patch angioplasty closure was the most commonly used technique (80.8%-86.6%). In asymptomatic patients, in-hospital stroke occurred in 1.3% after primary closure, 0.8% after patch angioplasty, and 0.8% after eversion endarterectomy (p<0.001). MACE occurred in 1.9%, 1.4%, and 1.3% (p=0.003), respectively. In symptomatic patients, in-hospital stroke rates were 2.8%, 1.7%, and 1.6%, respectively (p<0.001). Corresponding MACE rates were 3.5%, 2.3%, and 2.3% (p<0.001). Temporal trend analyses demonstrated minimal to no change in stroke or death but statistically significant decrease in MI and morbidity rates over time. In the contemporary cohort (2021-2024), one-year stroke rates differed by technique in symptomatic patients (2.9% to 5.0%; p=0.002) but not in asymptomatic patients (1.6% to 1.9%; p=0.304). One-year mortality was higher in symptomatic patients (5.6%-6.9%) than asymptomatic patients (3.6%-3.9%).\n\nCONCLUSIONS: CEA demonstrates low in-hospital and one-year stroke rates in a contemporary report of real-world data. Changes in rates of inpatient stroke, death and MI were clinically modest during the study period. Primary closure was associated with higher in-hospital stroke and MACE rates compared with patch angioplasty and eversion endarterectomy.",
+              "englishSummary": "OBJECTIVE: Although historical trial-era benchmarks continue to guide patient selection and procedural appropriateness, contemporary real-world data have begun to revisit these standards for carotid endarterectomy (CEA). This study aims to provide updated national benchmarks for in-hospital and one-year outcomes after CEA. METHODS: This retrospective cohort study included all CEA procedures in the Vascular Quality Initiative (VQI) registry from 2013 to 2024.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-24",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Aziz F",
+                "Samaan F",
+                "Zil-E-Ali A",
+                "Soucy JW",
+                "Bellomo TR",
+                "Smeds MR",
+                "Zhou W",
+                "Mena-Hurtado C",
+                "Laham RJ",
+                "Ochoa Chaar CI",
+                "Eldrup-Jorgensen J"
+              ],
+              "affiliations": [
+                "Division of Vascular Surgery, Pennsylvania State University College of Medicine, Hershey, PA.",
+                "Department of Internal Medicine, Mayo Clinic Florida, Jacksonville, FL.",
+                "Division of Vascular Surgery, Pennsylvania State University College of Medicine, Hershey, PA. Electronic address: azileali@pennstatehealth.psu.edu.",
+                "Office of Medical Education, Pennsylvania State University College of Medicine, Hershey, PA.",
+                "Division of Vascular and Endovascular Surgery, Massachusetts General Hospital, Boston, MA.",
+                "Division of Vascular Surgery, Department of Surgery, St. Louis University School of Medicine, St. Louis, MO.",
+                "Department of Surgery, Division of Vascular Surgery and Endovascular Therapy, University of Arizona, Tucson, AZ.",
+                "Division of Vascular Surgery and Endovascular Therapy, Yale School of Medicine, New Haven, CT.",
+                "Beth Israel Deaconess Medical Center, Boston, MA.",
+                "Department of Surgery, Tufts University School of Medicine, Boston, MA."
+              ],
+              "doi": "10.1016/j.jvs.2026.12.090",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240809/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Carotid Disease",
+                "Endovascular",
+                "Open Surgery"
+              ],
+              "studyTypeTags": [
+                "Clinical Trial",
+                "Cohort",
+                "Registry",
+                "Real-world Evidence"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: vascular surgery",
+                "+2 clinical evidence design: trial",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: surgery"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗与血管疾病及其治疗。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Registry（标题/方法线索）",
+              "digestRank": 36,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
             {
               "pmid": "43228154",
@@ -455,6 +652,97 @@
               "digestRank": 34,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43240810",
+              "title": "Long Term Outcomes Following Open Juxtarenal Abdominal Aortic Aneurysm Repair-Degeneration of Remnant Aorta and Need for Reintervention.",
+              "abstract": "OBJECTIVES: Fate of remnant aneurysmal or ectatic aortic segments and need for reintervention following open juxtarenal aortic aneurysm (JRAAA) repair remains ill-defined. The aim of this study was to assess long-term outcomes of open JRAAA repair, specifically morphological changes of remnant proximal aortic tissue and need for reintervention at this site.\n\nMETHODS: Data from consecutive patients who underwent elective open JRAAA repair from January 2001 to December 2020 were retrospectively analyzed. Outer aortic diameter measurements were performed at 4 levels: renal(RA), suprarenal(SRA), supramesenteric(SMA) and supraceliac(CA).\n\nRESULTS: There were 268 patients (M/F;211/57) with a median age of 72.5years. Median SVS / AAVS risk score was 7(0-22). Proximal anastomosis was sewn to normal aorta(<30mm) in 166 and to ectatic aorta(≥30mm) in 82 patients. Thirty-day mortality was 1.5%, temporary and permanent hemodialysis were 2.6% and 1%, respectively. Median clinical and imaging follow-up were 7.2 years(4 days-18.8 years) and 58 months(0 to 225) respectively. On 209 CT scans available, median aortic growth(range) was 0mm(0 to 21) at RA, 1mm(0 to 42) at SRA, 1mm(0 to 20) at SMA, and 1mm(0 to 30) at CA. Pararenal aorta degenerated to > 5mm in 18% and > 10 mm in 5.7% of patients; four patients met criteria for repair. FEVAR was performed in two patients at 10 and 15 years, for ruptured anastomotic pseudoaneurysm and saccular degeneration respectively; other two patients were unfit because of medical comorbidities. A total of 15 patients underwent reinterventions including two proximal aortic as described above, six remote aortoiliac, one renal artery related, four incisional hernia repairs and two groin explorations. reinterventionDuring follow-up, 148 patients died. Aortic-related death occurred in three (1=pararenal aortic degeneration, 2=isolated descending thoracic aortic rupture). On Kaplan Meier analysis overall and reintervention-free survival at 3,5 and 10years were 90.3%, 81.2% and 49.7%, and 88.4%, 80.1%, and 48.1%, respectively.\n\nCONCLUSION: Growth of the remnant pararenal and visceral aortic segment following open repair for JRAAA is minimal in the long term and only a minority of patients merit reintervention during their lifetime. Open repair remains a safe and durable treatment option for medically appropriate risk patients with long life expectancy.",
+              "englishSummary": "OBJECTIVES: Fate of remnant aneurysmal or ectatic aortic segments and need for reintervention following open juxtarenal aortic aneurysm (JRAAA) repair remains ill-defined. The aim of this study was to assess long-term outcomes of open JRAAA repair, specifically morphological changes of remnant proximal aortic tissue and need for reintervention at this site. METHODS: Data from consecutive patients who underwent elective open JRAAA repair from January 2001 to December 2020 were retrospectively analyzed.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-24",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Vaddavalli VV",
+                "Qumsiyeh Y",
+                "Hanif H",
+                "Duncan A",
+                "DeMartino RR",
+                "Colglazier JJ",
+                "Shuja F",
+                "Bower TC",
+                "Kalra M"
+              ],
+              "affiliations": [
+                "Division of Vascular and Endovascular Surgery, Mayo Clinic, Rochester, Minnesota, USA; Department of Cardiothoracic and Vascular Surgery, University of Texas Health Sciences Center at Houston, Texas, USA.",
+                "Division of Vascular and Endovascular Surgery, Mayo Clinic, Rochester, Minnesota, USA.",
+                "Division of Vascular Surgery, London Health Sciences Center Victoria Hospital, Western University, London, Ontario, Canada.",
+                "Department of Cardiothoracic and Vascular Surgery, University of Texas Health Sciences Center at Houston, Texas, USA.",
+                "Department of Cardiothoracic and Vascular Surgery, University of Texas Health Sciences Center at Houston, Texas, USA. Electronic address: kalra.manju@mayo.edu."
+              ],
+              "doi": "10.1016/j.jvs.2026.12.094",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240810/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [],
+              "relevance": "high",
+              "score": 7,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: aortic aneurysm",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: treatment"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及再次干预需求。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "研究论文",
+              "digestRank": 30,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             }
           ],
           "chinaArticles": [
@@ -696,10 +984,10 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 442,
-            "directHighRelevance": 67,
-            "metricsPending": 28,
-            "eligible": 21
+            "recentPublications": 417,
+            "directHighRelevance": 62,
+            "metricsPending": 21,
+            "eligible": 24
           },
           "articles": [
             {
@@ -811,6 +1099,203 @@
               "digestRank": 37,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Guideline；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43240808",
+              "title": "Automated Preoperative Imaging Assessment for Long-Term Risk Stratification After Endovascular Aortic Repair.",
+              "abstract": "OBJECTIVE: Although high-risk anatomic features have traditionally guided patient selection for EVAR, their assessment is often based on manual image interpretation, and their prognostic significance remains uncertain. We used automated image analysis to examine the association between preoperative aortic anatomy and long-term reintervention following primary EVAR.\n\nMETHODS: Demographic, procedural, and outcome-related data from adult patients undergoing primary infrarenal EVAR from 2011 to 2020 was queried from a large multicenter health system's Endovascular Stent Graft Registry. Patients were excluded if they did not have follow up computed tomographic imaging within 1 year of their index procedure, or if they had a maximal preoperative aortic diameter less than 3 cm. The PRAEVAorta®2 computer-vision software was utilized to extract anatomic features from pre-operative scans. Cause-specific Cox proportional hazards models were used to evaluate factors associated with reintervention with death as a competing event.\n\nRESULTS: In a cohort of 1,575 EVAR patients, the 10-year cumulative incidence of reintervention was 13.7% for non-type II endoleak-related reintervention and 22.2% overall. On univariable analyses, anatomic burden demonstrated a dose-response association with reintervention risk, with ≥3 high-risk features associated with a more than twofold higher hazard of major reintervention (HR 2.35, 95% CI 1.56-3.55) compared with no high-risk features. In a multivariable cause-specific Cox proportional hazards model adjusted for patient and procedural factors, preoperative aneurysm diameter ≥70 mm was associated with a higher risk of both major reintervention (HR 1.70, 95% CI 1.29-2.22) and non-type II endoleak reintervention (HR 1.58, 95% CI 1.11-2.26).\n\nCONCLUSION: Automated imaging-derived anatomic features identified large aneurysm size-but not traditional high-risk features such as iliac tortuosity and thrombus burden-as the primary anatomic risk factor for long-term reintervention after EVAR. Current definitions of \"hostile anatomy\" may have limited prognostic value, highlighting the need for more quantitative imaging phenotypes to improve longitudinal risk stratification.",
+              "englishSummary": "OBJECTIVE: Although high-risk anatomic features have traditionally guided patient selection for EVAR, their assessment is often based on manual image interpretation, and their prognostic significance remains uncertain. We used automated image analysis to examine the association between preoperative aortic anatomy and long-term reintervention following primary EVAR. METHODS: Demographic, procedural, and outcome-related data from adult patients undergoing primary infrarenal EVAR from 2011 to 2020 was queried from a large multicenter health system's Endovascular Stent Graft Registry.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-24",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Ho VT",
+                "Flanagan CP",
+                "Prentice HA",
+                "Harris JE",
+                "Lancaster EM",
+                "Chang RW"
+              ],
+              "affiliations": [
+                "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA. Electronic address: Vy.T.Ho@kp.org.",
+                "Department of Vascular Surgery, The Permanente Medical Group, San Leandro, CA.",
+                "Medical Device Surveillance and Assessment, Southern California Permanente Medical Group, San Diego, CA.",
+                "Department of Vascular Surgery, The Permanente Medical Group, San Francisco, CA.",
+                "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA; Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, CA."
+              ],
+              "doi": "10.1016/j.jvs.2026.12.088",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240808/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular",
+                "Vascular Graft / Stent / Device",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [
+                "Cohort",
+                "Registry"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: endovascular",
+                "+2 clinical evidence design: cohort",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: stent"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复。主要内容涉及血管腔内修复、再次干预需求。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Registry（标题/方法线索）",
+              "digestRank": 36,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+            },
+            {
+              "pmid": "43240809",
+              "title": "Society for Vascular Surgery Vascular Quality Initiative Contemporary Benchmarks: Carotid Endarterectomy.",
+              "abstract": "OBJECTIVE: Although historical trial-era benchmarks continue to guide patient selection and procedural appropriateness, contemporary real-world data have begun to revisit these standards for carotid endarterectomy (CEA). This study aims to provide updated national benchmarks for in-hospital and one-year outcomes after CEA.\n\nMETHODS: This retrospective cohort study included all CEA procedures in the Vascular Quality Initiative (VQI) registry from 2013 to 2024. Patients were stratified by symptom status and operative technique: primary closure, patch angioplasty, or eversion endarterectomy. Descriptive analyses assessed trends in patient characteristics, surgical practice, and in-hospital outcomes. Logistic regression with center-clustered robust standard errors evaluated changes in postoperative in-hospital stroke, myocardial infarction (MI), major adverse cardiovascular events (MACE), mortality, composite adverse events, and complications. One-year cumulative incidence of outcomes was estimated using Kaplan-Meier methods in a contemporary cohort (2021 to 2024).\n\nRESULTS: A total of 204,743 CEAs were included: 58,988 (28.8%) for symptomatic and 145,755 (71.2%) for asymptomatic disease. Patch angioplasty closure was the most commonly used technique (80.8%-86.6%). In asymptomatic patients, in-hospital stroke occurred in 1.3% after primary closure, 0.8% after patch angioplasty, and 0.8% after eversion endarterectomy (p<0.001). MACE occurred in 1.9%, 1.4%, and 1.3% (p=0.003), respectively. In symptomatic patients, in-hospital stroke rates were 2.8%, 1.7%, and 1.6%, respectively (p<0.001). Corresponding MACE rates were 3.5%, 2.3%, and 2.3% (p<0.001). Temporal trend analyses demonstrated minimal to no change in stroke or death but statistically significant decrease in MI and morbidity rates over time. In the contemporary cohort (2021-2024), one-year stroke rates differed by technique in symptomatic patients (2.9% to 5.0%; p=0.002) but not in asymptomatic patients (1.6% to 1.9%; p=0.304). One-year mortality was higher in symptomatic patients (5.6%-6.9%) than asymptomatic patients (3.6%-3.9%).\n\nCONCLUSIONS: CEA demonstrates low in-hospital and one-year stroke rates in a contemporary report of real-world data. Changes in rates of inpatient stroke, death and MI were clinically modest during the study period. Primary closure was associated with higher in-hospital stroke and MACE rates compared with patch angioplasty and eversion endarterectomy.",
+              "englishSummary": "OBJECTIVE: Although historical trial-era benchmarks continue to guide patient selection and procedural appropriateness, contemporary real-world data have begun to revisit these standards for carotid endarterectomy (CEA). This study aims to provide updated national benchmarks for in-hospital and one-year outcomes after CEA. METHODS: This retrospective cohort study included all CEA procedures in the Vascular Quality Initiative (VQI) registry from 2013 to 2024.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-24",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Aziz F",
+                "Samaan F",
+                "Zil-E-Ali A",
+                "Soucy JW",
+                "Bellomo TR",
+                "Smeds MR",
+                "Zhou W",
+                "Mena-Hurtado C",
+                "Laham RJ",
+                "Ochoa Chaar CI",
+                "Eldrup-Jorgensen J"
+              ],
+              "affiliations": [
+                "Division of Vascular Surgery, Pennsylvania State University College of Medicine, Hershey, PA.",
+                "Department of Internal Medicine, Mayo Clinic Florida, Jacksonville, FL.",
+                "Division of Vascular Surgery, Pennsylvania State University College of Medicine, Hershey, PA. Electronic address: azileali@pennstatehealth.psu.edu.",
+                "Office of Medical Education, Pennsylvania State University College of Medicine, Hershey, PA.",
+                "Division of Vascular and Endovascular Surgery, Massachusetts General Hospital, Boston, MA.",
+                "Division of Vascular Surgery, Department of Surgery, St. Louis University School of Medicine, St. Louis, MO.",
+                "Department of Surgery, Division of Vascular Surgery and Endovascular Therapy, University of Arizona, Tucson, AZ.",
+                "Division of Vascular Surgery and Endovascular Therapy, Yale School of Medicine, New Haven, CT.",
+                "Beth Israel Deaconess Medical Center, Boston, MA.",
+                "Department of Surgery, Tufts University School of Medicine, Boston, MA."
+              ],
+              "doi": "10.1016/j.jvs.2026.12.090",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240809/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Carotid Disease",
+                "Endovascular",
+                "Open Surgery"
+              ],
+              "studyTypeTags": [
+                "Clinical Trial",
+                "Cohort",
+                "Registry",
+                "Real-world Evidence"
+              ],
+              "relevance": "high",
+              "score": 9,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: vascular surgery",
+                "+2 clinical evidence design: trial",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: surgery"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗与血管疾病及其治疗。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "Registry（标题/方法线索）",
+              "digestRank": 36,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
             {
               "pmid": "43228154",
@@ -2254,6 +2739,97 @@
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
             },
             {
+              "pmid": "43240810",
+              "title": "Long Term Outcomes Following Open Juxtarenal Abdominal Aortic Aneurysm Repair-Degeneration of Remnant Aorta and Need for Reintervention.",
+              "abstract": "OBJECTIVES: Fate of remnant aneurysmal or ectatic aortic segments and need for reintervention following open juxtarenal aortic aneurysm (JRAAA) repair remains ill-defined. The aim of this study was to assess long-term outcomes of open JRAAA repair, specifically morphological changes of remnant proximal aortic tissue and need for reintervention at this site.\n\nMETHODS: Data from consecutive patients who underwent elective open JRAAA repair from January 2001 to December 2020 were retrospectively analyzed. Outer aortic diameter measurements were performed at 4 levels: renal(RA), suprarenal(SRA), supramesenteric(SMA) and supraceliac(CA).\n\nRESULTS: There were 268 patients (M/F;211/57) with a median age of 72.5years. Median SVS / AAVS risk score was 7(0-22). Proximal anastomosis was sewn to normal aorta(<30mm) in 166 and to ectatic aorta(≥30mm) in 82 patients. Thirty-day mortality was 1.5%, temporary and permanent hemodialysis were 2.6% and 1%, respectively. Median clinical and imaging follow-up were 7.2 years(4 days-18.8 years) and 58 months(0 to 225) respectively. On 209 CT scans available, median aortic growth(range) was 0mm(0 to 21) at RA, 1mm(0 to 42) at SRA, 1mm(0 to 20) at SMA, and 1mm(0 to 30) at CA. Pararenal aorta degenerated to > 5mm in 18% and > 10 mm in 5.7% of patients; four patients met criteria for repair. FEVAR was performed in two patients at 10 and 15 years, for ruptured anastomotic pseudoaneurysm and saccular degeneration respectively; other two patients were unfit because of medical comorbidities. A total of 15 patients underwent reinterventions including two proximal aortic as described above, six remote aortoiliac, one renal artery related, four incisional hernia repairs and two groin explorations. reinterventionDuring follow-up, 148 patients died. Aortic-related death occurred in three (1=pararenal aortic degeneration, 2=isolated descending thoracic aortic rupture). On Kaplan Meier analysis overall and reintervention-free survival at 3,5 and 10years were 90.3%, 81.2% and 49.7%, and 88.4%, 80.1%, and 48.1%, respectively.\n\nCONCLUSION: Growth of the remnant pararenal and visceral aortic segment following open repair for JRAAA is minimal in the long term and only a minority of patients merit reintervention during their lifetime. Open repair remains a safe and durable treatment option for medically appropriate risk patients with long life expectancy.",
+              "englishSummary": "OBJECTIVES: Fate of remnant aneurysmal or ectatic aortic segments and need for reintervention following open juxtarenal aortic aneurysm (JRAAA) repair remains ill-defined. The aim of this study was to assess long-term outcomes of open JRAAA repair, specifically morphological changes of remnant proximal aortic tissue and need for reintervention at this site. METHODS: Data from consecutive patients who underwent elective open JRAAA repair from January 2001 to December 2020 were retrospectively analyzed.",
+              "journal": "Journal of vascular surgery",
+              "journalIssns": [
+                "1097-6809",
+                "0741-5214"
+              ],
+              "publicationDate": "2026-12-24",
+              "publicationDatePrecision": "day",
+              "authors": [
+                "Vaddavalli VV",
+                "Qumsiyeh Y",
+                "Hanif H",
+                "Duncan A",
+                "DeMartino RR",
+                "Colglazier JJ",
+                "Shuja F",
+                "Bower TC",
+                "Kalra M"
+              ],
+              "affiliations": [
+                "Division of Vascular and Endovascular Surgery, Mayo Clinic, Rochester, Minnesota, USA; Department of Cardiothoracic and Vascular Surgery, University of Texas Health Sciences Center at Houston, Texas, USA.",
+                "Division of Vascular and Endovascular Surgery, Mayo Clinic, Rochester, Minnesota, USA.",
+                "Division of Vascular Surgery, London Health Sciences Center Victoria Hospital, Western University, London, Ontario, Canada.",
+                "Department of Cardiothoracic and Vascular Surgery, University of Texas Health Sciences Center at Houston, Texas, USA.",
+                "Department of Cardiothoracic and Vascular Surgery, University of Texas Health Sciences Center at Houston, Texas, USA. Electronic address: kalra.manju@mayo.edu."
+              ],
+              "doi": "10.1016/j.jvs.2026.12.094",
+              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240810/",
+              "publicationTypes": [
+                "Journal Article"
+              ],
+              "topicTags": [
+                "Aortic Disease",
+                "Endovascular",
+                "Imaging / Diagnosis"
+              ],
+              "studyTypeTags": [],
+              "relevance": "high",
+              "score": 7,
+              "scoreReasons": [
+                "+3 title vascular surgery topic: aortic aneurysm",
+                "+2 human study: patients",
+                "+2 treatment or prognosis relevance: treatment"
+              ],
+              "isChinaResearch": false,
+              "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及再次干预需求。",
+              "source": "PubMed",
+              "summaryBasis": "title-and-objective-rules",
+              "journalMetrics": {
+                "journalId": "jvs",
+                "impactFactor": {
+                  "value": 3.9,
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "jcr": {
+                  "quartile": "Q1",
+                  "year": 2025,
+                  "releaseYear": 2026,
+                  "sourceId": "jcr-release-2026",
+                  "page": 129,
+                  "verified": true,
+                  "scope": "source-listed",
+                  "categories": [],
+                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+                },
+                "cas": {
+                  "zone": 2,
+                  "year": 2025,
+                  "scope": "major",
+                  "verified": true,
+                  "sourceId": "pvd-2025",
+                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+                }
+              },
+              "digestGroup": "vascular",
+              "digestKind": "研究论文",
+              "digestRank": 30,
+              "digestIsReview": false,
+              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
+            },
+            {
               "pmid": "43166840",
               "title": "Long-term Outcomes of Aneurysm Sac Enlargement ≥10 mm After Endovascular Aneurysm Repair and the Role of Open Conversion.",
               "abstract": "OBJECTIVE: The clinical course of patients with aneurysm sac enlargement after endovascular aneurysm repair (EVAR) remains incompletely characterized. This study aimed to describe the clinical course of patients with sac enlargement ≥10 mm after EVAR and examine the role of open conversion.\n\nMETHODS: This retrospective single-center study included 86 patients who developed aneurysm sac enlargement ≥10 mm among 599 eligible patients who underwent EVAR between 2007 and 2024. Clinical characteristics, endoleak types, additional endovascular interventions, reasons for treatment selection, and outcomes of open conversion were evaluated.\n\nRESULTS: Of 86 patients, 36 underwent open conversion and 50 were managed without open conversion. Patients who underwent open conversion were younger than those managed without open conversion (median age, 76 vs 86 years; P < .001). The median interval from initial EVAR to the first documented ≥10 mm sac enlargement was 4.9 years. Additional endovascular reintervention was performed in 47 patients. Among 44 Type II endoleak embolization procedures, 34 (77%) were technically successful, but Type II endoleak was subsequently detected after 19 of these successful procedures (56%). Among 10 patients with a preoperative diagnosis of suspected Type V endoleak who underwent open conversion, previously undetected endoleaks were identified intraoperatively in seven, including Type IIIb in five. No in-hospital deaths or major postoperative complications (Clavien-Dindo grades III-V) occurred after open conversion, although nine patients (25%) developed KDIGO Stage 1 acute kidney injury. Eight deaths from confirmed aneurysm rupture and four unexplained sudden deaths occurred among patients managed without open conversion.\n\nCONCLUSIONS: Patients who developed ≥10 mm aneurysm sac enlargement after EVAR typically showed progressive sac growth over several years, often with Type II endoleak, recurrent endoleak after embolization, or occult Type IIIb endoleak identified only at open conversion. Clinical courses ranged from persistent enlargement to rupture, particularly among older patients managed without surgery. Open conversion remains an important diagnostic and therapeutic option when anatomical limitations or recurrent endoleaks prevent durable endovascular control.",
@@ -2338,265 +2914,6 @@
               "digestGroup": "vascular",
               "digestKind": "研究论文",
               "digestRank": 30,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43160595",
-              "title": "Ascending Aortic Endovascular Versus Surgical Repair: Assessment of Aortic Stiffness in an Ex Vivo Porcine Study.",
-              "abstract": "OBJECTIVE: Open surgical interposition grafting is the standard treatment for disease of the ascending aorta and proximal aortic arch. Nevertheless, endovascular stent grafting is increasingly applied off label in selected patients. The immediate effects of these repair strategies on ascending aortic stiffness and haemodynamics are currently unknown and can be evaluated under controlled experimental conditions.\n\nMETHODS: A controlled ex vivo porcine model was used to compare ascending aortic repair strategies. Reconstructed porcine thoracic aortae (from pigs aged 10 - 12 months, 160 - 180 kg; mean reconstructed ascending aortic diameter 28.2 ± 3.0 mm) underwent sequential testing under baseline conditions, after deployment of a 10 cm thoracic stent graft, and after replacement with a 10 cm polyethylene terephthalate surgical interposition graft. The primary outcome was pulse wave velocity (PWV). Secondary outcomes included blood pressure components, centreline length at 80, 100, and 120 mmHg, and diameter derived radial distensibility at predefined aortic sites. Haemodynamic conditions were matched across experimental stages. Paired statistical analyses were performed.\n\nRESULTS: Surgical grafting resulted in significantly higher PWV than stent grafting (+8.9%, p = .044). PWV increased from 2.62 ± 0.24 m/s at baseline to 2.91 ± 0.45 m/s after stent grafting (+11%, p = .007) and to 3.17 ± 0.51 m/s after surgical grafting (+21%, p = .001). Systolic pressure increased progressively across conditions, diastolic pressure decreased after surgical grafting, and pulse pressure widened significantly across all comparisons (all p < .001), while mean arterial pressure remained unchanged. Centreline length increased with pressure and repair modality, with the greatest elongation after surgical grafting. Diameter derived radial distensibility at the mid-ascending aorta was progressively reduced with each repair modality, becoming near zero after surgical grafting, whereas distal distensibility was preserved.\n\nCONCLUSION: In this ex vivo porcine model, both endovascular and surgical repair increased aortic stiffening. Surgical interposition grafting of the ascending aorta resulted in greater aortic stiffening and haemodynamic changes than deployment of the endovascular stent graft evaluated in this study.",
-              "englishSummary": "OBJECTIVE: Open surgical interposition grafting is the standard treatment for disease of the ascending aorta and proximal aortic arch. Nevertheless, endovascular stent grafting is increasingly applied off label in selected patients. The immediate effects of these repair strategies on ascending aortic stiffness and haemodynamics are currently unknown and can be evaluated under controlled experimental conditions.",
-              "journal": "European journal of vascular and endovascular surgery : the official journal of the European Society for Vascular Surgery",
-              "journalIssns": [
-                "1532-2165",
-                "1078-5884"
-              ],
-              "publicationDate": "2026-12-09",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "de Kort JF",
-                "Hasami NA",
-                "Been MG",
-                "Schembri M",
-                "Foresti L",
-                "Caimi A",
-                "Hazenberg CEVB",
-                "Conti M",
-                "Auricchio F",
-                "van Herwaarden JA",
-                "Trimarchi S"
-              ],
-              "affiliations": [
-                "Section of Vascular Surgery, Cardio Thoracic Vascular Department, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Milan, Italy. Electronic address: jasperdkort@gmail.com.",
-                "Section of Vascular Surgery, Cardio Thoracic Vascular Department, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Milan, Italy.",
-                "Department of Vascular Surgery, University Medical Centre Utrecht, Utrecht, The Netherlands.",
-                "Civil Engineering and Architecture Department, Universit&#xe0; degli Studi di Pavia, Pavia, Italy.",
-                "Section of Vascular Surgery, Cardio Thoracic Vascular Department, Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico, Milan, Italy; Dipartimento di Scienze Cliniche e di Comunit&#xe0;, Dipartimento di Eccellenza 2023-2027, Universit&#xe0; degli Studi di Milano, Milan, Italy."
-              ],
-              "doi": "10.1016/j.ejvs.2026.12.007",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43160595/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Endovascular",
-                "Open Surgery",
-                "Vascular Graft / Stent / Device"
-              ],
-              "studyTypeTags": [],
-              "relevance": "high",
-              "score": 7,
-              "scoreReasons": [
-                "+3 title vascular surgery topic: endovascular",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: treatment"
-              ],
-              "isChinaResearch": false,
-              "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复与血管支架。主要内容涉及体外实验或血流模型。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "ejves",
-                "impactFactor": {
-                  "value": 8.5,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 31,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 31,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=31",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": {
-                  "zone": 1,
-                  "year": 2025,
-                  "scope": "major",
-                  "verified": true,
-                  "sourceId": "pvd-2025",
-                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-                }
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 30,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43178203",
-              "title": "Low aortic dissection detection risk scores and pretest probability-dependent diagnostic value of D-dimer in acute aortic dissection.",
-              "abstract": "BACKGROUND: Acute aortic dissection (AAD) may present without classical high-risk features, complicating early recognition. We assessed the distribution of the Aortic Dissection Detection Risk Score (ADD-RS) among confirmed AAD cases and the diagnostic performance of D-dimer in a computed tomography angiography (CTA)-referred case-control sample. Because ADD-RS was unavailable in comparison patients, the combined ADD-RS/D-dimer rule-out strategy was not directly validated.\n\nMETHODS: This single-center retrospective nested case-control study reviewed 12,036 thoracoabdominal CTA examinations performed between 1 October 2014 and 1 July 2026. We identified 178 CTA-confirmed AAD cases and 356 randomly selected comparison patients. ADD-RS was reconstructed retrospectively for confirmed cases, and D-dimer was classified according to the contemporaneous institutional reference range.\n\nRESULTS: ADD-RS 0 or 1 was present in 79/178 confirmed cases (44.4%). D-dimer sensitivity was 90.45%, specificity 64.89%, LR + 2.58, and LR- 0.15. After a negative D-dimer, estimated post-test probability was 0.77%, 1.61%, and 3.55% for assumed pretest probabilities of 5%, 10%, and 20%, respectively. Among 17 D-dimer-negative confirmed cases, none had ADD-RS 0 and seven had ADD-RS 1; these seven represented 3.9% of all confirmed cases.\n\nCONCLUSION: In this retrospective CTA-referred cohort, which lacked standardized symptom-to-D-dimer sampling windows, D-dimer alone did not provide sufficiently safe standalone rule-out performance for AAD. This observation should not be interpreted as evidence against D-dimer testing when obtained within appropriate early diagnostic timeframes and used within a validated clinical algorithm. Low ADD-RS values were common among confirmed cases, but the combined ADD-RS/D-dimer strategy remains unvalidated in this dataset and requires prospective multicenter assessment.",
-              "englishSummary": "BACKGROUND: Acute aortic dissection (AAD) may present without classical high-risk features, complicating early recognition. We assessed the distribution of the Aortic Dissection Detection Risk Score (ADD-RS) among confirmed AAD cases and the diagnostic performance of D-dimer in a computed tomography angiography (CTA)-referred case-control sample. Because ADD-RS was unavailable in comparison patients, the combined ADD-RS/D-dimer rule-out strategy was not directly validated.",
-              "journal": "Frontiers in medicine",
-              "journalIssns": [
-                "2296-858X"
-              ],
-              "publicationDate": "2026-11-27",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Durmaz D",
-                "Beyo&#x11f;lu R"
-              ],
-              "affiliations": [
-                "Department of Cardiovascular Surgery, Band&#x131;rma Training and Research Hospital, Affiliated with Band&#x131;rma Onyedi Eyl&#xfc;l University Faculty of Medicine, Band&#x131;rma, T&#xfc;rkiye.",
-                "Department of Emergency Medicine, Band&#x131;rma Training and Research Hospital, Affiliated with Band&#x131;rma Onyedi Eyl&#xfc;l University Faculty of Medicine, Band&#x131;rma, T&#xfc;rkiye."
-              ],
-              "doi": "10.3389/fmed.2026.2001560",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43178203/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Aortic Disease",
-                "Imaging / Diagnosis"
-              ],
-              "studyTypeTags": [
-                "Cohort"
-              ],
-              "relevance": "high",
-              "score": 7,
-              "scoreReasons": [
-                "+3 title vascular surgery topic: aortic dissection",
-                "+2 clinical evidence design: cohort",
-                "+2 human study: patients"
-              ],
-              "isChinaResearch": false,
-              "summaryZh": "这篇文献聚焦主动脉夹层。主要内容涉及风险预测模型或评分。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jcr-2296-858x",
-                "impactFactor": {
-                  "value": 3.6,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 148,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=148",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 148,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=148",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": null
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 30,
-              "digestIsReview": false,
-              "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
-            },
-            {
-              "pmid": "43085635",
-              "title": "Efficacy and safety of variable perioperative antiplatelet regimens in patients undergoing carotid endarterectomy.",
-              "abstract": "BACKGROUND: The current Society for Vascular Surgery recommendations for perioperative antithrombotic therapy in patients undergoing carotid endarterectomy (CEA) are limited. In acutely symptomatic patients, dual antiplatelet therapy (DAPT) is recommended for secondary stroke prevention. In asymptomatic patients, no clear recommendations are available, although single antiplatelet therapy with aspirin (ASA) is commonly used. We examined the efficacy and safety of various perioperative antiplatelet regimens in patients who underwent CEA from the Vascular Quality Initiative.\n\nMETHODS: We identified and retrospectively reviewed all patients who underwent CEA from the Vascular Quality Initiative from January 2003 to September 2024. We stratified patients according to their preoperative antiplatelet regimen: no-antiplatelet, ASA-only, clopidogrel-only, DAPT (ASA/clopidogrel), and alternative-DAPT (ASA/alternative P2Y12 inhibitors). We calculated propensity scores for each treatment regimen and assessed the rates of in-hospital stroke/death and bleeding complications using inverse probability of treatment-weighted log binomial regression, with ASA-only as the reference group and adjustment for intraoperative protamine use and drain placement. We also assessed the outcomes stratified by preoperative symptom status.\n\nRESULTS: Of 195,619 patients who underwent CEA, 53% received ASA-only, 6% clopidogrel-only, 30% DAPT, and 1% alternative-DAPT and 11% did not receive any antiplatelet. The corresponding unadjusted rates of in-hospital stroke/death were 1.3%, 1.7%, 1.2%, 1.2%, and 1.6%, respectively. After adjustment, the analysis revealed that compared with ASA-only, the rates of in-hospital stroke/death were lower with clopidogrel-only (relative risk [RR], 0.81; 95% confidence interval [CI], 0.67-0.97) and DAPT (RR, 0.79; 95% CI, 0.72-0.87). In symptomatic patients (26% of the cohort), the rates of in-hospital stroke/death tended to be lower with DAPT (RR, 0.88; 95% CI, 0.76-1.00). In asymptomatic patients, the rates of in-hospital stroke/death were lower with clopidogrel-only (RR, 0.69; 95% CI, 0.52-0.90) and DAPT (RR, 0.73; 95% CI, 0.64-0.83). The rates of bleeding complications were higher with DAPT (RR, 1.49; 95% CI, 1.35-1.66) and tended to be higher with clopidogrel-only (RR, 1.22; 95% CI, 1.00-1.48), but the rates were similar across the other regimens.\n\nCONCLUSIONS: Compared with ASA monotherapy, clopidogrel monotherapy and DAPT were associated with lower rates of in-hospital stroke/death after CEA, which was driven by the lower rates of stroke, although with higher rates of bleeding complications, particularly with DAPT. These findings highlight clopidogrel monotherapy as a potential alternative to DAPT for patients undergoing CEA, with similar efficacy and more acceptable bleeding risk. Analyses in patients on alternative P2Y12 inhibitors were limited by the sample size. However, analyses in a larger cohort will be valuable in the future. Overall, our findings emphasize the potential role of clopidogrel monotherapy in stroke prevention among patients undergoing CEA and highlight the importance of individualized risk assessment.",
-              "englishSummary": "BACKGROUND: The current Society for Vascular Surgery recommendations for perioperative antithrombotic therapy in patients undergoing carotid endarterectomy (CEA) are limited. In acutely symptomatic patients, dual antiplatelet therapy (DAPT) is recommended for secondary stroke prevention. In asymptomatic patients, no clear recommendations are available, although single antiplatelet therapy with aspirin (ASA) is commonly used.",
-              "journal": "Journal of vascular surgery",
-              "journalIssns": [
-                "1097-6809",
-                "0741-5214"
-              ],
-              "publicationDate": "2026-12-18",
-              "publicationDatePrecision": "day",
-              "authors": [
-                "Park J",
-                "Guetter CR",
-                "Darling JD",
-                "van Galen IF",
-                "Ciaramella MA",
-                "Li C",
-                "Jim J",
-                "Schermerhorn ML",
-                "Marcaccio CL"
-              ],
-              "affiliations": [
-                "Division of Vascular and Endovascular Surgery, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA.",
-                "Division of Vascular Surgery, Medical University of South Carolina, Charleston, SC.",
-                "Division of Vascular and Endovascular Surgery, Allina Health Minneapolis Heart Institute, Minneapolis, MN.",
-                "Division of Vascular and Endovascular Surgery, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA. Electronic address: cmarcacc@bidmc.harvard.edu."
-              ],
-              "doi": "10.1016/j.jvs.2026.10.068",
-              "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43085635/",
-              "publicationTypes": [
-                "Journal Article"
-              ],
-              "topicTags": [
-                "Carotid Disease",
-                "Endovascular",
-                "Open Surgery",
-                "Antithrombotic Therapy"
-              ],
-              "studyTypeTags": [
-                "Cohort"
-              ],
-              "relevance": "high",
-              "score": 6,
-              "scoreReasons": [
-                "+2 clinical evidence design: cohort",
-                "+2 human study: patients",
-                "+2 treatment or prognosis relevance: treatment"
-              ],
-              "isChinaResearch": false,
-              "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗。",
-              "source": "PubMed",
-              "summaryBasis": "title-and-objective-rules",
-              "journalMetrics": {
-                "journalId": "jvs",
-                "impactFactor": {
-                  "value": 3.9,
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 129,
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "jcr": {
-                  "quartile": "Q1",
-                  "year": 2025,
-                  "releaseYear": 2026,
-                  "sourceId": "jcr-release-2026",
-                  "page": 129,
-                  "verified": true,
-                  "scope": "source-listed",
-                  "categories": [],
-                  "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
-                  "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-                },
-                "cas": {
-                  "zone": 2,
-                  "year": 2025,
-                  "scope": "major",
-                  "verified": true,
-                  "sourceId": "pvd-2025",
-                  "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
-                  "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
-                }
-              },
-              "digestGroup": "vascular",
-              "digestKind": "研究论文",
-              "digestRank": 29,
               "digestIsReview": false,
               "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
             }
@@ -2843,16 +3160,16 @@
       "id": "hydrogen-brain-iri",
       "title": "氢气治疗与脑缺血再灌注",
       "fileName": "topic-hydrogen-brain-iri.json",
-      "libraryCount": 450,
+      "libraryCount": 440,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-25T00:15:11.190Z",
+      "lastSuccessfulUpdate": "2026-12-25T23:59:24.819Z",
       "periods": {
         "7": {
           "days": 7,
           "stats": {
-            "recentPublications": 18,
-            "directHighRelevance": 6,
-            "metricsPending": 3,
+            "recentPublications": 22,
+            "directHighRelevance": 8,
+            "metricsPending": 5,
             "eligible": 1
           },
           "articles": [
@@ -2958,9 +3275,9 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 132,
-            "directHighRelevance": 71,
-            "metricsPending": 36,
+            "recentPublications": 134,
+            "directHighRelevance": 72,
+            "metricsPending": 37,
             "eligible": 13
           },
           "articles": [
@@ -5132,9 +5449,9 @@
       "id": "vascular-flow-vibration",
       "title": "血流震颤与血管功能检测",
       "fileName": "topic-vascular-flow-vibration.json",
-      "libraryCount": 42,
+      "libraryCount": 41,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-25T00:15:11.190Z",
+      "lastSuccessfulUpdate": "2026-12-25T23:59:24.819Z",
       "periods": {
         "7": {
           "days": 7,
@@ -5166,7 +5483,7 @@
       "fileName": "topic-biodegradable-stents.json",
       "libraryCount": 52,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-25T00:15:11.190Z",
+      "lastSuccessfulUpdate": "2026-12-25T23:59:24.819Z",
       "periods": {
         "7": {
           "days": 7,
@@ -5906,9 +6223,9 @@
       "id": "neurovascular-bioelectric",
       "title": "神经与血管电信号互调",
       "fileName": "topic-neurovascular-bioelectric.json",
-      "libraryCount": 35,
+      "libraryCount": 34,
       "sourceStatus": "success",
-      "lastSuccessfulUpdate": "2026-12-25T00:15:11.190Z",
+      "lastSuccessfulUpdate": "2026-12-25T23:59:24.819Z",
       "periods": {
         "7": {
           "days": 7,
@@ -5924,7 +6241,7 @@
         "30": {
           "days": 30,
           "stats": {
-            "recentPublications": 6,
+            "recentPublications": 5,
             "directHighRelevance": 0,
             "metricsPending": 0,
             "eligible": 0
@@ -6047,6 +6364,203 @@
           "digestRank": 37,
           "digestIsReview": false,
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Guideline；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
+          "pmid": "43240808",
+          "title": "Automated Preoperative Imaging Assessment for Long-Term Risk Stratification After Endovascular Aortic Repair.",
+          "abstract": "OBJECTIVE: Although high-risk anatomic features have traditionally guided patient selection for EVAR, their assessment is often based on manual image interpretation, and their prognostic significance remains uncertain. We used automated image analysis to examine the association between preoperative aortic anatomy and long-term reintervention following primary EVAR.\n\nMETHODS: Demographic, procedural, and outcome-related data from adult patients undergoing primary infrarenal EVAR from 2011 to 2020 was queried from a large multicenter health system's Endovascular Stent Graft Registry. Patients were excluded if they did not have follow up computed tomographic imaging within 1 year of their index procedure, or if they had a maximal preoperative aortic diameter less than 3 cm. The PRAEVAorta®2 computer-vision software was utilized to extract anatomic features from pre-operative scans. Cause-specific Cox proportional hazards models were used to evaluate factors associated with reintervention with death as a competing event.\n\nRESULTS: In a cohort of 1,575 EVAR patients, the 10-year cumulative incidence of reintervention was 13.7% for non-type II endoleak-related reintervention and 22.2% overall. On univariable analyses, anatomic burden demonstrated a dose-response association with reintervention risk, with ≥3 high-risk features associated with a more than twofold higher hazard of major reintervention (HR 2.35, 95% CI 1.56-3.55) compared with no high-risk features. In a multivariable cause-specific Cox proportional hazards model adjusted for patient and procedural factors, preoperative aneurysm diameter ≥70 mm was associated with a higher risk of both major reintervention (HR 1.70, 95% CI 1.29-2.22) and non-type II endoleak reintervention (HR 1.58, 95% CI 1.11-2.26).\n\nCONCLUSION: Automated imaging-derived anatomic features identified large aneurysm size-but not traditional high-risk features such as iliac tortuosity and thrombus burden-as the primary anatomic risk factor for long-term reintervention after EVAR. Current definitions of \"hostile anatomy\" may have limited prognostic value, highlighting the need for more quantitative imaging phenotypes to improve longitudinal risk stratification.",
+          "englishSummary": "OBJECTIVE: Although high-risk anatomic features have traditionally guided patient selection for EVAR, their assessment is often based on manual image interpretation, and their prognostic significance remains uncertain. We used automated image analysis to examine the association between preoperative aortic anatomy and long-term reintervention following primary EVAR. METHODS: Demographic, procedural, and outcome-related data from adult patients undergoing primary infrarenal EVAR from 2011 to 2020 was queried from a large multicenter health system's Endovascular Stent Graft Registry.",
+          "journal": "Journal of vascular surgery",
+          "journalIssns": [
+            "1097-6809",
+            "0741-5214"
+          ],
+          "publicationDate": "2026-12-24",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Ho VT",
+            "Flanagan CP",
+            "Prentice HA",
+            "Harris JE",
+            "Lancaster EM",
+            "Chang RW"
+          ],
+          "affiliations": [
+            "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA. Electronic address: Vy.T.Ho@kp.org.",
+            "Department of Vascular Surgery, The Permanente Medical Group, San Leandro, CA.",
+            "Medical Device Surveillance and Assessment, Southern California Permanente Medical Group, San Diego, CA.",
+            "Department of Vascular Surgery, The Permanente Medical Group, San Francisco, CA.",
+            "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA; Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, CA."
+          ],
+          "doi": "10.1016/j.jvs.2026.12.088",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240808/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Aortic Disease",
+            "Endovascular",
+            "Vascular Graft / Stent / Device",
+            "Imaging / Diagnosis"
+          ],
+          "studyTypeTags": [
+            "Cohort",
+            "Registry"
+          ],
+          "relevance": "high",
+          "score": 9,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: endovascular",
+            "+2 clinical evidence design: cohort",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: stent"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复。主要内容涉及血管腔内修复、再次干预需求。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jvs",
+            "impactFactor": {
+              "value": 3.9,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 2,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "Registry（标题/方法线索）",
+          "digestRank": 36,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
+          "pmid": "43240809",
+          "title": "Society for Vascular Surgery Vascular Quality Initiative Contemporary Benchmarks: Carotid Endarterectomy.",
+          "abstract": "OBJECTIVE: Although historical trial-era benchmarks continue to guide patient selection and procedural appropriateness, contemporary real-world data have begun to revisit these standards for carotid endarterectomy (CEA). This study aims to provide updated national benchmarks for in-hospital and one-year outcomes after CEA.\n\nMETHODS: This retrospective cohort study included all CEA procedures in the Vascular Quality Initiative (VQI) registry from 2013 to 2024. Patients were stratified by symptom status and operative technique: primary closure, patch angioplasty, or eversion endarterectomy. Descriptive analyses assessed trends in patient characteristics, surgical practice, and in-hospital outcomes. Logistic regression with center-clustered robust standard errors evaluated changes in postoperative in-hospital stroke, myocardial infarction (MI), major adverse cardiovascular events (MACE), mortality, composite adverse events, and complications. One-year cumulative incidence of outcomes was estimated using Kaplan-Meier methods in a contemporary cohort (2021 to 2024).\n\nRESULTS: A total of 204,743 CEAs were included: 58,988 (28.8%) for symptomatic and 145,755 (71.2%) for asymptomatic disease. Patch angioplasty closure was the most commonly used technique (80.8%-86.6%). In asymptomatic patients, in-hospital stroke occurred in 1.3% after primary closure, 0.8% after patch angioplasty, and 0.8% after eversion endarterectomy (p<0.001). MACE occurred in 1.9%, 1.4%, and 1.3% (p=0.003), respectively. In symptomatic patients, in-hospital stroke rates were 2.8%, 1.7%, and 1.6%, respectively (p<0.001). Corresponding MACE rates were 3.5%, 2.3%, and 2.3% (p<0.001). Temporal trend analyses demonstrated minimal to no change in stroke or death but statistically significant decrease in MI and morbidity rates over time. In the contemporary cohort (2021-2024), one-year stroke rates differed by technique in symptomatic patients (2.9% to 5.0%; p=0.002) but not in asymptomatic patients (1.6% to 1.9%; p=0.304). One-year mortality was higher in symptomatic patients (5.6%-6.9%) than asymptomatic patients (3.6%-3.9%).\n\nCONCLUSIONS: CEA demonstrates low in-hospital and one-year stroke rates in a contemporary report of real-world data. Changes in rates of inpatient stroke, death and MI were clinically modest during the study period. Primary closure was associated with higher in-hospital stroke and MACE rates compared with patch angioplasty and eversion endarterectomy.",
+          "englishSummary": "OBJECTIVE: Although historical trial-era benchmarks continue to guide patient selection and procedural appropriateness, contemporary real-world data have begun to revisit these standards for carotid endarterectomy (CEA). This study aims to provide updated national benchmarks for in-hospital and one-year outcomes after CEA. METHODS: This retrospective cohort study included all CEA procedures in the Vascular Quality Initiative (VQI) registry from 2013 to 2024.",
+          "journal": "Journal of vascular surgery",
+          "journalIssns": [
+            "1097-6809",
+            "0741-5214"
+          ],
+          "publicationDate": "2026-12-24",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Aziz F",
+            "Samaan F",
+            "Zil-E-Ali A",
+            "Soucy JW",
+            "Bellomo TR",
+            "Smeds MR",
+            "Zhou W",
+            "Mena-Hurtado C",
+            "Laham RJ",
+            "Ochoa Chaar CI",
+            "Eldrup-Jorgensen J"
+          ],
+          "affiliations": [
+            "Division of Vascular Surgery, Pennsylvania State University College of Medicine, Hershey, PA.",
+            "Department of Internal Medicine, Mayo Clinic Florida, Jacksonville, FL.",
+            "Division of Vascular Surgery, Pennsylvania State University College of Medicine, Hershey, PA. Electronic address: azileali@pennstatehealth.psu.edu.",
+            "Office of Medical Education, Pennsylvania State University College of Medicine, Hershey, PA.",
+            "Division of Vascular and Endovascular Surgery, Massachusetts General Hospital, Boston, MA.",
+            "Division of Vascular Surgery, Department of Surgery, St. Louis University School of Medicine, St. Louis, MO.",
+            "Department of Surgery, Division of Vascular Surgery and Endovascular Therapy, University of Arizona, Tucson, AZ.",
+            "Division of Vascular Surgery and Endovascular Therapy, Yale School of Medicine, New Haven, CT.",
+            "Beth Israel Deaconess Medical Center, Boston, MA.",
+            "Department of Surgery, Tufts University School of Medicine, Boston, MA."
+          ],
+          "doi": "10.1016/j.jvs.2026.12.090",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240809/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Carotid Disease",
+            "Endovascular",
+            "Open Surgery"
+          ],
+          "studyTypeTags": [
+            "Clinical Trial",
+            "Cohort",
+            "Registry",
+            "Real-world Evidence"
+          ],
+          "relevance": "high",
+          "score": 9,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: vascular surgery",
+            "+2 clinical evidence design: trial",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: surgery"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗与血管疾病及其治疗。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jvs",
+            "impactFactor": {
+              "value": 3.9,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 2,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "Registry（标题/方法线索）",
+          "digestRank": 36,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
           "pmid": "43228154",
@@ -6358,6 +6872,97 @@
           "digestRank": 34,
           "digestIsReview": false,
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
+          "pmid": "43240810",
+          "title": "Long Term Outcomes Following Open Juxtarenal Abdominal Aortic Aneurysm Repair-Degeneration of Remnant Aorta and Need for Reintervention.",
+          "abstract": "OBJECTIVES: Fate of remnant aneurysmal or ectatic aortic segments and need for reintervention following open juxtarenal aortic aneurysm (JRAAA) repair remains ill-defined. The aim of this study was to assess long-term outcomes of open JRAAA repair, specifically morphological changes of remnant proximal aortic tissue and need for reintervention at this site.\n\nMETHODS: Data from consecutive patients who underwent elective open JRAAA repair from January 2001 to December 2020 were retrospectively analyzed. Outer aortic diameter measurements were performed at 4 levels: renal(RA), suprarenal(SRA), supramesenteric(SMA) and supraceliac(CA).\n\nRESULTS: There were 268 patients (M/F;211/57) with a median age of 72.5years. Median SVS / AAVS risk score was 7(0-22). Proximal anastomosis was sewn to normal aorta(<30mm) in 166 and to ectatic aorta(≥30mm) in 82 patients. Thirty-day mortality was 1.5%, temporary and permanent hemodialysis were 2.6% and 1%, respectively. Median clinical and imaging follow-up were 7.2 years(4 days-18.8 years) and 58 months(0 to 225) respectively. On 209 CT scans available, median aortic growth(range) was 0mm(0 to 21) at RA, 1mm(0 to 42) at SRA, 1mm(0 to 20) at SMA, and 1mm(0 to 30) at CA. Pararenal aorta degenerated to > 5mm in 18% and > 10 mm in 5.7% of patients; four patients met criteria for repair. FEVAR was performed in two patients at 10 and 15 years, for ruptured anastomotic pseudoaneurysm and saccular degeneration respectively; other two patients were unfit because of medical comorbidities. A total of 15 patients underwent reinterventions including two proximal aortic as described above, six remote aortoiliac, one renal artery related, four incisional hernia repairs and two groin explorations. reinterventionDuring follow-up, 148 patients died. Aortic-related death occurred in three (1=pararenal aortic degeneration, 2=isolated descending thoracic aortic rupture). On Kaplan Meier analysis overall and reintervention-free survival at 3,5 and 10years were 90.3%, 81.2% and 49.7%, and 88.4%, 80.1%, and 48.1%, respectively.\n\nCONCLUSION: Growth of the remnant pararenal and visceral aortic segment following open repair for JRAAA is minimal in the long term and only a minority of patients merit reintervention during their lifetime. Open repair remains a safe and durable treatment option for medically appropriate risk patients with long life expectancy.",
+          "englishSummary": "OBJECTIVES: Fate of remnant aneurysmal or ectatic aortic segments and need for reintervention following open juxtarenal aortic aneurysm (JRAAA) repair remains ill-defined. The aim of this study was to assess long-term outcomes of open JRAAA repair, specifically morphological changes of remnant proximal aortic tissue and need for reintervention at this site. METHODS: Data from consecutive patients who underwent elective open JRAAA repair from January 2001 to December 2020 were retrospectively analyzed.",
+          "journal": "Journal of vascular surgery",
+          "journalIssns": [
+            "1097-6809",
+            "0741-5214"
+          ],
+          "publicationDate": "2026-12-24",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Vaddavalli VV",
+            "Qumsiyeh Y",
+            "Hanif H",
+            "Duncan A",
+            "DeMartino RR",
+            "Colglazier JJ",
+            "Shuja F",
+            "Bower TC",
+            "Kalra M"
+          ],
+          "affiliations": [
+            "Division of Vascular and Endovascular Surgery, Mayo Clinic, Rochester, Minnesota, USA; Department of Cardiothoracic and Vascular Surgery, University of Texas Health Sciences Center at Houston, Texas, USA.",
+            "Division of Vascular and Endovascular Surgery, Mayo Clinic, Rochester, Minnesota, USA.",
+            "Division of Vascular Surgery, London Health Sciences Center Victoria Hospital, Western University, London, Ontario, Canada.",
+            "Department of Cardiothoracic and Vascular Surgery, University of Texas Health Sciences Center at Houston, Texas, USA.",
+            "Department of Cardiothoracic and Vascular Surgery, University of Texas Health Sciences Center at Houston, Texas, USA. Electronic address: kalra.manju@mayo.edu."
+          ],
+          "doi": "10.1016/j.jvs.2026.12.094",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240810/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Aortic Disease",
+            "Endovascular",
+            "Imaging / Diagnosis"
+          ],
+          "studyTypeTags": [],
+          "relevance": "high",
+          "score": 7,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: aortic aneurysm",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: treatment"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "这篇文献聚焦腹主动脉瘤。主要内容涉及再次干预需求。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jvs",
+            "impactFactor": {
+              "value": 3.9,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 2,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "研究论文",
+          "digestRank": 30,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。"
         },
         {
           "pmid": "43222837",
@@ -6751,6 +7356,203 @@
           "digestRank": 37,
           "digestIsReview": false,
           "selectionReason": "脑缺血/再灌注研究，标题与摘要直接匹配。RCT；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
+          "pmid": "43240808",
+          "title": "Automated Preoperative Imaging Assessment for Long-Term Risk Stratification After Endovascular Aortic Repair.",
+          "abstract": "OBJECTIVE: Although high-risk anatomic features have traditionally guided patient selection for EVAR, their assessment is often based on manual image interpretation, and their prognostic significance remains uncertain. We used automated image analysis to examine the association between preoperative aortic anatomy and long-term reintervention following primary EVAR.\n\nMETHODS: Demographic, procedural, and outcome-related data from adult patients undergoing primary infrarenal EVAR from 2011 to 2020 was queried from a large multicenter health system's Endovascular Stent Graft Registry. Patients were excluded if they did not have follow up computed tomographic imaging within 1 year of their index procedure, or if they had a maximal preoperative aortic diameter less than 3 cm. The PRAEVAorta®2 computer-vision software was utilized to extract anatomic features from pre-operative scans. Cause-specific Cox proportional hazards models were used to evaluate factors associated with reintervention with death as a competing event.\n\nRESULTS: In a cohort of 1,575 EVAR patients, the 10-year cumulative incidence of reintervention was 13.7% for non-type II endoleak-related reintervention and 22.2% overall. On univariable analyses, anatomic burden demonstrated a dose-response association with reintervention risk, with ≥3 high-risk features associated with a more than twofold higher hazard of major reintervention (HR 2.35, 95% CI 1.56-3.55) compared with no high-risk features. In a multivariable cause-specific Cox proportional hazards model adjusted for patient and procedural factors, preoperative aneurysm diameter ≥70 mm was associated with a higher risk of both major reintervention (HR 1.70, 95% CI 1.29-2.22) and non-type II endoleak reintervention (HR 1.58, 95% CI 1.11-2.26).\n\nCONCLUSION: Automated imaging-derived anatomic features identified large aneurysm size-but not traditional high-risk features such as iliac tortuosity and thrombus burden-as the primary anatomic risk factor for long-term reintervention after EVAR. Current definitions of \"hostile anatomy\" may have limited prognostic value, highlighting the need for more quantitative imaging phenotypes to improve longitudinal risk stratification.",
+          "englishSummary": "OBJECTIVE: Although high-risk anatomic features have traditionally guided patient selection for EVAR, their assessment is often based on manual image interpretation, and their prognostic significance remains uncertain. We used automated image analysis to examine the association between preoperative aortic anatomy and long-term reintervention following primary EVAR. METHODS: Demographic, procedural, and outcome-related data from adult patients undergoing primary infrarenal EVAR from 2011 to 2020 was queried from a large multicenter health system's Endovascular Stent Graft Registry.",
+          "journal": "Journal of vascular surgery",
+          "journalIssns": [
+            "1097-6809",
+            "0741-5214"
+          ],
+          "publicationDate": "2026-12-24",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Ho VT",
+            "Flanagan CP",
+            "Prentice HA",
+            "Harris JE",
+            "Lancaster EM",
+            "Chang RW"
+          ],
+          "affiliations": [
+            "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA. Electronic address: Vy.T.Ho@kp.org.",
+            "Department of Vascular Surgery, The Permanente Medical Group, San Leandro, CA.",
+            "Medical Device Surveillance and Assessment, Southern California Permanente Medical Group, San Diego, CA.",
+            "Department of Vascular Surgery, The Permanente Medical Group, San Francisco, CA.",
+            "Division of Research, Kaiser Permanente Northern California, Pleasanton, CA; Department of Vascular Surgery, The Permanente Medical Group, South San Francisco, CA."
+          ],
+          "doi": "10.1016/j.jvs.2026.12.088",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240808/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Aortic Disease",
+            "Endovascular",
+            "Vascular Graft / Stent / Device",
+            "Imaging / Diagnosis"
+          ],
+          "studyTypeTags": [
+            "Cohort",
+            "Registry"
+          ],
+          "relevance": "high",
+          "score": 9,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: endovascular",
+            "+2 clinical evidence design: cohort",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: stent"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "这篇文献聚焦主动脉瘤及主动脉修复。主要内容涉及血管腔内修复、再次干预需求。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jvs",
+            "impactFactor": {
+              "value": 3.9,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 2,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "Registry（标题/方法线索）",
+          "digestRank": 36,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
+        },
+        {
+          "pmid": "43240809",
+          "title": "Society for Vascular Surgery Vascular Quality Initiative Contemporary Benchmarks: Carotid Endarterectomy.",
+          "abstract": "OBJECTIVE: Although historical trial-era benchmarks continue to guide patient selection and procedural appropriateness, contemporary real-world data have begun to revisit these standards for carotid endarterectomy (CEA). This study aims to provide updated national benchmarks for in-hospital and one-year outcomes after CEA.\n\nMETHODS: This retrospective cohort study included all CEA procedures in the Vascular Quality Initiative (VQI) registry from 2013 to 2024. Patients were stratified by symptom status and operative technique: primary closure, patch angioplasty, or eversion endarterectomy. Descriptive analyses assessed trends in patient characteristics, surgical practice, and in-hospital outcomes. Logistic regression with center-clustered robust standard errors evaluated changes in postoperative in-hospital stroke, myocardial infarction (MI), major adverse cardiovascular events (MACE), mortality, composite adverse events, and complications. One-year cumulative incidence of outcomes was estimated using Kaplan-Meier methods in a contemporary cohort (2021 to 2024).\n\nRESULTS: A total of 204,743 CEAs were included: 58,988 (28.8%) for symptomatic and 145,755 (71.2%) for asymptomatic disease. Patch angioplasty closure was the most commonly used technique (80.8%-86.6%). In asymptomatic patients, in-hospital stroke occurred in 1.3% after primary closure, 0.8% after patch angioplasty, and 0.8% after eversion endarterectomy (p<0.001). MACE occurred in 1.9%, 1.4%, and 1.3% (p=0.003), respectively. In symptomatic patients, in-hospital stroke rates were 2.8%, 1.7%, and 1.6%, respectively (p<0.001). Corresponding MACE rates were 3.5%, 2.3%, and 2.3% (p<0.001). Temporal trend analyses demonstrated minimal to no change in stroke or death but statistically significant decrease in MI and morbidity rates over time. In the contemporary cohort (2021-2024), one-year stroke rates differed by technique in symptomatic patients (2.9% to 5.0%; p=0.002) but not in asymptomatic patients (1.6% to 1.9%; p=0.304). One-year mortality was higher in symptomatic patients (5.6%-6.9%) than asymptomatic patients (3.6%-3.9%).\n\nCONCLUSIONS: CEA demonstrates low in-hospital and one-year stroke rates in a contemporary report of real-world data. Changes in rates of inpatient stroke, death and MI were clinically modest during the study period. Primary closure was associated with higher in-hospital stroke and MACE rates compared with patch angioplasty and eversion endarterectomy.",
+          "englishSummary": "OBJECTIVE: Although historical trial-era benchmarks continue to guide patient selection and procedural appropriateness, contemporary real-world data have begun to revisit these standards for carotid endarterectomy (CEA). This study aims to provide updated national benchmarks for in-hospital and one-year outcomes after CEA. METHODS: This retrospective cohort study included all CEA procedures in the Vascular Quality Initiative (VQI) registry from 2013 to 2024.",
+          "journal": "Journal of vascular surgery",
+          "journalIssns": [
+            "1097-6809",
+            "0741-5214"
+          ],
+          "publicationDate": "2026-12-24",
+          "publicationDatePrecision": "day",
+          "authors": [
+            "Aziz F",
+            "Samaan F",
+            "Zil-E-Ali A",
+            "Soucy JW",
+            "Bellomo TR",
+            "Smeds MR",
+            "Zhou W",
+            "Mena-Hurtado C",
+            "Laham RJ",
+            "Ochoa Chaar CI",
+            "Eldrup-Jorgensen J"
+          ],
+          "affiliations": [
+            "Division of Vascular Surgery, Pennsylvania State University College of Medicine, Hershey, PA.",
+            "Department of Internal Medicine, Mayo Clinic Florida, Jacksonville, FL.",
+            "Division of Vascular Surgery, Pennsylvania State University College of Medicine, Hershey, PA. Electronic address: azileali@pennstatehealth.psu.edu.",
+            "Office of Medical Education, Pennsylvania State University College of Medicine, Hershey, PA.",
+            "Division of Vascular and Endovascular Surgery, Massachusetts General Hospital, Boston, MA.",
+            "Division of Vascular Surgery, Department of Surgery, St. Louis University School of Medicine, St. Louis, MO.",
+            "Department of Surgery, Division of Vascular Surgery and Endovascular Therapy, University of Arizona, Tucson, AZ.",
+            "Division of Vascular Surgery and Endovascular Therapy, Yale School of Medicine, New Haven, CT.",
+            "Beth Israel Deaconess Medical Center, Boston, MA.",
+            "Department of Surgery, Tufts University School of Medicine, Boston, MA."
+          ],
+          "doi": "10.1016/j.jvs.2026.12.090",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43240809/",
+          "publicationTypes": [
+            "Journal Article"
+          ],
+          "topicTags": [
+            "Carotid Disease",
+            "Endovascular",
+            "Open Surgery"
+          ],
+          "studyTypeTags": [
+            "Clinical Trial",
+            "Cohort",
+            "Registry",
+            "Real-world Evidence"
+          ],
+          "relevance": "high",
+          "score": 9,
+          "scoreReasons": [
+            "+3 title vascular surgery topic: vascular surgery",
+            "+2 clinical evidence design: trial",
+            "+2 human study: patients",
+            "+2 treatment or prognosis relevance: surgery"
+          ],
+          "isChinaResearch": false,
+          "summaryZh": "这篇文献聚焦颈动脉狭窄及其治疗与血管疾病及其治疗。",
+          "source": "PubMed",
+          "summaryBasis": "title-and-objective-rules",
+          "journalMetrics": {
+            "journalId": "jvs",
+            "impactFactor": {
+              "value": 3.9,
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "jcr": {
+              "quartile": "Q1",
+              "year": 2025,
+              "releaseYear": 2026,
+              "sourceId": "jcr-release-2026",
+              "page": 129,
+              "verified": true,
+              "scope": "source-listed",
+              "categories": [],
+              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=129",
+              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+            },
+            "cas": {
+              "zone": 2,
+              "year": 2025,
+              "scope": "major",
+              "verified": true,
+              "sourceId": "pvd-2025",
+              "sourceUrl": "https://lib.sqmc.edu.cn/_upload/article/files/31/53/46814bd74a0695742b063007b41e/613dffa5-f97c-40cf-a0d5-a68536d29965.pdf",
+              "sourceLabel": "豫北医学院图书馆·2025投稿资讯·周围血管疾病（JIF 2024 / 中科院大类2025）"
+            }
+          },
+          "digestGroup": "vascular",
+          "digestKind": "Registry（标题/方法线索）",
+          "digestRank": 36,
+          "digestIsReview": false,
+          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
         {
           "pmid": "43228154",
@@ -7396,215 +8198,6 @@
           "digestGroup": "vascular",
           "digestKind": "Registry（标题/方法线索）",
           "digestRank": 36,
-          "digestIsReview": false,
-          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
-        },
-        {
-          "pmid": "43057903",
-          "title": "Variation in care in individuals hospitalised with abdominal aortic aneurysm in nine high-income countries: a cross-sectional cohort study.",
-          "abstract": "BACKGROUND: Abdominal aortic aneurysms (AAA), intact and ruptured, are addressed by open repair or endovascular aneurysm repair (EVAR). Despite similar evidence-based guidelines across countries, management and outcomes may vary due to health system factors.\n\nMETHODS: In nine countries (USA, Canada, England, Denmark, Netherlands, Switzerland, Taiwan, South Korea, Israel), we conducted a retrospective, serial, cross-sectional cohort study (2011-2019) for adults aged ≥66 years hospitalised with intact (annual) and ruptured (3-year bands) AAAs. We measured age-sex standardised repair rates overall and separately for open repair and EVAR. Outcomes included hospital length of stay (LOS), 30-day readmission and mortality (30-day and 1-year).\n\nRESULTS: Repair rates for intact AAA varied between countries: 10.6-68.8 per 100 000 in 2011 and 13.9-56.8 in 2019. Rates of ruptured AAA, including non-repaired, varied between countries from 3.5 to 19.6 in 2017-2019. Across countries, the percentage of AAA treated with open repair was highly variable: 5-55.2% for intact AAA and 6.2-51.3% for ruptured AAA.For intact AAA, EVAR had lower mortality rates than open repair in all countries (eg, in 2019, 30-day mortality: 0.6-2.3% vs 1.8-7.7%). For ruptured AAA, lower mortality following EVAR compared with open repair was observed in most countries. Mean hospital LOS, readmission rate and all-cause mortality also varied widely by country, type of AAA (intact vs ruptured) and surgical approach.\n\nCONCLUSIONS: We observed substantial cross-country variation in AAA repair rates, surgical approaches, mortality and adverse outcomes across nine high-income countries with highly developed healthcare systems. Particularly for intact AAA, further research will inform optimal, evidence-based AAA screening and treatment strategies.",
-          "englishSummary": "BACKGROUND: Abdominal aortic aneurysms (AAA), intact and ruptured, are addressed by open repair or endovascular aneurysm repair (EVAR). Despite similar evidence-based guidelines across countries, management and outcomes may vary due to health system factors. METHODS: In nine countries (USA, Canada, England, Denmark, Netherlands, Switzerland, Taiwan, South Korea, Israel), we conducted a retrospective, serial, cross-sectional cohort study (2011-2019) for adults aged ≥66 years hospitalised with intact (annual) and ruptured (3-year bands) AAAs.",
-          "journal": "Heart (British Cardiac Society)",
-          "journalIssns": [
-            "1468-201X",
-            "1355-6037"
-          ],
-          "publicationDate": "2026-12-22",
-          "publicationDatePrecision": "day",
-          "authors": [
-            "Pasea L",
-            "Al-Azazi S",
-            "Bakx P",
-            "Burrack N",
-            "Li YW",
-            "Cordier J",
-            "Hirani JC",
-            "Ehlig D",
-            "Fu C",
-            "Godoy C",
-            "Hatfield L",
-            "Huang HH",
-            "Huang N",
-            "Hwang SH",
-            "Kim SJ",
-            "Ko D",
-            "Korkmaz S",
-            "Lix LM",
-            "Moser D",
-            "Novack V",
-            "Qui F",
-            "Shin SH",
-            "Stukel TA",
-            "Uyl-de Groot C",
-            "Schermerhorn ML",
-            "Cram P",
-            "Landon B",
-            "Banerjee A"
-          ],
-          "affiliations": [
-            "Institute of Health Informatics, University College London, London, UK.",
-            "Department of Community Health Sciences, University of Manitoba, Winnipeg, Manitoba, Canada.",
-            "George & Fay Yee Centre for Healthcare Innovation, University of Manitoba, Winnipeg, Manitoba, Canada.",
-            "Erasmus School of Health Policy & Management, Erasmus Universiteit Rotterdam, Rotterdam, The Netherlands.",
-            "Clinical Research Center, Ben-Gurion University of the Negev, Be'er Sheva, Israel.",
-            "Institute of Hospital and Health Care Administration, National Yang Ming Chiao Tung University-Taipei Campus, Taipei, Taiwan.",
-            "School of Medicine, University of St Gallen, St Gallen, Switzerland.",
-            "VIVE, Copenhagen, Denmark.",
-            "Department of Health Care Policy, Harvard Medical School, Boston, Massachusetts, USA.",
-            "NORC, The University of Chicago, Chicago, Illinois, USA.",
-            "Institute of Hospital and Health Care Administration, National Yang Ming Chiao Tung University, Hsinchu, Taiwan.",
-            "National Yang Ming Chiao Tung University-Taipei Campus, Taipei, Taiwan.",
-            "Health Insurance Review & Assessment Service, Seoul, Korea (the Republic of).",
-            "Institute for Clinical Evaluative Sciences, Toronto, Ontario, Canada.",
-            "Schulich Heart Program, Sunnybrook Research Institute, Toronto, Ontario, Canada.",
-            "Ben-Gurion University of the Negev, Be'er Sheva, Israel.",
-            "Institute of Health Policy, Management and Evaluation, University of Toronto, Toronto, Ontario, Canada.",
-            "Division of Vascular Surgery, Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA.",
-            "University of Maryland Baltimore, Baltimore, Maryland, USA.",
-            "Department of Health Care Policy, Harvard Medical School, Harvard University, Cambridge, Massachusetts, USA.",
-            "Institute of Health Informatics, University College London, London, UK ami.banerjee@ucl.ac.uk.",
-            "Department of Cardiology, UCLH, London, UK."
-          ],
-          "doi": "10.1136/heartjnl-2025-327620",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43057903/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "topicTags": [
-            "Aortic Disease",
-            "Endovascular",
-            "China Research"
-          ],
-          "studyTypeTags": [
-            "Cohort",
-            "Review"
-          ],
-          "relevance": "high",
-          "score": 9,
-          "scoreReasons": [
-            "+3 title vascular surgery topic: aortic aneurysm",
-            "+2 clinical evidence design: cohort",
-            "+2 treatment or prognosis relevance: treatment",
-            "+2 China affiliation: Taiwan"
-          ],
-          "isChinaResearch": true,
-          "summaryZh": "这项队列研究聚焦腹主动脉瘤。",
-          "source": "PubMed",
-          "summaryBasis": "title-and-objective-rules",
-          "journalMetrics": {
-            "journalId": "jcr-1468-201x",
-            "impactFactor": {
-              "value": 4.4,
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 107,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=107",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "jcr": {
-              "quartile": "Q1",
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 107,
-              "verified": true,
-              "scope": "source-listed",
-              "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=107",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "cas": null
-          },
-          "digestGroup": "vascular",
-          "digestKind": "Cohort（标题/方法线索）",
-          "digestRank": 34,
-          "digestIsReview": false,
-          "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Cohort（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
-        },
-        {
-          "pmid": "43149850",
-          "title": "Follow-up of carotid ultrasound in mild stenosis (FOCUS): long-term progression patterns of mild carotid stenosis-a 30-year sonographic registry.",
-          "abstract": "INTRODUCTION: Information regarding how to monitor mild carotid stenosis (CS) is scarce. Our aim was to investigate the long-term patterns and independent predictors of progression in mild CS.\n\nMETHODS: We conducted a retrospective single-center study of a prospective carotid ultrasound (CUS) registry (1990-2020). We included patients with mild CS (< 50%) who underwent at least two consecutive CUS studies. CS progression was defined as progression to ≥ 50% stenosis. Independent predictors were evaluated using Kaplan-Meier survival curves, multivariable Cox regression models on multiply imputed datasets, and landmark survival analyses (≤ 2 years vs. > 2 years of follow-up). Multiple testing across models was controlled using the Benjamini-Hochberg False Discovery Rate (FDR) procedure.\n\nRESULTS: 4529 CUS studies from 887 patients were analyzed (mean follow-up: 43.86 months; 70.6% men). Overall, 236 patients (26.61%) experienced CS progression. In the global multivariable model, baseline bilateral mild CS [aHR = 1.43 (95% CI 1.06-1.93); p = 0.02; FDR q = 0.07], prior TIA/stroke [aHR = 1.38 (95% CI 1.06-1.81); p = 0.02; FDR q = 0.05)], and initial evaluation in 2000-09 [aHR = 0.67 (95% CI 0.47-0.95); p = 0.03; FDR q = 0.08] were independent predictors of progression. In the early phase (164 progressors), bilateral mild CS independently predicted progression [aHR = 1.49 (95% CI 1.05-2.16); p = 0.02; FDR q = 0.07], while evaluation in 2000-09 was associated with reduced risk [aHR = 0.52 (95% CI 0.34-0.80); p = 0.003; FDR q = 0.05]. Beyond 2 years of follow-up (72 progressors), bilateral mild CS was no longer associated, whereas a prior TIA/stroke emerged as the primary independent predictor [aHR = 1.74 (95% CI 1.07-2.84); p = 0.03; FDR q = 0.09].\n\nCONCLUSIONS: Patients with mild CS exhibit distinct temporal patterns of progression, with greater progression mainly within the first 2 years of follow-up. Therefore, CUS surveillance in mild CS seems reasonable, especially within the first 2 years of follow-up and in patients with prior cerebrovascular events but needs to be proven in prospective studies.",
-          "englishSummary": "INTRODUCTION: Information regarding how to monitor mild carotid stenosis (CS) is scarce. Our aim was to investigate the long-term patterns and independent predictors of progression in mild CS. METHODS: We conducted a retrospective single-center study of a prospective carotid ultrasound (CUS) registry (1990-2020).",
-          "journal": "Journal of neurology",
-          "journalIssns": [
-            "1432-1459",
-            "0340-5354"
-          ],
-          "publicationDate": "2026-12-07",
-          "publicationDatePrecision": "day",
-          "authors": [
-            "Medina-Rodr&#xed;guez M",
-            "Villar-Rodr&#xed;guez C",
-            "Villagr&#xe1;n-Sancho D",
-            "Pardo-Galiana B",
-            "Ainz-G&#xf3;mez L",
-            "Baena-Polomino P",
-            "Hermosin-G&#xf3;mez A",
-            "Fern&#xe1;ndez-Espigares L",
-            "Cabezas-Rodr&#xed;guez JA",
-            "Toscano-Duran V",
-            "Moniche F"
-          ],
-          "affiliations": [
-            "Stroke Unit, Department of Neurology, University Hospital Virgen del Roc&#xed;o, Av Manuel Siurot SN, 41013, Seville, Spain.",
-            "Neurovascular Laboratory, Institute of Biomedicine of Seville, IBiS/University Hospital Virgen del Rocio/CSIC, University of Seville, Seville, Spain.",
-            "Applied Mathematics I Department, University of Seville, Seville, Spain.",
-            "Stroke Unit, Department of Neurology, University Hospital Virgen del Roc&#xed;o, Av Manuel Siurot SN, 41013, Seville, Spain. pmoniche@gmail.com.",
-            "Neurovascular Laboratory, Institute of Biomedicine of Seville, IBiS/University Hospital Virgen del Rocio/CSIC, University of Seville, Seville, Spain. pmoniche@gmail.com."
-          ],
-          "doi": "10.1007/s00415-026-14302-1",
-          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/43149850/",
-          "publicationTypes": [
-            "Journal Article"
-          ],
-          "topicTags": [
-            "Carotid Disease",
-            "Imaging / Diagnosis"
-          ],
-          "studyTypeTags": [
-            "Registry"
-          ],
-          "relevance": "high",
-          "score": 7,
-          "scoreReasons": [
-            "+3 title vascular surgery topic: carotid stenosis",
-            "+2 clinical evidence design: registry",
-            "+2 human study: patients"
-          ],
-          "isChinaResearch": false,
-          "summaryZh": "这项登记研究聚焦颈动脉狭窄及其治疗。",
-          "source": "PubMed",
-          "summaryBasis": "title-and-objective-rules",
-          "journalMetrics": {
-            "journalId": "jcr-1432-1459",
-            "impactFactor": {
-              "value": 5.4,
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 75,
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "jcr": {
-              "quartile": "Q1",
-              "year": 2025,
-              "releaseYear": 2026,
-              "sourceId": "jcr-release-2026",
-              "page": 75,
-              "verified": true,
-              "scope": "source-listed",
-              "categories": [],
-              "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=75",
-              "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
-            },
-            "cas": null
-          },
-          "digestGroup": "vascular",
-          "digestKind": "Registry（标题/方法线索）",
-          "digestRank": 34,
           "digestIsReview": false,
           "selectionReason": "标题直接涉及血管外科核心疾病或治疗。Registry（标题/方法线索）；建议重点核对方法与终点。JCR 2025 Q1。"
         },
