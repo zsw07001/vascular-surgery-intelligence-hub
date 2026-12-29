@@ -1,25 +1,25 @@
 {
-  "lastUpdated": "2026-12-27T23:53:33.611Z",
+  "lastUpdated": "2026-12-29T02:57:41.098Z",
   "mode": "pubmed",
   "note": "PubMed 已接入真实 ESearch/EFetch；ClinicalTrials.gov 已接入 API v2。",
   "sources": [
     {
       "name": "PubMed ESearch/EFetch",
       "status": "success",
-      "count": 673,
-      "message": "PubMed 近 7 天命中 673 篇，完整入库 673 篇。",
-      "startedAt": "2026-12-27T23:53:03.623Z",
-      "finishedAt": "2026-12-27T23:53:13.964Z",
-      "lastSuccessfulUpdate": "2026-12-27T23:53:13.964Z"
+      "count": 767,
+      "message": "PubMed 近 7 天命中 767 篇，完整入库 767 篇。",
+      "startedAt": "2026-12-29T02:57:03.515Z",
+      "finishedAt": "2026-12-29T02:57:14.126Z",
+      "lastSuccessfulUpdate": "2026-12-29T02:57:14.126Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
-      "count": 775,
-      "activeCount": 775,
-      "message": "Fetched 775 active/recruiting trials from ClinicalTrials.gov API v2.",
+      "count": 782,
+      "activeCount": 782,
+      "message": "Fetched 782 active/recruiting trials from ClinicalTrials.gov API v2.",
       "apiVersion": "2.0.5",
-      "dataTimestamp": "2026-12-22T10:00:05"
+      "dataTimestamp": "2026-12-28T10:00:05"
     },
     {
       "name": "Guidelines and device regulatory",
@@ -40,51 +40,51 @@
     {
       "name": "Weekly Brief",
       "status": "success",
-      "count": 29,
+      "count": 26,
       "message": "Weekly brief generated from current PubMed and ClinicalTrials.gov JSON.",
-      "finishedAt": "2026-12-27T23:53:33.611Z"
+      "finishedAt": "2026-12-29T02:57:41.098Z"
     },
     {
       "name": "Reading Digest / JCR Q1 速览",
       "status": "success",
-      "count": 36,
+      "count": 37,
       "message": "按发表日期与已核实JCR Q1生成精选；首页可自由切换精选/全部文献。",
-      "finishedAt": "2026-12-27T23:53:25.623Z"
+      "finishedAt": "2026-12-29T02:57:32.229Z"
     },
     {
       "name": "中文详读整理稿",
       "status": "success",
-      "count": 10,
-      "message": "可用 10 篇；当前精选待整理 36 篇。AI辅助整理，未经医学审校；新增或原文变化时显示完整英文摘要，不自动翻译。",
-      "finishedAt": "2026-12-27T23:53:33.430Z"
+      "count": 12,
+      "message": "可用 12 篇；当前精选待整理 37 篇。AI辅助整理，未经医学审校；新增或原文变化时显示完整英文摘要，不自动翻译。",
+      "finishedAt": "2026-12-29T02:57:40.895Z"
     },
     {
       "name": "课题组专题 · 氢气治疗与脑缺血再灌注",
       "status": "success",
-      "count": 416,
-      "finishedAt": "2026-12-27T23:53:22.679Z",
-      "message": "近 30 天完整收录 416 篇，不使用血管外科排除规则。"
+      "count": 414,
+      "finishedAt": "2026-12-29T02:57:28.332Z",
+      "message": "近 30 天完整收录 414 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 血流震颤与血管功能检测",
       "status": "success",
-      "count": 39,
-      "finishedAt": "2026-12-27T23:53:23.595Z",
-      "message": "近 30 天完整收录 39 篇，不使用血管外科排除规则。"
+      "count": 41,
+      "finishedAt": "2026-12-29T02:57:29.761Z",
+      "message": "近 30 天完整收录 41 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 可降解支架",
       "status": "success",
-      "count": 49,
-      "finishedAt": "2026-12-27T23:53:24.604Z",
-      "message": "近 30 天完整收录 49 篇，不使用血管外科排除规则。"
+      "count": 41,
+      "finishedAt": "2026-12-29T02:57:30.948Z",
+      "message": "近 30 天完整收录 41 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 神经与血管电信号互调",
       "status": "success",
-      "count": 34,
-      "finishedAt": "2026-12-27T23:53:25.621Z",
-      "message": "近 30 天完整收录 34 篇，不使用血管外科排除规则。"
+      "count": 31,
+      "finishedAt": "2026-12-29T02:57:32.228Z",
+      "message": "近 30 天完整收录 31 篇，不使用血管外科排除规则。"
     }
   ],
   "pubmed": {
@@ -94,41 +94,41 @@
     "fetchBatchSize": 100,
     "query": "(\"vascular surgery\"[Title/Abstract]\nOR \"Vascular Surgical Procedures\"[MeSH Terms]\nOR \"peripheral arterial disease\"[Title/Abstract]\nOR \"peripheral artery disease\"[Title/Abstract]\nOR \"critical limb ischemia\"[Title/Abstract]\nOR \"chronic limb-threatening ischemia\"[Title/Abstract]\nOR \"CLTI\"[Title/Abstract]\nOR \"abdominal aortic aneurysm\"[Title/Abstract]\nOR \"AAA\"[Title/Abstract]\nOR \"EVAR\"[Title/Abstract]\nOR \"TEVAR\"[Title/Abstract]\nOR \"aortic aneurysm\"[Title/Abstract]\nOR \"aortic dissection\"[Title/Abstract]\nOR \"carotid stenosis\"[Title/Abstract]\nOR \"carotid endarterectomy\"[Title/Abstract]\nOR \"carotid artery stenting\"[Title/Abstract]\nOR \"deep vein thrombosis\"[Title/Abstract]\nOR \"venous thromboembolism\"[Title/Abstract]\nOR \"varicose veins\"[Title/Abstract]\nOR \"hemodialysis access\"[Title/Abstract]\nOR \"arteriovenous fistula\"[Title/Abstract]\nOR \"endovascular\"[Title/Abstract])\nNOT (\"coronary\"[Title/Abstract]\nOR \"intracranial\"[Title/Abstract]\nOR \"cerebral aneurysm\"[Title/Abstract]\nOR \"animal model\"[Title/Abstract]\nOR \"mouse\"[Title/Abstract]\nOR \"mice\"[Title/Abstract]\nOR \"rat\"[Title/Abstract])",
     "counts": {
-      "total": 673,
-      "high": 305,
-      "medium": 186,
-      "low": 106,
-      "review": 76,
-      "china": 126,
-      "highImpact": 325
+      "total": 767,
+      "high": 339,
+      "medium": 220,
+      "low": 124,
+      "review": 84,
+      "china": 155,
+      "highImpact": 361
     },
     "retrieval": {
       "contentParserVersion": 3,
-      "matchedCount": 673,
-      "fetchedCount": 673,
+      "matchedCount": 767,
+      "fetchedCount": 767,
       "complete": true,
       "searchPages": 2,
-      "fetchBatches": 7
+      "fetchBatches": 8
     },
     "changes": {
       "comparable": true,
-      "comparedWith": "2026-12-26T23:40:03.403Z",
-      "added": 17,
-      "updated": 0,
-      "removedFromWindow": 46,
-      "unchanged": 656,
+      "comparedWith": "2026-12-27T23:53:13.964Z",
+      "added": 112,
+      "updated": 6,
+      "removedFromWindow": 18,
+      "unchanged": 649,
       "note": "与上次完整同步比较；新入库指新增到本站的 PMID，内容变更指同一 PMID 的原始文献字段变化。移出窗口不代表论文被撤回。"
     },
-    "lastSuccessfulUpdate": "2026-12-27T23:53:13.964Z",
-    "highImpactCount": 325,
-    "chinaResearchCount": 126
+    "lastSuccessfulUpdate": "2026-12-29T02:57:14.126Z",
+    "highImpactCount": 361,
+    "chinaResearchCount": 155
   },
   "errors": [],
   "manualReview": [
-    "有 76 篇文献被标记为 review，建议人工确认是否纳入。",
-    "有 106 篇文献为低相关，建议抽样检查排除规则是否需要收紧。",
-    "有 126 篇文献命中中国机构 affiliation，建议抽样核对机构字段。",
-    "中文详读未经医学审校；当前精选 36 篇待整理，0 篇旧稿因原文变化已停用。请核对效应量、否定句及动物/临床证据边界。"
+    "有 84 篇文献被标记为 review，建议人工确认是否纳入。",
+    "有 124 篇文献为低相关，建议抽样检查排除规则是否需要收紧。",
+    "有 155 篇文献命中中国机构 affiliation，建议抽样核对机构字段。",
+    "中文详读未经医学审校；当前精选 37 篇待整理，0 篇旧稿因原文变化已停用。请核对效应量、否定句及动物/临床证据边界。"
   ],
   "configPreview": {
     "pubmedQuery": "(\"vascular surgery\"[Title/Abstract]\nOR \"Vascular Surgical Procedures\"[MeSH Terms]\nOR \"peripheral arterial disease\"[Title/Abstract]\nOR \"peripheral artery disease\"[Title/Abstract]\nOR \"critical limb ischemia\"[Title/Abstract]\nOR \"chronic limb-threatening ischemia\"[Title/Abstract]\nOR \"CLTI\"[Title/Abstract]\nOR \"abdominal aortic aneurysm\"[Title/Abstract]\nOR \"AAA\"[Title/Abstract]\nOR \"EVAR\"[Title/Abstract]\nOR \"TEVAR\"[Title/Abstract]\nOR \"aortic aneurysm\"[Title/Abstract]\nOR \"aortic dissection\"[Title/Abstract]\nOR \"carotid stenosis\"[Title/Abstract]\nOR \"carotid endarterectomy\"[Title/Abstract]\nOR \"carotid artery stenting\"[Title/Abstract]\nOR \"deep vein thrombosis\"[Title/Abstract]\nOR \"venous thromboembolism\"[Title/Abstract]\nOR \"varicose veins\"[Title/Abstract]\nOR \"hemodialysis access\"[Title/Abstract]\nOR \"arteriovenous fistula\"[Title/Abstract]\nOR \"endovascular\"[Title/Abstract])\nNOT (\"coronary\"[Title/Abstract]\nOR \"intracranial\"[Title/Abstract]\nOR \"cerebral aneurysm\"[Title/Abstract]\nOR \"animal model\"[Title/Abstract]\nOR \"mouse\"[Title/Abstract]\nOR \"mice\"[Title/Abstract]\nOR \"rat\"[Title/Abstract])",
