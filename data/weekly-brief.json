@@ -1,95 +1,147 @@
 {
-  "generatedAt": "2026-12-31T01:03:02.509Z",
+  "generatedAt": "2027-01-01T01:23:56.059Z",
   "period": {
-    "start": "2026-12-25",
-    "end": "2026-12-31"
+    "start": "2026-12-26",
+    "end": "2027-01-01"
   },
-  "dataUpdatedAt": "2026-12-31T01:03:02.509Z",
+  "dataUpdatedAt": "2027-01-01T01:23:56.059Z",
   "sourceUpdates": [
     {
       "name": "PubMed",
       "status": "success",
-      "count": 664,
-      "updatedAt": "2026-12-31T01:03:02.509Z"
+      "count": 595,
+      "updatedAt": "2027-01-01T01:23:56.059Z"
     },
     {
       "name": "ClinicalTrials.gov",
       "status": "success",
       "count": 765,
-      "updatedAt": "2026-12-31T01:03:02.509Z"
+      "updatedAt": "2027-01-01T01:23:56.059Z"
     },
     {
       "name": "Guidelines",
       "status": "success",
       "count": 30,
-      "updatedAt": "2026-12-31T01:03:02.509Z"
+      "updatedAt": "2027-01-01T01:23:56.059Z"
     },
     {
       "name": "Devices / Regulatory",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-31T01:03:02.509Z"
+      "updatedAt": "2027-01-01T01:23:56.059Z"
     },
     {
       "name": "Safety",
       "status": "success",
       "count": 40,
-      "updatedAt": "2026-12-31T01:03:02.509Z"
+      "updatedAt": "2027-01-01T01:23:56.059Z"
     },
     {
       "name": "Weekly Brief",
       "status": "success",
-      "count": 21,
-      "updatedAt": "2026-12-31T01:03:02.509Z"
+      "count": 23,
+      "updatedAt": "2027-01-01T01:23:56.059Z"
     }
   ],
   "counts": {
-    "latestResearch": 664,
-    "highImpact": 332,
-    "chinaResearch": 140,
+    "latestResearch": 595,
+    "highImpact": 287,
+    "chinaResearch": 134,
     "clinicalTrials": 765,
     "guidelines": 30,
     "devices": 40,
     "safety": 40,
     "manualReview": 10,
-    "totalBriefItems": 21
+    "totalBriefItems": 23
   },
-  "overviewZh": "本周自动汇总 664 篇 PubMed 文献、765 项进行中/招募中临床试验，并筛出 21 条重点简报条目。",
+  "overviewZh": "本周自动汇总 595 篇 PubMed 文献、765 项进行中/招募中临床试验，并筛出 23 条重点简报条目。",
   "topicTrends": [
     {
-      "tag": "Endovascular",
-      "count": 256
+      "tag": "Imaging / Diagnosis",
+      "count": 216
     },
     {
-      "tag": "Imaging / Diagnosis",
-      "count": 246
+      "tag": "Endovascular",
+      "count": 210
     },
     {
       "tag": "China Research",
-      "count": 140
-    },
-    {
-      "tag": "Vascular Graft / Stent / Device",
-      "count": 140
-    },
-    {
-      "tag": "Aortic Disease",
-      "count": 130
+      "count": 134
     },
     {
       "tag": "Venous Disease",
-      "count": 119
+      "count": 116
+    },
+    {
+      "tag": "Vascular Graft / Stent / Device",
+      "count": 112
+    },
+    {
+      "tag": "Aortic Disease",
+      "count": 109
     },
     {
       "tag": "PAD / CLTI",
-      "count": 89
+      "count": 73
     },
     {
       "tag": "Open Surgery",
-      "count": 81
+      "count": 66
     }
   ],
   "priorityReading": [
+    {
+      "pmid": "43258278",
+      "title": "Perioperative inhaled nitric oxide for prevention of acute kidney injury after emergency surgery for acute type A aortic dissection: A randomized controlled trial.",
+      "abstract": "BACKGROUND: Acute kidney injury (AKI) is frequent after emergency surgery for acute type A aortic dissection (ATAAD) and is associated with poor outcomes. We investigated whether perioperative inhaled nitric oxide (NO) could reduce early postoperative AKI.\n\nMETHODS: In this single-center, randomized, parallel-group superiority trial, adults undergoing emergency surgery for ATAAD were allocated to receive standard perioperative care with 60 ppm NO from cardiopulmonary bypass initiation to 12 h postoperatively, or standard perioperative care without inhaled NO. The primary endpoint was AKI within 48 h.\n\nRESULTS: Of 130 screened patients, 106 were randomized; 97 underwent surgery and were included in the full analysis set, including 49 patients in the control group and 48 in the NO group. AKI within 48 h occurred in 55.1% of the control group and 33.3% of the NO group (risk ratio 0.61, 95% confidence interval 0.38 to 0.97; p = 0.031), with an absolute risk difference of 21.77% (95% confidence interval 2.49% to 41.06%).\n\nCONCLUSIONS: In patients undergoing emergency surgery for ATAAD, perioperative inhaled NO reduced the incidence of AKI within 48 h, and no prespecified short-term safety signal was detected among systematically monitored outcomes.\n\nTRIAL REGISTRATION: This study was registered at ClinicalTrials.gov (NCT06622291).",
+      "journalIssns": [
+        "1873-4529",
+        "0952-8180"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-30",
+      "journal": "Journal of clinical anesthesia",
+      "journalMetrics": {
+        "journalId": "jcr-1873-4529",
+        "impactFactor": {
+          "value": 6,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 61,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=61",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 61,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=61",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": null
+      },
+      "topicTags": [
+        "Aortic Disease",
+        "Open Surgery",
+        "China Research"
+      ],
+      "studyTypeTags": [
+        "RCT",
+        "Clinical Trial"
+      ],
+      "relevance": "high",
+      "score": 11,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
+      "summaryZh": "这篇文献聚焦急性A型主动脉夹层。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258278/",
+      "doi": "10.1016/j.jclinane.2026.112415"
+    },
     {
       "pmid": "43085635",
       "title": "Efficacy and safety of variable perioperative antiplatelet regimens in patients undergoing carotid endarterectomy.",
@@ -153,6 +205,58 @@
   ],
   "priorityArticles": [
     {
+      "pmid": "43258278",
+      "title": "Perioperative inhaled nitric oxide for prevention of acute kidney injury after emergency surgery for acute type A aortic dissection: A randomized controlled trial.",
+      "abstract": "BACKGROUND: Acute kidney injury (AKI) is frequent after emergency surgery for acute type A aortic dissection (ATAAD) and is associated with poor outcomes. We investigated whether perioperative inhaled nitric oxide (NO) could reduce early postoperative AKI.\n\nMETHODS: In this single-center, randomized, parallel-group superiority trial, adults undergoing emergency surgery for ATAAD were allocated to receive standard perioperative care with 60 ppm NO from cardiopulmonary bypass initiation to 12 h postoperatively, or standard perioperative care without inhaled NO. The primary endpoint was AKI within 48 h.\n\nRESULTS: Of 130 screened patients, 106 were randomized; 97 underwent surgery and were included in the full analysis set, including 49 patients in the control group and 48 in the NO group. AKI within 48 h occurred in 55.1% of the control group and 33.3% of the NO group (risk ratio 0.61, 95% confidence interval 0.38 to 0.97; p = 0.031), with an absolute risk difference of 21.77% (95% confidence interval 2.49% to 41.06%).\n\nCONCLUSIONS: In patients undergoing emergency surgery for ATAAD, perioperative inhaled NO reduced the incidence of AKI within 48 h, and no prespecified short-term safety signal was detected among systematically monitored outcomes.\n\nTRIAL REGISTRATION: This study was registered at ClinicalTrials.gov (NCT06622291).",
+      "journalIssns": [
+        "1873-4529",
+        "0952-8180"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-30",
+      "journal": "Journal of clinical anesthesia",
+      "journalMetrics": {
+        "journalId": "jcr-1873-4529",
+        "impactFactor": {
+          "value": 6,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 61,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=61",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 61,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=61",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": null
+      },
+      "topicTags": [
+        "Aortic Disease",
+        "Open Surgery",
+        "China Research"
+      ],
+      "studyTypeTags": [
+        "RCT",
+        "Clinical Trial"
+      ],
+      "relevance": "high",
+      "score": 11,
+      "reason": "标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
+      "summaryZh": "这篇文献聚焦急性A型主动脉夹层。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258278/",
+      "doi": "10.1016/j.jclinane.2026.112415"
+    },
+    {
       "pmid": "43085635",
       "title": "Efficacy and safety of variable perioperative antiplatelet regimens in patients undergoing carotid endarterectomy.",
       "abstract": "BACKGROUND: The current Society for Vascular Surgery recommendations for perioperative antithrombotic therapy in patients undergoing carotid endarterectomy (CEA) are limited. In acutely symptomatic patients, dual antiplatelet therapy (DAPT) is recommended for secondary stroke prevention. In asymptomatic patients, no clear recommendations are available, although single antiplatelet therapy with aspirin (ASA) is commonly used. We examined the efficacy and safety of various perioperative antiplatelet regimens in patients who underwent CEA from the Vascular Quality Initiative.\n\nMETHODS: We identified and retrospectively reviewed all patients who underwent CEA from the Vascular Quality Initiative from January 2003 to September 2024. We stratified patients according to their preoperative antiplatelet regimen: no-antiplatelet, ASA-only, clopidogrel-only, DAPT (ASA/clopidogrel), and alternative-DAPT (ASA/alternative P2Y12 inhibitors). We calculated propensity scores for each treatment regimen and assessed the rates of in-hospital stroke/death and bleeding complications using inverse probability of treatment-weighted log binomial regression, with ASA-only as the reference group and adjustment for intraoperative protamine use and drain placement. We also assessed the outcomes stratified by preoperative symptom status.\n\nRESULTS: Of 195,619 patients who underwent CEA, 53% received ASA-only, 11% did not receive any antiplatelet, 6% clopidogrel-only, 30% DAPT, and 1% alternative-DAPT. The corresponding unadjusted rates of in-hospital stroke/death were 1.3%, 1.7%, 1.2%, 1.2%, and 1.6%, respectively. After adjustment, the analysis revealed that compared with ASA-only, the rates of in-hospital stroke/death were lower with clopidogrel-only (relative risk [RR], 0.81; 95% confidence interval [CI], 0.67-0.97) and DAPT (RR, 0.79; 95% CI, 0.72-0.87). In symptomatic patients (26% of the cohort), the rates of in-hospital stroke/death tended to be lower with DAPT (RR, 0.88; 95% CI, 0.76-1.00). In asymptomatic patients, the rates of in-hospital stroke/death were lower with clopidogrel-only (RR, 0.69; 95% CI, 0.52-0.90) and DAPT (RR, 0.73; 95% CI, 0.64-0.83). The rates of bleeding complications were higher with DAPT (RR, 1.49; 95% CI, 1.35-1.66) and tended to be higher with clopidogrel-only (RR, 1.22; 95% CI, 1.00-1.48), but the rates were similar across the other regimens.\n\nCONCLUSIONS: Compared with ASA monotherapy, clopidogrel monotherapy and DAPT were associated with lower rates of in-hospital stroke/death after CEA, which was driven by the lower rates of stroke, although with higher rates of bleeding complications, particularly with DAPT. These findings highlight clopidogrel monotherapy as a potential alternative to DAPT for patients undergoing CEA, with similar efficacy and more acceptable bleeding risk. Analyses in patients on alternative P2Y12 inhibitors were limited by the sample size. However, analyses in a larger cohort will be valuable in the future. Overall, our findings emphasize the potential role of clopidogrel monotherapy in stroke prevention among patients undergoing CEA and highlight the importance of individualized risk assessment.",
@@ -213,8 +317,114 @@
       "doi": "10.1016/j.jvs.2026.10.068"
     }
   ],
-  "chinaHighlights": [],
-  "chinaResearch": [],
+  "chinaHighlights": [
+    {
+      "pmid": "43258278",
+      "title": "Perioperative inhaled nitric oxide for prevention of acute kidney injury after emergency surgery for acute type A aortic dissection: A randomized controlled trial.",
+      "abstract": "BACKGROUND: Acute kidney injury (AKI) is frequent after emergency surgery for acute type A aortic dissection (ATAAD) and is associated with poor outcomes. We investigated whether perioperative inhaled nitric oxide (NO) could reduce early postoperative AKI.\n\nMETHODS: In this single-center, randomized, parallel-group superiority trial, adults undergoing emergency surgery for ATAAD were allocated to receive standard perioperative care with 60 ppm NO from cardiopulmonary bypass initiation to 12 h postoperatively, or standard perioperative care without inhaled NO. The primary endpoint was AKI within 48 h.\n\nRESULTS: Of 130 screened patients, 106 were randomized; 97 underwent surgery and were included in the full analysis set, including 49 patients in the control group and 48 in the NO group. AKI within 48 h occurred in 55.1% of the control group and 33.3% of the NO group (risk ratio 0.61, 95% confidence interval 0.38 to 0.97; p = 0.031), with an absolute risk difference of 21.77% (95% confidence interval 2.49% to 41.06%).\n\nCONCLUSIONS: In patients undergoing emergency surgery for ATAAD, perioperative inhaled NO reduced the incidence of AKI within 48 h, and no prespecified short-term safety signal was detected among systematically monitored outcomes.\n\nTRIAL REGISTRATION: This study was registered at ClinicalTrials.gov (NCT06622291).",
+      "journalIssns": [
+        "1873-4529",
+        "0952-8180"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-30",
+      "journal": "Journal of clinical anesthesia",
+      "journalMetrics": {
+        "journalId": "jcr-1873-4529",
+        "impactFactor": {
+          "value": 6,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 61,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=61",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 61,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=61",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": null
+      },
+      "topicTags": [
+        "Aortic Disease",
+        "Open Surgery",
+        "China Research"
+      ],
+      "studyTypeTags": [
+        "RCT",
+        "Clinical Trial"
+      ],
+      "relevance": "high",
+      "score": 11,
+      "reason": "中国机构研究；标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
+      "summaryZh": "这篇文献聚焦急性A型主动脉夹层。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258278/",
+      "doi": "10.1016/j.jclinane.2026.112415"
+    }
+  ],
+  "chinaResearch": [
+    {
+      "pmid": "43258278",
+      "title": "Perioperative inhaled nitric oxide for prevention of acute kidney injury after emergency surgery for acute type A aortic dissection: A randomized controlled trial.",
+      "abstract": "BACKGROUND: Acute kidney injury (AKI) is frequent after emergency surgery for acute type A aortic dissection (ATAAD) and is associated with poor outcomes. We investigated whether perioperative inhaled nitric oxide (NO) could reduce early postoperative AKI.\n\nMETHODS: In this single-center, randomized, parallel-group superiority trial, adults undergoing emergency surgery for ATAAD were allocated to receive standard perioperative care with 60 ppm NO from cardiopulmonary bypass initiation to 12 h postoperatively, or standard perioperative care without inhaled NO. The primary endpoint was AKI within 48 h.\n\nRESULTS: Of 130 screened patients, 106 were randomized; 97 underwent surgery and were included in the full analysis set, including 49 patients in the control group and 48 in the NO group. AKI within 48 h occurred in 55.1% of the control group and 33.3% of the NO group (risk ratio 0.61, 95% confidence interval 0.38 to 0.97; p = 0.031), with an absolute risk difference of 21.77% (95% confidence interval 2.49% to 41.06%).\n\nCONCLUSIONS: In patients undergoing emergency surgery for ATAAD, perioperative inhaled NO reduced the incidence of AKI within 48 h, and no prespecified short-term safety signal was detected among systematically monitored outcomes.\n\nTRIAL REGISTRATION: This study was registered at ClinicalTrials.gov (NCT06622291).",
+      "journalIssns": [
+        "1873-4529",
+        "0952-8180"
+      ],
+      "source": "PubMed",
+      "date": "2026-12-30",
+      "journal": "Journal of clinical anesthesia",
+      "journalMetrics": {
+        "journalId": "jcr-1873-4529",
+        "impactFactor": {
+          "value": 6,
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 61,
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=61",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "jcr": {
+          "quartile": "Q1",
+          "year": 2025,
+          "releaseYear": 2026,
+          "sourceId": "jcr-release-2026",
+          "page": 61,
+          "verified": true,
+          "scope": "source-listed",
+          "categories": [],
+          "sourceUrl": "https://www.niic.nsc.ru/phocadownload/publications/2025/JCR_JournalImpactFactor_2026.pdf#page=61",
+          "sourceLabel": "尼古拉耶夫无机化学研究所公开JCR表（2026发布，2025指标；JIF Quartile列）"
+        },
+        "cas": null
+      },
+      "topicTags": [
+        "Aortic Disease",
+        "Open Surgery",
+        "China Research"
+      ],
+      "studyTypeTags": [
+        "RCT",
+        "Clinical Trial"
+      ],
+      "relevance": "high",
+      "score": 11,
+      "reason": "中国机构研究；标题直接涉及血管外科核心疾病或治疗。研究设计与结论仍需原文复核。JCR 2025 Q1。",
+      "summaryZh": "这篇文献聚焦急性A型主动脉夹层。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258278/",
+      "doi": "10.1016/j.jclinane.2026.112415"
+    }
+  ],
   "trialHighlights": [
     {
       "nctId": "NCT07322913",
@@ -616,20 +826,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42697311/"
     },
     {
-      "title": "Failure Modes of Endovascular Therapy for Spontaneous Isolated Superior Mesenteric Artery Dissection.",
-      "source": "Devices / Regulatory",
-      "date": "2026-10-05",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device",
-        "Imaging / Diagnosis",
-        "China Research"
-      ],
-      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42833577/"
-    },
-    {
       "title": "Endovascular vs Medical Treatment of Basilar Artery Occlusion: 3-Year Outcomes of the ATTENTION Randomized Clinical Trial.",
       "source": "Devices / Regulatory",
       "date": "2026-02-01",
@@ -655,6 +851,19 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42710601/"
     },
     {
+      "title": "Automated Preoperative Imaging Assessment for Long-Term Risk Stratification After Endovascular Aortic Repair.",
+      "source": "Devices / Regulatory",
+      "date": "2026-12-24",
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "Imaging / Diagnosis"
+      ],
+      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240808/"
+    },
+    {
       "title": "Hemodynamic Selection Bias in Observational Comparisons of EVAR Versus Open Repair for Ruptured Infrarenal Abdominal Aortic Aneurysm: A Systematic Review and Meta-Analysis.",
       "source": "Safety",
       "date": "2026-09-04",
@@ -669,18 +878,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42697311/"
     },
     {
-      "title": "Failure Modes of Endovascular Therapy for Spontaneous Isolated Superior Mesenteric Artery Dissection.",
+      "title": "Endovascular vs Medical Treatment of Basilar Artery Occlusion: 3-Year Outcomes of the ATTENTION Randomized Clinical Trial.",
       "source": "Safety",
-      "date": "2026-10-05",
+      "date": "2026-02-01",
       "topicTags": [
-        "Aortic Disease",
         "Endovascular",
         "Vascular Graft / Stent / Device",
         "Imaging / Diagnosis",
         "China Research"
       ],
-      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42833577/"
+      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41460644/"
     }
   ],
   "reviewQueue": [
@@ -754,20 +962,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42697311/"
     },
     {
-      "title": "Failure Modes of Endovascular Therapy for Spontaneous Isolated Superior Mesenteric Artery Dissection.",
-      "source": "Devices / Regulatory",
-      "date": "2026-10-05",
-      "topicTags": [
-        "Aortic Disease",
-        "Endovascular",
-        "Vascular Graft / Stent / Device",
-        "Imaging / Diagnosis",
-        "China Research"
-      ],
-      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42833577/"
-    },
-    {
       "title": "Endovascular vs Medical Treatment of Basilar Artery Occlusion: 3-Year Outcomes of the ATTENTION Randomized Clinical Trial.",
       "source": "Devices / Regulatory",
       "date": "2026-02-01",
@@ -793,6 +987,19 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42710601/"
     },
     {
+      "title": "Automated Preoperative Imaging Assessment for Long-Term Risk Stratification After Endovascular Aortic Repair.",
+      "source": "Devices / Regulatory",
+      "date": "2026-12-24",
+      "topicTags": [
+        "Aortic Disease",
+        "Endovascular",
+        "Vascular Graft / Stent / Device",
+        "Imaging / Diagnosis"
+      ],
+      "reason": "器械/支架/腔内治疗信号，建议人工核对器械名称、适应证和监管来源。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240808/"
+    },
+    {
       "title": "Hemodynamic Selection Bias in Observational Comparisons of EVAR Versus Open Repair for Ruptured Infrarenal Abdominal Aortic Aneurysm: A Systematic Review and Meta-Analysis.",
       "source": "Safety",
       "date": "2026-09-04",
@@ -807,18 +1014,17 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42697311/"
     },
     {
-      "title": "Failure Modes of Endovascular Therapy for Spontaneous Isolated Superior Mesenteric Artery Dissection.",
+      "title": "Endovascular vs Medical Treatment of Basilar Artery Occlusion: 3-Year Outcomes of the ATTENTION Randomized Clinical Trial.",
       "source": "Safety",
-      "date": "2026-10-05",
+      "date": "2026-02-01",
       "topicTags": [
-        "Aortic Disease",
         "Endovascular",
         "Vascular Graft / Stent / Device",
         "Imaging / Diagnosis",
         "China Research"
       ],
-      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Aortic Disease / Endovascular / Vascular Graft / Stent / Device",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42833577/"
+      "reason": "安全性或并发症信号，建议人工复核终点、事件定义和临床可操作性。；high relevance；Endovascular / Vascular Graft / Stent / Device",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41460644/"
     }
   ],
   "note": "文献采用近7天实际发表、高相关、已核实JCR Q1的精选；不以旧文、未知分区或普通综述凑数。试验与人工复核提醒沿用原规则，不调用AI。"
