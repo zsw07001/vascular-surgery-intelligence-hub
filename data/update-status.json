@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2027-01-01T01:23:56.267Z",
+  "lastUpdated": "2027-01-02T01:13:04.829Z",
   "mode": "pubmed",
   "note": "PubMed 已接入真实 ESearch/EFetch；ClinicalTrials.gov 已接入 API v2。",
   "sources": [
     {
       "name": "PubMed ESearch/EFetch",
       "status": "success",
-      "count": 595,
-      "message": "PubMed 近 7 天命中 595 篇，完整入库 595 篇。",
-      "startedAt": "2027-01-01T01:23:27.974Z",
-      "finishedAt": "2027-01-01T01:23:36.134Z",
-      "lastSuccessfulUpdate": "2027-01-01T01:23:36.134Z"
+      "count": 589,
+      "message": "PubMed 近 7 天命中 589 篇，完整入库 589 篇。",
+      "startedAt": "2027-01-02T01:12:35.371Z",
+      "finishedAt": "2027-01-02T01:12:44.730Z",
+      "lastSuccessfulUpdate": "2027-01-02T01:12:44.730Z"
     },
     {
       "name": "ClinicalTrials.gov",
@@ -40,51 +40,51 @@
     {
       "name": "Weekly Brief",
       "status": "success",
-      "count": 23,
+      "count": 22,
       "message": "Weekly brief generated from current PubMed and ClinicalTrials.gov JSON.",
-      "finishedAt": "2027-01-01T01:23:56.267Z"
+      "finishedAt": "2027-01-02T01:13:04.829Z"
     },
     {
       "name": "Reading Digest / JCR Q1 速览",
       "status": "success",
       "count": 36,
       "message": "按发表日期与已核实JCR Q1生成精选；首页可自由切换精选/全部文献。",
-      "finishedAt": "2027-01-01T01:23:47.231Z"
+      "finishedAt": "2027-01-02T01:12:57.037Z"
     },
     {
       "name": "中文详读整理稿",
       "status": "success",
-      "count": 11,
-      "message": "可用 11 篇；当前精选待整理 36 篇。AI辅助整理，未经医学审校；新增或原文变化时显示完整英文摘要，不自动翻译。",
-      "finishedAt": "2027-01-01T01:23:56.017Z"
+      "count": 5,
+      "message": "可用 5 篇；当前精选待整理 36 篇。AI辅助整理，未经医学审校；新增或原文变化时显示完整英文摘要，不自动翻译。",
+      "finishedAt": "2027-01-02T01:13:04.517Z"
     },
     {
       "name": "课题组专题 · 氢气治疗与脑缺血再灌注",
       "status": "success",
-      "count": 380,
-      "finishedAt": "2027-01-01T01:23:43.825Z",
-      "message": "近 30 天完整收录 380 篇，不使用血管外科排除规则。"
+      "count": 360,
+      "finishedAt": "2027-01-02T01:12:53.795Z",
+      "message": "近 30 天完整收录 360 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 血流震颤与血管功能检测",
       "status": "success",
-      "count": 39,
-      "finishedAt": "2027-01-01T01:23:44.899Z",
-      "message": "近 30 天完整收录 39 篇，不使用血管外科排除规则。"
+      "count": 40,
+      "finishedAt": "2027-01-02T01:12:54.970Z",
+      "message": "近 30 天完整收录 40 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 可降解支架",
       "status": "success",
-      "count": 43,
-      "finishedAt": "2027-01-01T01:23:45.952Z",
-      "message": "近 30 天完整收录 43 篇，不使用血管外科排除规则。"
+      "count": 46,
+      "finishedAt": "2027-01-02T01:12:56.040Z",
+      "message": "近 30 天完整收录 46 篇，不使用血管外科排除规则。"
     },
     {
       "name": "课题组专题 · 神经与血管电信号互调",
       "status": "success",
-      "count": 33,
-      "finishedAt": "2027-01-01T01:23:47.230Z",
-      "message": "近 30 天完整收录 33 篇，不使用血管外科排除规则。"
+      "count": 27,
+      "finishedAt": "2027-01-02T01:12:57.036Z",
+      "message": "近 30 天完整收录 27 篇，不使用血管外科排除规则。"
     }
   ],
   "pubmed": {
@@ -94,40 +94,40 @@
     "fetchBatchSize": 100,
     "query": "(\"vascular surgery\"[Title/Abstract]\nOR \"Vascular Surgical Procedures\"[MeSH Terms]\nOR \"peripheral arterial disease\"[Title/Abstract]\nOR \"peripheral artery disease\"[Title/Abstract]\nOR \"critical limb ischemia\"[Title/Abstract]\nOR \"chronic limb-threatening ischemia\"[Title/Abstract]\nOR \"CLTI\"[Title/Abstract]\nOR \"abdominal aortic aneurysm\"[Title/Abstract]\nOR \"AAA\"[Title/Abstract]\nOR \"EVAR\"[Title/Abstract]\nOR \"TEVAR\"[Title/Abstract]\nOR \"aortic aneurysm\"[Title/Abstract]\nOR \"aortic dissection\"[Title/Abstract]\nOR \"carotid stenosis\"[Title/Abstract]\nOR \"carotid endarterectomy\"[Title/Abstract]\nOR \"carotid artery stenting\"[Title/Abstract]\nOR \"deep vein thrombosis\"[Title/Abstract]\nOR \"venous thromboembolism\"[Title/Abstract]\nOR \"varicose veins\"[Title/Abstract]\nOR \"hemodialysis access\"[Title/Abstract]\nOR \"arteriovenous fistula\"[Title/Abstract]\nOR \"endovascular\"[Title/Abstract])\nNOT (\"coronary\"[Title/Abstract]\nOR \"intracranial\"[Title/Abstract]\nOR \"cerebral aneurysm\"[Title/Abstract]\nOR \"animal model\"[Title/Abstract]\nOR \"mouse\"[Title/Abstract]\nOR \"mice\"[Title/Abstract]\nOR \"rat\"[Title/Abstract])",
     "counts": {
-      "total": 595,
-      "high": 271,
-      "medium": 183,
-      "low": 93,
-      "review": 48,
-      "china": 134,
-      "highImpact": 287
+      "total": 589,
+      "high": 265,
+      "medium": 181,
+      "low": 94,
+      "review": 49,
+      "china": 131,
+      "highImpact": 282
     },
     "retrieval": {
       "contentParserVersion": 3,
-      "matchedCount": 595,
-      "fetchedCount": 595,
+      "matchedCount": 589,
+      "fetchedCount": 589,
       "complete": true,
       "searchPages": 2,
       "fetchBatches": 6
     },
     "changes": {
       "comparable": true,
-      "comparedWith": "2026-12-31T01:02:33.866Z",
-      "added": 64,
-      "updated": 0,
-      "removedFromWindow": 133,
-      "unchanged": 531,
+      "comparedWith": "2027-01-01T01:23:36.134Z",
+      "added": 74,
+      "updated": 1,
+      "removedFromWindow": 80,
+      "unchanged": 514,
       "note": "与上次完整同步比较；新入库指新增到本站的 PMID，内容变更指同一 PMID 的原始文献字段变化。移出窗口不代表论文被撤回。"
     },
-    "lastSuccessfulUpdate": "2027-01-01T01:23:36.134Z",
-    "highImpactCount": 287,
-    "chinaResearchCount": 134
+    "lastSuccessfulUpdate": "2027-01-02T01:12:44.730Z",
+    "highImpactCount": 282,
+    "chinaResearchCount": 131
   },
   "errors": [],
   "manualReview": [
-    "有 48 篇文献被标记为 review，建议人工确认是否纳入。",
-    "有 93 篇文献为低相关，建议抽样检查排除规则是否需要收紧。",
-    "有 134 篇文献命中中国机构 affiliation，建议抽样核对机构字段。",
+    "有 49 篇文献被标记为 review，建议人工确认是否纳入。",
+    "有 94 篇文献为低相关，建议抽样检查排除规则是否需要收紧。",
+    "有 131 篇文献命中中国机构 affiliation，建议抽样核对机构字段。",
     "中文详读未经医学审校；当前精选 36 篇待整理，0 篇旧稿因原文变化已停用。请核对效应量、否定句及动物/临床证据边界。"
   ],
   "configPreview": {
